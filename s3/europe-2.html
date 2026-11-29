@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Eropa (2)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.ch{color:var(--ch)}.tag.at{color:var(--at)}:root{--ch:#b0413e;--at:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ch:#e5847c;--at:#7fa8e6;}}:root[data-theme="dark"]{--ch:#e5847c;--at:#7fa8e6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Eropa (2)</h1>
+  <p class="lede prose">Swiss dan Austria: apa yang berbeda dari dept Ilmu Ekonomi di sana, bidang fokusnya, kampus yang kuat, ekonomnya, dan buku mereka.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Swiss adalah salah satu negara paling produktif di jurnal top per kapita</strong> (881 artikel, 181 di Top 5), dengan University of Zurich sebagai pusatnya. Austria lebih kecil (268 artikel, 40 di Top 5) tetapi punya data administratif dan lembaga riset sistem yang menarik.</p>
+    <ul class="clean">
+      <li><strong>Mahasiswa S3 adalah asisten bergaji</strong> di kedua negara, dengan gaji tinggi di Swiss.</li>
+      <li><strong>Lembaga internasional</strong>: Bank for International Settlements (Basel), WTO dan lembaga PBB di Jenewa, IIASA dekat Wina (riset sistem energi dan iklim).</li>
+      <li><strong>Data</strong>: data jaminan sosial Austria dan data administratif Swiss untuk riset tenaga kerja.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="filters" role="group" aria-label="Filter negara"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="ch" aria-pressed="false">Swiss</button><button type="button" data-f="at" aria-pressed="false">Austria</button></div><div class="tbl"><table id="cmp"><thead><tr><th>Aspek</th><th>Negara</th><th>Kondisi</th><th>Beda?</th></tr></thead><tbody><tr data-r="ch"><td>Kampus</td><td><span class="tag ch">Swiss</span></td><td>UZH (ekonomi perilaku: Fehr; perdagangan: Dorn), ETH (pusat riset ekonomi, energi, KOF), Lausanne, Jenewa (Graduate Institute), St. Gallen, Bern, Basel, USI.</td><td>Penekanan</td></tr><tr data-r="ch"><td>Beasiswa</td><td><span class="tag ch">Swiss</span></td><td>Swiss Government Excellence Scholarships untuk peneliti asing, termasuk dari Indonesia<sup class="u">*</sup>.</td><td>Topik praktis</td></tr><tr data-r="ch"><td>Lembaga</td><td><span class="tag ch">Swiss</span></td><td>BIS dan Swiss National Bank (makro-keuangan), lembaga perdagangan internasional di Jenewa.</td><td>Topik</td></tr><tr data-r="at"><td>Kampus</td><td><span class="tag at">Austria</span></td><td>Universitas Wina (Vienna Graduate School of Economics), WU Wina, Innsbruck (eksperimental), Linz (tenaga kerja), Central European University (pindah dari Budapest ke Wina, 2019).</td><td>Penekanan</td></tr><tr data-r="at"><td>Lembaga</td><td><span class="tag at">Austria</span></td><td>IHS dan WIFO (kebijakan), IIASA (analisis sistem: energi, iklim, pangan).</td><td>Ya</td></tr><tr data-r="at"><td>Data</td><td><span class="tag at">Austria</span></td><td>Data jaminan sosial Austria dipakai luas untuk riset tenaga kerja dan keluarga.</td><td>Ya</td></tr></tbody></table></div>
+  <p class="note"><sup class="u">*</sup> belum diverifikasi ke sumber resmi.</p>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Perdagangan sangat kuat: Dorn (UZH), Egger (ETH), Thoenig (Lausanne), Mrázová (Jenewa), Auer (BIS); Graduate Institute dan World Trade Institute (Bern)<sup class="u">*</sup>.</p>
+    <p><strong>Area 2.</strong> Tidak menonjol di jurnal top; ada di sekolah kesehatan masyarakat.</p>
+    <p><strong>Area 3.</strong> ETH (kebijakan energi dan iklim), Scheidegger (Lausanne, model iklim komputasi), dan IIASA, yang memodelkan sistem energi dan iklim. IIASA sangat dekat dengan selera Anda pada model sistem untuk kebijakan ex ante.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> UZH dan ETH untuk jalur akademik dengan pendanaan baik; ETH + IIASA untuk Area 3 berbasis model sistem.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Swiss dan Austria paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Swiss dan Austria. Jumlahnya: Swiss 881 artikel (181 di Top 5); Austria 268 artikel (40 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Swiss %</th><th class="num">Austria %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:9.6;--c:var(--ch)"></span>3.9</td><td class="num"><span class="bar" style="--w:22.4;--c:var(--at)"></span>9.0</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:11.6;--c:var(--ch)"></span>4.7</td><td class="num"><span class="bar" style="--w:6.5;--c:var(--at)"></span>2.6</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:14.5;--c:var(--ch)"></span>5.8</td><td class="num"><span class="bar" style="--w:21.5;--c:var(--at)"></span>8.6</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:32.3;--c:var(--ch)"></span>12.9</td><td class="num"><span class="bar" style="--w:15.9;--c:var(--at)"></span>6.3</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:51.4;--c:var(--ch)"></span>20.5</td><td class="num"><span class="bar" style="--w:37.3;--c:var(--at)"></span>14.9</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:22.4;--c:var(--ch)"></span>9.0</td><td class="num"><span class="bar" style="--w:36.4;--c:var(--at)"></span>14.6</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:15.3;--c:var(--ch)"></span>6.1</td><td class="num"><span class="bar" style="--w:6.5;--c:var(--at)"></span>2.6</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:2.0;--c:var(--ch)"></span>0.8</td><td class="num"><span class="bar" style="--w:1.9;--c:var(--at)"></span>0.7</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.8;--c:var(--ch)"></span>1.9</td><td class="num"><span class="bar" style="--w:8.4;--c:var(--at)"></span>3.4</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> ekonomi perilaku dan eksperimental (Zurich, Innsbruck) sangat menonjol, disusul perdagangan, makro-keuangan (BIS, SNB, Lausanne), dan tenaga kerja.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>University of Zurich</td><td><span class="tag ch">Swiss</span></td><td class="num">244</td><td class="num">85</td><td class="num">18</td></tr>
+<tr><td>ETH Zurich</td><td><span class="tag ch">Swiss</span></td><td class="num">147</td><td class="num">16</td><td class="num">3</td></tr>
+<tr><td>University of Lausanne</td><td><span class="tag ch">Swiss</span></td><td class="num">128</td><td class="num">25</td><td class="num">5</td></tr>
+<tr><td>University of St.Gallen</td><td><span class="tag ch">Swiss</span></td><td class="num">83</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>University of Vienna</td><td><span class="tag at">Austria</span></td><td class="num">77</td><td class="num">7</td><td class="num">4</td></tr>
+<tr><td>Bank for International Settlements</td><td><span class="tag ch">Swiss</span></td><td class="num">66</td><td class="num">11</td><td class="num">1</td></tr>
+<tr><td>University of Bern</td><td><span class="tag ch">Swiss</span></td><td class="num">64</td><td class="num">9</td><td class="num">0</td></tr>
+<tr><td>University of Geneva</td><td><span class="tag ch">Swiss</span></td><td class="num">60</td><td class="num">14</td><td class="num">1</td></tr>
+<tr><td>Vienna University of Economics and Business</td><td><span class="tag at">Austria</span></td><td class="num">54</td><td class="num">5</td><td class="num">4</td></tr>
+<tr><td>University of Basel</td><td><span class="tag ch">Swiss</span></td><td class="num">46</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>Universität Innsbruck</td><td><span class="tag at">Austria</span></td><td class="num">40</td><td class="num">5</td><td class="num">3</td></tr>
+<tr><td>Swiss National Bank</td><td><span class="tag ch">Swiss</span></td><td class="num">37</td><td class="num">5</td><td class="num">0</td></tr>
+<tr><td>Graduate Institute of International and Development Studies</td><td><span class="tag ch">Swiss</span></td><td class="num">36</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Università della Svizzera italiana</td><td><span class="tag ch">Swiss</span></td><td class="num">34</td><td class="num">9</td><td class="num">2</td></tr>
+<tr><td>Central European University</td><td><span class="tag at">Austria</span></td><td class="num">33</td><td class="num">15</td><td class="num">2</td></tr>
+<tr><td>Johannes Kepler University of Linz</td><td><span class="tag at">Austria</span></td><td class="num">27</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td>École Polytechnique Fédérale de Lausanne</td><td><span class="tag ch">Swiss</span></td><td class="num">22</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Institut für Höhere Studien - Institute for Advanced Studies (IHS)</td><td><span class="tag at">Austria</span></td><td class="num">18</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>University of Fribourg</td><td><span class="tag ch">Swiss</span></td><td class="num">15</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Austrian Institute of Economic Research</td><td><span class="tag at">Austria</span></td><td class="num">14</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>University of Graz</td><td><span class="tag at">Austria</span></td><td class="num">11</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>University of Salzburg</td><td><span class="tag at">Austria</span></td><td class="num">9</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>TU Wien</td><td><span class="tag at">Austria</span></td><td class="num">9</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>ZHAW Zurich University of Applied Sciences</td><td><span class="tag ch">Swiss</span></td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> University of Zurich jauh di depan dengan porsi Top 5 sangat tinggi, disusul ETH, Lausanne, St. Gallen, dan Universitas Wina. Swiss Finance Institute tidak dihitung karena berupa jaringan.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Ernst Fehr</td><td>Foundations of Human Sociality</td><td class="sm">Oxford University Press, 2004</td><td>Bahasa Inggris</td><td class="sm">1009 sitasi (OpenAlex)</td></tr>
+<tr><td>Steven R. G. Ongena</td><td>Microeconometrics of Banking</td><td class="sm">Oxford University Press, 2009</td><td>Bahasa Inggris</td><td class="sm">414 sitasi (OpenAlex)</td></tr>
+<tr><td>Nikolaus Hautsch</td><td>Econometrics of Financial High-Frequency Data</td><td class="sm">Springer, 2011</td><td>Bahasa Inggris</td><td class="sm">238 sitasi (OpenAlex)</td></tr>
+<tr><td>Josef Zweimüller</td><td>Income Distribution in Macroeconomic Models</td><td class="sm">Princeton University Press, 2005</td><td>Bahasa Inggris</td><td class="sm">147 sitasi (OpenAlex)</td></tr>
+<tr><td>Andrea Michaela Weber</td><td>Active Labor Market Policies in Europe</td><td class="sm">Springer, 2007</td><td>Bahasa Inggris</td><td class="sm">110 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans‐Joachim Voth</td><td>Prometheus Shackled: Goldsmith Banks and England&#x27;s Financial Revolution after 1700</td><td class="sm">Oxford University Press, 2013</td><td>Bahasa Inggris</td><td class="sm">103 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans‐Joachim Voth</td><td>Institutions and Economic Performance</td><td class="sm">Harvard University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">76 sitasi (OpenAlex)</td></tr>
+<tr><td>Markus Lampe</td><td>A Land of Milk and Butter: How Elites Created the Modern Danish Dairy Industry</td><td class="sm">University of Chicago Press, 2017</td><td>Bahasa Inggris</td><td class="sm">74 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans‐Joachim Voth</td><td>Lending to the Borrower from Hell: Debt, Taxes, and Default in the Age of Philip II</td><td class="sm">Princeton University Press, 2014</td><td>Bahasa Inggris</td><td class="sm">52 sitasi (OpenAlex)</td></tr>
+<tr><td>Dominic Rohner</td><td>The Peace Formula: Voice, Work and Warranties, Not Violence</td><td class="sm">Cambridge University Press, 2024</td><td>Bahasa Inggris</td><td class="sm">27 sitasi (OpenAlex)</td></tr>
+<tr><td>Nikolaus Hautsch</td><td>Applied Quantitative Finance</td><td class="sm">Springer, 2008</td><td>Bahasa Inggris</td><td class="sm">24 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans Gersbach</td><td>Designing Democracy</td><td class="sm">Springer, 2005</td><td>Bahasa Inggris</td><td class="sm">23 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans‐Joachim Voth</td><td>European Capital Markets</td><td class="sm">Palgrave Macmillan UK, 2000</td><td>Bahasa Inggris</td><td class="sm">19 sitasi (OpenAlex)</td></tr>
+<tr><td>Lorenzo Casaburi</td><td>Introduction to Development Engineering: A Framework with Applications from the Field</td><td class="sm">Springer, 2022</td><td>Bahasa Inggris</td><td class="sm">16 sitasi (OpenAlex)</td></tr>
+<tr><td>Dominic Rohner</td><td>Predicting the Future in Science, Economics, and Politics</td><td class="sm">Edward Elgar Publishing, 2014</td><td>Bahasa Inggris</td><td class="sm">15 sitasi (OpenAlex)</td></tr>
+<tr><td>Patrick Gagliardini</td><td>Granularity Theory with Applications to Finance and Insurance</td><td class="sm">Cambridge University Press, 2014</td><td>Bahasa Inggris</td><td class="sm">15 sitasi (OpenAlex)</td></tr>
+<tr><td>Hans Gersbach</td><td>Redesigning Democracy</td><td class="sm">Springer, 2017</td><td>Bahasa Inggris</td><td class="sm">14 sitasi (OpenAlex)</td></tr>
+<tr><td>Felix Kübler</td><td>Computational Aspects of General Equilibrium Theory</td><td class="sm">Springer, 2008</td><td>Bahasa Inggris</td><td class="sm">14 sitasi (OpenAlex)</td></tr>
+<tr><td>Ernst Fehr</td><td>The Neurobiology of Trust and Social Decision-Making</td><td class="sm">Oxford University Press, 2017</td><td>Bahasa Inggris</td><td class="sm">12 sitasi (OpenAlex)</td></tr>
+<tr><td>Steven R. G. Ongena</td><td>Banking and Financial Markets: How Banks and Financial Technology Are Reshaping Financial Markets</td><td class="sm">Palgrave Macmillan studies in banking and financial institutions, 2019</td><td>Bahasa Inggris</td><td class="sm">8 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Swiss atau Austria, dengan minimal 4 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026. Paling banyak 30 untuk Swiss dan 15 untuk Austria.</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="ch" aria-pressed="false">Swiss</button><button type="button" data-f="at" aria-pressed="false">Austria</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5023874785" target="_blank" rel="noopener">Ernst Fehr</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi eksperimental</td><td class="num">15</td><td class="num">7</td><td class="sm">J. the European Economic Association (4), American Economic Review (4), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5012358025" target="_blank" rel="noopener">Josef Zweimüller</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Pasar tenaga kerja</td><td class="num">13</td><td class="num">6</td><td class="sm">Review of Economic Studies (3), J. the European Economic Association (2), AEJ Economic Policy (2)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5038960714" target="_blank" rel="noopener">Matthias Sutter</a><sup class="u">*</sup></td><td><span class="tag at">Austria</span></td><td>Universität Innsbruck (juga Max Planck Bonn, Köln)</td><td>Ekonomi eksperimental</td><td class="num">17</td><td class="num">4</td><td class="sm">J. Public Economics (5), Economic Journal (4), Review of Economics and Statistics (4)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5113226257" target="_blank" rel="noopener">Mathias Thoenig</a></td><td><span class="tag ch">Swiss</span></td><td>University of Lausanne</td><td>Konflik, perdagangan</td><td class="num">11</td><td class="num">6</td><td class="sm">American Economic Review (4), Review of Economics and Statistics (2), Econometrica (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5022172112" target="_blank" rel="noopener">Felix Kübler</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Teori makro</td><td class="num">13</td><td class="num">5</td><td class="sm">J. Economic Theory (3), Review of Economic Studies (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5079145278" target="_blank" rel="noopener">Dominic Rohner</a></td><td><span class="tag ch">Swiss</span></td><td>University of Lausanne</td><td>Konflik politik, tata kelola</td><td class="num">10</td><td class="num">4</td><td class="sm">American Economic Review (2), J. Development Economics (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5064565742" target="_blank" rel="noopener">Hans‐Joachim Voth</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Pemilu, partisipasi politik</td><td class="num">7</td><td class="num">5</td><td class="sm">Review of Economic Studies (2), J. Political Economy (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5071976656" target="_blank" rel="noopener">Björn Bartling</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi eksperimental</td><td class="num">11</td><td class="num">3</td><td class="sm">Economic Journal (3), Review of Economics and Statistics (2), J. Public Economics (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5022100892" target="_blank" rel="noopener">David Yanagizawa-Drott</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi keluarga, gender</td><td class="num">8</td><td class="num">4</td><td class="sm">J. the European Economic Association (3), Quarterly J. Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5020377010" target="_blank" rel="noopener">Elliott Ash</a></td><td><span class="tag ch">Swiss</span></td><td>ETH Zurich</td><td>Hukum dan ekonomi, teks sebagai data</td><td class="num">12</td><td class="num">2</td><td class="sm">Economic Journal (3), AEJ Applied Economics (2), AEJ Economic Policy (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5059834899" target="_blank" rel="noopener">Philippe Bacchetta</a></td><td><span class="tag ch">Swiss</span></td><td>University of Lausanne</td><td>Perdagangan internasional</td><td class="num">11</td><td class="num">2</td><td class="sm">J. International Economics (6), Review of Economic Studies (2), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5060691488" target="_blank" rel="noopener">David Dorn</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Perdagangan internasional</td><td class="num">6</td><td class="num">4</td><td class="sm">Quarterly J. Economics (2), American Economic Review (2), J. Labor Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5026121976" target="_blank" rel="noopener">Andreas Fuster</a><sup class="u">*</sup></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Pasar perumahan</td><td class="num">8</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Review of Economics and Statistics (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5023776922" target="_blank" rel="noopener">Peter H Egger</a></td><td><span class="tag ch">Swiss</span></td><td>ETH Zurich</td><td>Perdagangan internasional</td><td class="num">12</td><td class="num">1</td><td class="sm">J. International Economics (4), Economic Journal (1), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5007577221" target="_blank" rel="noopener">Nick Netzer</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi perilaku, keputusan</td><td class="num">8</td><td class="num">3</td><td class="sm">J. Political Economy (2), J. Economic Theory (2), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5012804414" target="_blank" rel="noopener">Roberto A. Weber</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi eksperimental</td><td class="num">9</td><td class="num">2</td><td class="sm">J. the European Economic Association (2), Economic Journal (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5057039236" target="_blank" rel="noopener">Lorenzo Casaburi</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Risiko pertanian</td><td class="num">5</td><td class="num">4</td><td class="sm">American Economic Review (3), Quarterly J. Economics (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5007658286" target="_blank" rel="noopener">Kenza Benhima</a></td><td><span class="tag ch">Swiss</span></td><td>University of Lausanne</td><td>Makro internasional, keuangan</td><td class="num">11</td><td class="num">1</td><td class="sm">J. Monetary Economics (3), J. International Economics (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a="3"><td><a href="https://openalex.org/authors/A5102817803" target="_blank" rel="noopener">Simon Scheidegger</a></td><td><span class="tag ch">Swiss</span></td><td>University of Lausanne</td><td>Model iklim komputasi</td><td class="num">6</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Econometrica (1), J. the European Economic Association (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5001163115" target="_blank" rel="noopener">Sandro Ambuehl</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi perilaku, keputusan</td><td class="num">6</td><td class="num">3</td><td class="sm">American Economic Review (3), Review of Economics and Statistics (2), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5001011963" target="_blank" rel="noopener">Marek Pycia</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Desain pasar, voting</td><td class="num">6</td><td class="num">3</td><td class="sm">Econometrica (2), AEJ Microeconomics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a="1"><td><a href="https://openalex.org/authors/A5065432388" target="_blank" rel="noopener">Ádám Szeidl</a></td><td><span class="tag at">Austria</span></td><td>Central European University</td><td>Jaringan, perdagangan</td><td class="num">4</td><td class="num">4</td><td class="sm">American Economic Review (2), Quarterly J. Economics (1), Econometrica (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5025536485" target="_blank" rel="noopener">Maarten C. W. Janssen</a></td><td><span class="tag at">Austria</span></td><td>University of Vienna</td><td>Organisasi industri, persaingan</td><td class="num">10</td><td class="num">1</td><td class="sm">AEJ Microeconomics (4), Economic Journal (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5088788655" target="_blank" rel="noopener">Steven R. G. Ongena</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Perbankan</td><td class="num">7</td><td class="num">2</td><td class="sm">J. International Economics (2), Econometrica (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5013550740" target="_blank" rel="noopener">Patrick Gagliardini</a></td><td><span class="tag ch">Swiss</span></td><td>Università della Svizzera italiana</td><td>Ekonometrika</td><td class="num">7</td><td class="num">2</td><td class="sm">J. Econometrics (5), Econometrica (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5066992571" target="_blank" rel="noopener">Raphael A. Auer</a></td><td><span class="tag ch">Swiss</span></td><td>Bank for International Settlements</td><td>Perdagangan internasional</td><td class="num">7</td><td class="num">2</td><td class="sm">J. International Economics (2), Review of Economics and Statistics (1), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a="1"><td><a href="https://openalex.org/authors/A5052296785" target="_blank" rel="noopener">Monika Mrázová</a></td><td><span class="tag ch">Swiss</span></td><td>University of Geneva</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), Econometrica (1), J. the European Economic Association (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5029496610" target="_blank" rel="noopener">Hans Gersbach</a></td><td><span class="tag ch">Swiss</span></td><td>ETH Zurich</td><td>Desain pasar, voting</td><td class="num">9</td><td class="num">1</td><td class="sm">J. Economic Theory (3), J. Monetary Economics (2), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5065292179" target="_blank" rel="noopener">Andrea Michaela Weber</a></td><td><span class="tag at">Austria</span></td><td>Central European University</td><td>Pasar tenaga kerja</td><td class="num">7</td><td class="num">2</td><td class="sm">J. the European Economic Association (1), Econometrica (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5063379043" target="_blank" rel="noopener">Ulf Zölitz</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi pendidikan</td><td class="num">6</td><td class="num">2</td><td class="sm">J. the European Economic Association (1), J. Labor Economics (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5037735995" target="_blank" rel="noopener">David Hémous</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Pasar tenaga kerja</td><td class="num">6</td><td class="num">2</td><td class="sm">AEJ Macroeconomics (1), Review of Economic Studies (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5047097579" target="_blank" rel="noopener">Gregory S. Crawford</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Organisasi industri, persaingan</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (2), Econometrica (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5071963996" target="_blank" rel="noopener">Florian Scheuer</a></td><td><span class="tag ch">Swiss</span></td><td>University of Zurich</td><td>Ekonomi fiskal</td><td class="num">4</td><td class="num">3</td><td class="sm">Quarterly J. Economics (1), Review of Economic Studies (1), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="ch" data-a=""><td><a href="https://openalex.org/authors/A5089724538" target="_blank" rel="noopener">Patricia Funk</a></td><td><span class="tag ch">Swiss</span></td><td>Università della Svizzera italiana</td><td>Ekonomi politik</td><td class="num">5</td><td class="num">2</td><td class="sm">Quarterly J. Economics (1), Review of Economics and Statistics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5076721113" target="_blank" rel="noopener">Jean‐Robert Tyran</a><sup class="u">*</sup></td><td><span class="tag at">Austria</span></td><td>University of Vienna</td><td>Diskriminasi</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (2), AEJ Applied Economics (1), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a="1"><td><a href="https://openalex.org/authors/A5087869099" target="_blank" rel="noopener">Markus Lampe</a></td><td><span class="tag at">Austria</span></td><td>Vienna University of Economics and Business</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Development Economics (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="at" data-a="1"><td><a href="https://openalex.org/authors/A5047615575" target="_blank" rel="noopener">Alejandro Cuñat</a></td><td><span class="tag at">Austria</span></td><td>University of Vienna</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), J. the European Economic Association (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5077276057" target="_blank" rel="noopener">Melis Kartal</a></td><td><span class="tag at">Austria</span></td><td>Vienna University of Economics and Business</td><td>Ekonomi politik, media</td><td class="num">4</td><td class="num">1</td><td class="sm">American Economic Review (1), Economic Journal (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5045833916" target="_blank" rel="noopener">David Preinerstorfer</a><sup class="u">*</sup></td><td><span class="tag at">Austria</span></td><td>Vienna University of Economics and Business</td><td>Ekonometrika</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Econometrics (3), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a="2"><td><a href="https://openalex.org/authors/A5031323240" target="_blank" rel="noopener">Martin Halla</a><sup class="u">*</sup></td><td><span class="tag at">Austria</span></td><td>Vienna University of Economics and Business</td><td>Ekonomi publik, kesehatan</td><td class="num">5</td><td class="num">0</td><td class="sm">J. the European Economic Association (2), AEJ Applied Economics (1), J. Public Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5029467275" target="_blank" rel="noopener">Rudolf Kerschbamer</a></td><td><span class="tag at">Austria</span></td><td>Universität Innsbruck</td><td>Ekonomi publik</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Public Economics (3), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5016392196" target="_blank" rel="noopener">Wolfgang Frimmel</a></td><td><span class="tag at">Austria</span></td><td>Johannes Kepler University of Linz</td><td>Ekonomi publik</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Public Economics (3), J. Labor Economics (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5075178187" target="_blank" rel="noopener">Michael Kirchler</a></td><td><span class="tag at">Austria</span></td><td>Universität Innsbruck</td><td>Ekonomi eksperimental</td><td class="num">5</td><td class="num">0</td><td class="sm">Economic Journal (3), J. Public Economics (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5025510461" target="_blank" rel="noopener">Rudolf Winter‐Ebmer</a></td><td><span class="tag at">Austria</span></td><td>Johannes Kepler University of Linz</td><td>Ekonomi publik</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Public Economics (2), Economic Journal (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="at" data-a=""><td><a href="https://openalex.org/authors/A5021338864" target="_blank" rel="noopener">Nikolaus Hautsch</a></td><td><span class="tag at">Austria</span></td><td>University of Vienna</td><td>Ekonometrika</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Econometrics (4)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Swiss dan Austria.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Dorn, Egger, Thoenig, Mrázová, Auer, Szeidl. Area 3: Scheidegger (Lausanne). Untuk model sistem energi, cek IIASA (tidak muncul di jurnal ekonomi top).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: beasiswa Swiss untuk Indonesia, World Trade Institute.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
