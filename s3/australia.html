@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Australia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.au{color:var(--au)}:root{--au:#1f7a5a}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--au:#6cd1aa}}:root[data-theme="dark"]{--au:#6cd1aa}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Australia</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Australia dibanding departemen IE konvensional, apa bidang fokusnya, kampus mana yang kuat, siapa ekonomnya, dan buku apa yang mereka tulis?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Dept IE di Australia termasuk yang paling "konvensional" di antara negara yang kita bahas.</strong> Bahasanya Inggris, dosen-dosennya banyak lulusan AS dan Eropa, dan rekrutmennya lewat pasar kerja internasional. Kekhasannya ada di empat hal:</p>
+    <ul class="clean">
+      <li><strong>Fokus Asia-Pasifik dan Indonesia.</strong> ANU punya Indonesia Project (sejak 1965) yang menerbitkan <em>Bulletin of Indonesian Economic Studies</em>. Beberapa ekonom pembangunan meneliti Indonesia secara langsung (mis. Lisa Cameron, Melbourne).</li>
+      <li><strong>Ekonomi sumber daya dan komoditas.</strong> Ekspor bijih besi, batu bara, dan LNG membuat ekonomi pertambangan, pelabuhan curah, dan harga komoditas menjadi topik penting.</li>
+      <li><strong>Data administratif terintegrasi.</strong> Survei panel HILDA dan data gabungan pemerintah (PLIDA, dulu MADIP)<sup class="u">*</sup> dipakai untuk riset tenaga kerja, kesehatan, dan pajak.</li>
+      <li><strong>Sistem PhD campuran.</strong> Warisan Inggris (PhD berbasis tesis 3–4 tahun) kini dipadu tahun kuliah ala AS di dept-dept top<sup class="u">*</sup>.</li>
+    </ul>
+    <p>Dalam angka: 819 artikel di 20 jurnal top selama 2014–2026, 119 di Top 5 (15%). Monash paling banyak artikel; Melbourne dan UNSW paling banyak Top 5.</p>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi di Australia</th><th>Beda?</th></tr></thead><tbody>
+    <tr><td>Kurikulum inti</td><td>Standar internasional. Dept top (ANU, Monash, UNSW, Melbourne, Sydney, UQ) mewajibkan kuliah inti mikro, makro, ekonometrika di awal PhD<sup class="u">*</sup>.</td><td>Tidak</td></tr>
+    <tr><td>Lama PhD</td><td>Biasanya 3–4 tahun, lebih pendek dari AS (5–6 tahun). Sering didahului magister riset atau honours.</td><td>Ya</td></tr>
+    <tr><td>Pendanaan</td><td>Beasiswa Research Training Program; untuk mahasiswa Indonesia ada Australia Awards dan LPDP<sup class="u">*</sup>.</td><td>Topik praktis</td></tr>
+    <tr><td>Kekuatan riset</td><td>Ekonometrika (Monash), desain pasar dan IO (Melbourne, UNSW), ekonomi eksperimental (Monash, UNSW, ANU), pembangunan Asia (ANU, Monash, Melbourne).</td><td>Penekanan</td></tr>
+    <tr><td>Kedekatan kebijakan</td><td>Reserve Bank of Australia, Treasury, Productivity Commission, ACCC (regulator persaingan), Grattan Institute.</td><td>Topik</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Di mana sumber daya, transportasi, dan iklim dikaji?</h2>
+  <div class="tbl"><table><thead><tr><th>Topik</th><th>Unit yang biasanya mengkaji</th><th>Contoh</th></tr></thead><tbody>
+    <tr><td>Pembangunan Indonesia</td><td>ANU Crawford School (Arndt-Corden Department of Economics, Indonesia Project)</td><td><a href="https://crawford.anu.edu.au/indonesia-project/research-publications" target="_blank" rel="noopener">ANU Indonesia Project</a></td></tr>
+    <tr><td>Pertambangan, komoditas</td><td>Sekolah bisnis dan ekonomi di Australia Barat</td><td>UWA, Curtin<sup class="u">*</sup></td></tr>
+    <tr><td>Transportasi, logistik</td><td>Institut studi transportasi</td><td>Institute of Transport and Logistics Studies, University of Sydney<sup class="u">*</sup></td></tr>
+    <tr><td>Iklim dan energi</td><td>ANU Crawford School (Centre for Climate and Energy Policy)<sup class="u">*</sup></td><td>Ross Garnaut, Frank Jotzo<sup class="u">*</sup></td></tr>
+    <tr><td>Kesehatan</td><td>Monash Centre for Health Economics, Melbourne Institute<sup class="u">*</sup></td><td>Riset dengan data HILDA dan Medicare</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1, transportasi laut–kereta × potensi komoditas.</strong> Australia sangat cocok untuk sisi komoditas: ekspor curah lewat kereta tambang ke pelabuhan (Pilbara, Queensland) adalah contoh nyata sistem laut–kereta. Ada juga pusat studi transportasi di Sydney dan ekonomi perdagangan di Melbourne dan Monash.</p>
+    <p><strong>Area 2, pembiayaan dan layanan kanker.</strong> Sistem Medicare dan data terintegrasi; Monash dan Melbourne Institute kuat di ekonomi kesehatan.</p>
+    <p><strong>Area 3, polusi lintas sektor × keuangan hijau.</strong> ANU (kebijakan iklim dan energi) dan riset pasar listrik.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> Australia adalah rute paling mudah secara bahasa dan beasiswa (Australia Awards, LPDP), dan paling dekat dengan riset tentang Indonesia. Untuk selera model struktural dan dinamis, ANU (Stachurski, Iskhakov) dan IO di Melbourne/UNSW paling cocok.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Australia paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Australia. Jumlahnya: Australia 819 artikel (119 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Australia %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:52.2;--c:var(--au)"></span>20.9</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:16.8;--c:var(--au)"></span>6.7</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:26.9;--c:var(--au)"></span>10.7</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:11.9;--c:var(--au)"></span>4.8</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:36.3;--c:var(--au)"></span>14.5</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:16.5;--c:var(--au)"></span>6.6</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:9.2;--c:var(--au)"></span>3.7</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:4.3;--c:var(--au)"></span>1.7</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:10.1;--c:var(--au)"></span>4.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong></p><ul class="clean">
+      <li><strong>Ekonometrika dan teori</strong> paling besar porsinya: ekonometrika Monash (Gao, Peng, Frazier, Westerlund di Deakin) dan teori/desain pasar di Melbourne, UNSW, dan ANU.</li>
+      <li><strong>Ekonomi pembangunan cukup besar</strong> dibanding Jepang, dengan fokus Asia Selatan dan Tenggara (Monash, ANU, Melbourne).</li>
+      <li><strong>Mikro terapan dan eksperimen</strong> kuat: ekonomi eksperimental (List, Islam, Leibbrandt), tenaga kerja, pendidikan.</li>
+      <li><strong>Output stabil</strong>: 50–85 artikel per tahun, tanpa penurunan seperti Rusia.</li></ul></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>Monash University</td><td class="num">195</td><td class="num">19</td><td class="num">13</td></tr>
+<tr><td>The University of Melbourne</td><td class="num">141</td><td class="num">28</td><td class="num">9</td></tr>
+<tr><td>UNSW Sydney</td><td class="num">129</td><td class="num">26</td><td class="num">8</td></tr>
+<tr><td>Australian National University</td><td class="num">98</td><td class="num">18</td><td class="num">9</td></tr>
+<tr><td>The University of Sydney</td><td class="num">91</td><td class="num">11</td><td class="num">2</td></tr>
+<tr><td>The University of Queensland</td><td class="num">69</td><td class="num">7</td><td class="num">4</td></tr>
+<tr><td>University of Technology Sydney</td><td class="num">51</td><td class="num">4</td><td class="num">2</td></tr>
+<tr><td>Deakin University</td><td class="num">47</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>The University of Adelaide</td><td class="num">20</td><td class="num">6</td><td class="num">0</td></tr>
+<tr><td>The University of Western Australia</td><td class="num">20</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>Macquarie University</td><td class="num">17</td><td class="num">3</td><td class="num">1</td></tr>
+<tr><td>Centre for Population Ageing Research</td><td class="num">11</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>RMIT University</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>ARC Centre of Excellence for Children and Families over the Life Course</td><td class="num">8</td><td class="num">1</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Monash paling banyak artikel (terutama ekonometrika dan pembangunan). Melbourne dan UNSW paling banyak Top 5. ANU kecil secara jumlah tetapi kuat di teori dan kebijakan Asia-Pasifik. Lapis berikutnya: Sydney, Queensland, UTS, Deakin.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dari ekonom di daftar</h2>
+  <div class="prose"><p>Ekonom Australia menulis langsung dalam bahasa Inggris, jadi pertanyaan terjemahannya terbalik: beberapa buku mereka justru diterjemahkan ke bahasa lain, misalnya bahasa Jepang. Daftar di bawah memilih buku ajar dan monograf yang paling relevan; laporan, kertas kerja, dan disertasi tidak dimasukkan.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>John Stachurski</td><td>Economic Dynamics: Theory and Computation</td><td class="sm">MIT Press, 2009; ed. 2 2022</td><td>Asli bahasa Inggris</td><td class="sm">Model dinamis dan komputasi; cocok untuk selera model struktural</td></tr>
+<tr><td>John Stachurski</td><td>Economic Networks: Theory and Computation</td><td class="sm">Cambridge UP, 2024</td><td>Asli bahasa Inggris</td><td class="sm">Bersama T. Sargent; jaringan produksi, relevan untuk Area 1</td></tr>
+<tr><td>John Stachurski</td><td>Dynamic Programming: Finite States</td><td class="sm">Cambridge UP, 2025</td><td>Asli bahasa Inggris</td><td class="sm">Bersama T. Sargent</td></tr>
+<tr><td>George J. Mailath</td><td>Repeated Games and Reputations</td><td class="sm">Oxford UP, 2006</td><td>Asli bahasa Inggris</td><td class="sm">Bersama L. Samuelson</td></tr>
+<tr><td>George J. Mailath</td><td>Modeling Strategic Behavior: A Graduate Introduction to Game Theory and Mechanism Design</td><td class="sm">World Scientific, 2018</td><td>Asli bahasa Inggris</td><td class="sm">Buku ajar S3</td></tr>
+<tr><td>Jacob K. Goeree</td><td>Quantal Response Equilibrium: A Stochastic Theory of Games</td><td class="sm">Princeton UP, 2016</td><td>Asli bahasa Inggris</td><td class="sm">Bersama C. Holt &amp; T. Palfrey</td></tr>
+<tr><td>Anthony J. Venables</td><td>The Spatial Economy: Cities, Regions, and International Trade</td><td class="sm">MIT Press, 1999</td><td>Asli bahasa Inggris</td><td class="sm">Bersama Fujita &amp; Krugman. Diterjemahkan ke bahasa Jepang (『空間経済学』, Toyo Keizai, 2000). Relevan untuk Area 1</td></tr>
+<tr><td>Anthony J. Venables</td><td>Multinational Firms in the World Economy</td><td class="sm">Princeton UP, 2004</td><td>Asli bahasa Inggris</td><td class="sm">Bersama G. Barba Navaretti</td></tr>
+<tr><td>Yves Zenou</td><td>Urban Labor Economics</td><td class="sm">Cambridge UP, 2009</td><td>Asli bahasa Inggris</td><td class="sm"></td></tr>
+<tr><td>Jiti Gao</td><td>Nonlinear Time Series: Semiparametric and Nonparametric Methods</td><td class="sm">Chapman &amp; Hall/CRC, 2007</td><td>Asli bahasa Inggris</td><td class="sm"></td></tr>
+<tr><td>Xin Meng</td><td>Labour Market Reform in China</td><td class="sm">Cambridge UP, 2000</td><td>Asli bahasa Inggris</td><td class="sm"></td></tr>
+<tr><td>John A. List</td><td>Microeconomics / Macroeconomics</td><td class="sm">Pearson</td><td>Asli bahasa Inggris</td><td class="sm">Bersama Acemoglu &amp; Laibson; diterjemahkan ke bahasa Jepang (Toyo Keizai, 2019)</td></tr>
+<tr><td>Lionel Page</td><td>Optimally Irrational: The Good Reasons We Behave the Way We Do</td><td class="sm">Cambridge UP, 2022</td><td>Asli bahasa Inggris</td><td class="sm">Buku populer ekonomi perilaku</td></tr>
+<tr><td>Asad Islam</td><td>Economics of Sex Work in Bangladesh</td><td class="sm">Oxford UP, 2016</td><td>Asli bahasa Inggris</td><td class="sm">Bersama penulis lain</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom. Beberapa penulis (Venables, List, Mailath) menulis sebagian buku sebelum berbasis di Australia.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Australia, dengan minimal 4 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026 saat berafiliasi di Australia. Beberapa nama besar punya jabatan ganda (paruh waktu di Australia, utama di luar negeri); mereka diberi tanda dan keterangan.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5017376589" target="_blank" rel="noopener">Yves Zénou</a></td><td>Monash University</td><td>Jaringan sosial, ekonomi perkotaan</td><td class="num">21</td><td class="num">7</td><td class="sm">J. Economic Theory (5), AEJ Microeconomics (3), RAND J. Economics (2)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5083530241" target="_blank" rel="noopener">John A. List</a><sup class="u">*</sup></td><td>Australian National University (paruh waktu; utama di University of Chicago)</td><td>Ekonomi eksperimental</td><td class="num">10</td><td class="num">6</td><td class="sm">Review of Economic Studies (3), J. Political Economy (3), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5065659844" target="_blank" rel="noopener">Jiti Gao</a></td><td>Monash University</td><td>Ekonometrika</td><td class="num">21</td><td class="num">0</td><td class="sm">J. Econometrics (21)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5072804629" target="_blank" rel="noopener">Simon Loertscher</a></td><td>The University of Melbourne</td><td>Desain pasar, IO</td><td class="num">11</td><td class="num">3</td><td class="sm">J. Economic Theory (4), AEJ Microeconomics (2), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5006435210" target="_blank" rel="noopener">Pauline A. Grosjean</a></td><td>UNSW Sydney</td><td>Budaya dan ekonomi</td><td class="num">8</td><td class="num">4</td><td class="sm">American Economic Review (2), J. the European Economic Association (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5054240727" target="_blank" rel="noopener">Michael P. Keane</a><sup class="u">*</sup></td><td>UNSW Sydney</td><td>Model struktural, ekonometrika</td><td class="num">10</td><td class="num">2</td><td class="sm">J. Econometrics (5), Economic Journal (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5053028903" target="_blank" rel="noopener">David Byrne</a></td><td>The University of Melbourne</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">3</td><td class="sm">Review of Economics and Statistics (2), American Economic Review (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5053765396" target="_blank" rel="noopener">Gabriele Gratton</a></td><td>UNSW Sydney</td><td>Political Theory and Democracy</td><td class="num">6</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Economic Journal (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5032509223" target="_blank" rel="noopener">Bin Peng</a></td><td>Monash University</td><td>Ekonometrika</td><td class="num">11</td><td class="num">0</td><td class="sm">J. Econometrics (11)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5012481605" target="_blank" rel="noopener">Fedor Iskhakov</a></td><td>Australian National University</td><td>Model struktural dinamis</td><td class="num">4</td><td class="num">3</td><td class="sm">J. Political Economy (1), J. Econometrics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5041718280" target="_blank" rel="noopener">Shyamal Chowdhury</a></td><td>Australian National University</td><td>Ekonomi eksperimental</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Public Economics (2), Econometrica (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5070527085" target="_blank" rel="noopener">Jacob K. Goeree</a></td><td>UNSW Sydney</td><td>Teori lelang</td><td class="num">5</td><td class="num">2</td><td class="sm">Economic Journal (1), J. the European Economic Association (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5107479283" target="_blank" rel="noopener">Anton Kolotilin</a></td><td>UNSW Sydney</td><td>Teori permainan</td><td class="num">3</td><td class="num">3</td><td class="sm">J. Political Economy (1), Review of Economic Studies (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5060737145" target="_blank" rel="noopener">Antonio Rosato</a></td><td>The University of Queensland</td><td>Teori lelang</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (2), J. Economic Theory (2), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5047959069" target="_blank" rel="noopener">John Stachurski</a></td><td>Australian National University</td><td>Teori ekonomi</td><td class="num">9</td><td class="num">0</td><td class="sm">J. Economic Theory (9)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5073987339" target="_blank" rel="noopener">Simon Harold Grant</a></td><td>Australian National University</td><td>Teori ekonomi</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Economic Theory (3), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5037962814" target="_blank" rel="noopener">Adeline Delavande</a></td><td>University of Technology Sydney</td><td>Ekonomi pendidikan</td><td class="num">6</td><td class="num">1</td><td class="sm">Economic Journal (3), J. Political Economy (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5103238589" target="_blank" rel="noopener">Joakim Westerlund</a></td><td>Deakin University</td><td>Ekonometrika</td><td class="num">8</td><td class="num">0</td><td class="sm">J. Econometrics (8)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5069962916" target="_blank" rel="noopener">Lisa Cameron</a></td><td>The University of Melbourne</td><td>Pembangunan (banyak tentang Indonesia)</td><td class="num">6</td><td class="num">1</td><td class="sm">J. Development Economics (3), Economic Journal (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5068641067" target="_blank" rel="noopener">Bruce Preston</a><sup class="u">*</sup></td><td>UNSW Sydney</td><td>Kebijakan moneter</td><td class="num">4</td><td class="num">2</td><td class="sm">AEJ Macroeconomics (1), American Economic Review (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5025763287" target="_blank" rel="noopener">Philip Ushchev</a><sup class="u">*</sup></td><td>Monash University</td><td>Perdagangan, persaingan monopolistik</td><td class="num">4</td><td class="num">2</td><td class="sm">J. Economic Theory (1), Econometrica (1), J. Political Economy (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5027895940" target="_blank" rel="noopener">Ippei Fujiwara</a><sup class="u">*</sup></td><td>Australian National University (juga Keio)</td><td>Makro-moneter</td><td class="num">6</td><td class="num">1</td><td class="sm">J. Monetary Economics (3), J. International Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5011364024" target="_blank" rel="noopener">Asad Islam</a></td><td>Monash University</td><td>Ekonomi eksperimental</td><td class="num">8</td><td class="num">0</td><td class="sm">J. Development Economics (3), Economic Journal (3), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5042125848" target="_blank" rel="noopener">Arthur Campbell</a></td><td>Monash University</td><td>Organisasi industri</td><td class="num">6</td><td class="num">1</td><td class="sm">RAND J. Economics (3), J. Political Economy (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5075980651" target="_blank" rel="noopener">Tom S. Wilkening</a></td><td>The University of Melbourne</td><td>Teori lelang</td><td class="num">4</td><td class="num">2</td><td class="sm">American Economic Review (1), J. Political Economy (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5052820942" target="_blank" rel="noopener">Chris Edmond</a></td><td>The University of Melbourne</td><td>Perdagangan internasional</td><td class="num">3</td><td class="num">2</td><td class="sm">American Economic Review (1), J. Political Economy (1), J. Economic Theory (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a="3"><td><a href="https://openalex.org/authors/A5102729000" target="_blank" rel="noopener">Leslie Martin</a></td><td>The University of Melbourne</td><td>Lingkungan, energi</td><td class="num">3</td><td class="num">2</td><td class="sm">American Economic Review (1), Review of Economics and Statistics (1), Quarterly J. Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5040834324" target="_blank" rel="noopener">Lionel Page</a><sup class="u">*</sup></td><td>The University of Queensland</td><td>Sports Analytics and Performance</td><td class="num">5</td><td class="num">1</td><td class="sm">Economic Journal (2), Review of Economics and Statistics (1), J. Public Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5110738785" target="_blank" rel="noopener">George J. Mailath</a></td><td>Australian National University</td><td>Desain pasar, voting</td><td class="num">3</td><td class="num">2</td><td class="sm">American Economic Review (1), Economic Journal (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5081395374" target="_blank" rel="noopener">Sephorah Mangin</a></td><td>Australian National University</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Economic Theory (2), J. Monetary Economics (1), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5036188703" target="_blank" rel="noopener">Jingni Yang</a><sup class="u">*</sup></td><td>The University of Sydney</td><td>Ekonomi perilaku, keputusan</td><td class="num">3</td><td class="num">2</td><td class="sm">Econometrica (2), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5074009517" target="_blank" rel="noopener">David T. Frazier</a></td><td>Monash University</td><td>Ekonometrika</td><td class="num">7</td><td class="num">0</td><td class="sm">J. Econometrics (7)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5056114255" target="_blank" rel="noopener">Andreas Leibbrandt</a></td><td>Monash University</td><td>Ekonomi eksperimental</td><td class="num">4</td><td class="num">1</td><td class="sm">Economic Journal (2), Review of Economic Studies (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5085356980" target="_blank" rel="noopener">John Romalis</a><sup class="u">*</sup></td><td>Macquarie University</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">J. International Economics (3), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5100641794" target="_blank" rel="noopener">Xin Meng</a></td><td>Australian National University</td><td>Tenaga kerja dan migrasi di China</td><td class="num">4</td><td class="num">1</td><td class="sm">Economic Journal (2), Review of Economic Studies (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5036029948" target="_blank" rel="noopener">Nicolas de Roos</a></td><td>The University of Sydney</td><td>Organisasi industri</td><td class="num">4</td><td class="num">1</td><td class="sm">RAND J. Economics (2), American Economic Review (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5074305284" target="_blank" rel="noopener">Rigissa Megalokonomou</a></td><td>The University of Queensland</td><td>Pasar tenaga kerja</td><td class="num">4</td><td class="num">1</td><td class="sm">American Economic Review (1), AEJ Applied Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5070934243" target="_blank" rel="noopener">Phillip McCalman</a></td><td>The University of Melbourne</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">J. International Economics (3), Econometrica (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5001034699" target="_blank" rel="noopener">Federico Masera</a></td><td>UNSW Sydney</td><td>Policing Practices and Perceptions</td><td class="num">4</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), AEJ Applied Economics (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5016659048" target="_blank" rel="noopener">Hasin Yousaf</a></td><td>UNSW Sydney</td><td>Gun Ownership and Violence Research</td><td class="num">4</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), J. the European Economic Association (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5040488043" target="_blank" rel="noopener">Christian Matthew Leister</a></td><td>Monash University</td><td>Teori permainan</td><td class="num">4</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), RAND J. Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5079869901" target="_blank" rel="noopener">Sushant Acharya</a></td><td>The University of Melbourne</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">J. International Economics (2), American Economic Review (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5086383420" target="_blank" rel="noopener">Sascha O. Becker</a><sup class="u">*</sup></td><td>Monash University (juga Warwick)</td><td>Migrasi</td><td class="num">3</td><td class="num">1</td><td class="sm">American Economic Review (1), J. the European Economic Association (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5101484323" target="_blank" rel="noopener">Satoshi Tanaka</a></td><td>The University of Queensland</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">0</td><td class="sm">AEJ Macroeconomics (2), J. Monetary Economics (2), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5008452204" target="_blank" rel="noopener">Anthony J. Venables</a><sup class="u">*</sup></td><td>Monash University (juga University of Oxford)</td><td>Perdagangan, ekonomi spasial</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Development Economics (1), Review of Economic Studies (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5046503193" target="_blank" rel="noopener">Michael Jetter</a></td><td>The University of Western Australia</td><td>Terrorism, Counterterrorism, and Political Violence</td><td class="num">5</td><td class="num">0</td><td class="sm">Economic Journal (2), J. Development Economics (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a="1"><td><a href="https://openalex.org/authors/A5103218091" target="_blank" rel="noopener">Horag Choi</a></td><td>Monash University</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">0</td><td class="sm">J. International Economics (4), J. Monetary Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5032550291" target="_blank" rel="noopener">Isa Emin Hafalir</a></td><td>University of Technology Sydney</td><td>Teori ekonomi</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Economic Theory (5)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5068981672" target="_blank" rel="noopener">Emilia Tjernström</a></td><td>Monash University</td><td>Ekonomi pembangunan</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Development Economics (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="au" data-a=""><td><a href="https://openalex.org/authors/A5022146600" target="_blank" rel="noopener">Xiaosong Wu</a></td><td>The University of Melbourne</td><td>Organisasi industri, persaingan</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Political Economy (1), RAND J. Economics (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Australia.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Venables (Monash, ekonomi spasial), Edmond, McCalman, Acharya (Melbourne), Romalis (Macquarie), Choi dan Tanaka untuk perdagangan. Untuk model struktural dan dinamis: Iskhakov dan Stachurski (ANU), Keane (UNSW). Lisa Cameron (Melbourne) banyak meneliti Indonesia.</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><a href="https://crawford.anu.edu.au/indonesia-project/research-publications" target="_blank" rel="noopener">ANU Indonesia Project</a> · <a href="https://en.wikipedia.org/wiki/Indonesia_Project" target="_blank" rel="noopener">Wikipedia: Indonesia Project</a> · <a href="https://www.tandfonline.com/journals/cbie20/about-this-journal" target="_blank" rel="noopener">BIES: Aims and scope</a></li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: struktur kuliah PhD di dept top, nama data PLIDA/MADIP, nama pusat riset transportasi, iklim, dan kesehatan, serta skema beasiswa.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
