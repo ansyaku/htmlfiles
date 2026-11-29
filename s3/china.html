@@ -82,7 +82,7 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
   <h1>Ilmu Ekonomi di China, Hong Kong, Taiwan</h1>
   <p class="lede prose">Pertanyaan 1: China sudah sangat maju di IT, perdagangan, dan produksi skala besar. Apakah departemen Ilmu Ekonomi (IE) di sana berbeda dari departemen IE konvensional (model AS/Eropa)? Pertanyaan 2: apa bidang fokus utama mereka, dan siapa ekonom di sana yang banyak terbit di jurnal top? Pertanyaan 3: adakah buku mereka yang sudah diterjemahkan ke bahasa Inggris?</p>
 </header>
-<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
 
 <div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
 <section>
@@ -199,32 +199,39 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
       <li><strong>Yang jarang</strong>: ekonomi transportasi dan model struktural industri berskala besar jarang muncul di jurnal-jurnal ini, sesuai temuan di tab Intro bahwa topik itu ada di sekolah lain.</li>
     </ul>
   </div>
-  <h3>Kampus dengan artikel terbanyak</h3>
+
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di kampus itu.</p>
   <div class="tbl">
     <table class="sortable">
-      <thead><tr><th data-sort="0">Kampus</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th></tr></thead>
+      <thead><tr><th data-sort="0">Kampus</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead>
       <tbody>
-        <tr><td>Peking University</td><td><span class="tag cn">China</span></td><td class="num">299</td><td class="num">31</td></tr>
-        <tr><td>Shanghai Univ. of Finance and Economics</td><td><span class="tag cn">China</span></td><td class="num">172</td><td class="num">12</td></tr>
-        <tr><td>HKUST</td><td><span class="tag hk">Hong Kong</span></td><td class="num">165</td><td class="num">19</td></tr>
-        <tr><td>University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">163</td><td class="num">31</td></tr>
-        <tr><td>Tsinghua University</td><td><span class="tag cn">China</span></td><td class="num">162</td><td class="num">18</td></tr>
-        <tr><td>Fudan University</td><td><span class="tag cn">China</span></td><td class="num">153</td><td class="num">12</td></tr>
-        <tr><td>Chinese University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">135</td><td class="num">24</td></tr>
-        <tr><td>Renmin University of China</td><td><span class="tag cn">China</span></td><td class="num">134</td><td class="num">8</td></tr>
-        <tr><td>Zhejiang University</td><td><span class="tag cn">China</span></td><td class="num">107</td><td class="num">7</td></tr>
-        <tr><td>Xiamen University (WISE)</td><td><span class="tag cn">China</span></td><td class="num">99</td><td class="num">7</td></tr>
-        <tr><td>Shanghai Jiao Tong University</td><td><span class="tag cn">China</span></td><td class="num">72</td><td class="num">7</td></tr>
-        <tr><td>CUHK-Shenzhen</td><td><span class="tag cn">China</span></td><td class="num">56</td><td class="num">7</td></tr>
-        <tr><td>Jinan University</td><td><span class="tag cn">China</span></td><td class="num">56</td><td class="num">4</td></tr>
-        <tr><td>City University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">54</td><td class="num">5</td></tr>
-        <tr><td>National Taiwan University</td><td><span class="tag tw">Taiwan</span></td><td class="num">41</td><td class="num">2</td></tr>
-        <tr><td>Academia Sinica (IEAS)</td><td><span class="tag tw">Taiwan</span></td><td class="num">34</td><td class="num">2</td></tr>
-        <tr><td>University of Macau</td><td><span class="tag mo">Makau</span></td><td class="num">33</td><td class="num">0</td></tr>
+        <tr><td>Peking University</td><td><span class="tag cn">China</span></td><td class="num">299</td><td class="num">31</td><td class="num">6</td></tr>
+        <tr><td>Shanghai Univ. of Finance and Economics</td><td><span class="tag cn">China</span></td><td class="num">172</td><td class="num">12</td><td class="num">0</td></tr>
+        <tr><td>HKUST</td><td><span class="tag hk">Hong Kong</span></td><td class="num">165</td><td class="num">19</td><td class="num">5</td></tr>
+        <tr><td>University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">163</td><td class="num">31</td><td class="num">9</td></tr>
+        <tr><td>Tsinghua University</td><td><span class="tag cn">China</span></td><td class="num">162</td><td class="num">18</td><td class="num">4</td></tr>
+        <tr><td>Fudan University</td><td><span class="tag cn">China</span></td><td class="num">153</td><td class="num">12</td><td class="num">3</td></tr>
+        <tr><td>Chinese University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">135</td><td class="num">24</td><td class="num">3</td></tr>
+        <tr><td>Renmin University of China</td><td><span class="tag cn">China</span></td><td class="num">134</td><td class="num">8</td><td class="num">1</td></tr>
+        <tr><td>Zhejiang University</td><td><span class="tag cn">China</span></td><td class="num">107</td><td class="num">7</td><td class="num">3</td></tr>
+        <tr><td>Xiamen University (WISE)</td><td><span class="tag cn">China</span></td><td class="num">99</td><td class="num">7</td><td class="num">0</td></tr>
+        <tr><td>Shanghai Jiao Tong University</td><td><span class="tag cn">China</span></td><td class="num">72</td><td class="num">7</td><td class="num">1</td></tr>
+        <tr><td>CUHK-Shenzhen</td><td><span class="tag cn">China</span></td><td class="num">56</td><td class="num">7</td><td class="num">0</td></tr>
+        <tr><td>Jinan University</td><td><span class="tag cn">China</span></td><td class="num">56</td><td class="num">4</td><td class="num">0</td></tr>
+        <tr><td>City University of Hong Kong</td><td><span class="tag hk">Hong Kong</span></td><td class="num">54</td><td class="num">5</td><td class="num">1</td></tr>
+        <tr><td>National Taiwan University</td><td><span class="tag tw">Taiwan</span></td><td class="num">41</td><td class="num">2</td><td class="num">5</td></tr>
+        <tr><td>Academia Sinica (IEAS)</td><td><span class="tag tw">Taiwan</span></td><td class="num">34</td><td class="num">2</td><td class="num">6</td></tr>
+        <tr><td>University of Macau</td><td><span class="tag mo">Makau</span></td><td class="num">33</td><td class="num">0</td><td class="num">2</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="note">Satu artikel dihitung sekali untuk tiap kampus yang terlibat, jadi artikel kolaborasi terhitung di beberapa kampus.</p>
+  <p class="note">Satu artikel dihitung sekali untuk tiap kampus yang terlibat, jadi artikel kolaborasi terhitung di beberapa kampus. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> PKU paling banyak secara jumlah, tetapi HKU menyamai PKU di Top 5 (31 artikel) dengan jumlah total hampir separuhnya. Di Hong Kong, HKU, HKUST, dan CUHK sama kuat. Di Taiwan, hampir semua artikel top datang dari NTU dan Academia Sinica. SUFE dan Xiamen (WISE) banyak artikelnya tetapi tidak ada ekonom mereka di tab Ekonom: artikelnya tersebar di banyak dosen yang masing-masing menulis sedikit.</p></div>
 </section>
 </div>
 <div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
@@ -356,7 +363,7 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 
 <script>
 (function(){
-  const ids=["intro","bidang","buku","ekonom"];
+  const ids=["intro","bidang","kampus","buku","ekonom"];
   function show(){
     const h=location.hash.slice(1), cur=ids.includes(h)?h:"intro";
     document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
