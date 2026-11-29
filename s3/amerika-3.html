@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Amerika (3)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+:root{--g0:#2f5d9c;--g1:#b0413e;--g2:#1f7a5a;--g3:#9a6b00;--g4:#6b4f9e;--g5:#0f6b5c;--g6:#a8326e;--g7:#5a5fa8;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;}}:root[data-theme="dark"]{--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;}.tag.k0{color:var(--g0)}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Amerika (3)</h1>
+  <p class="lede prose">Kampus dan lembaga AS di luar 15 dept di Amerika-1 dan Amerika-2: dept kuat lainnya, sekolah spesialis, lembaga non-kampus, dan ekonom paling produktif di jurnal top.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>"Lainnya" di AS tetap sangat besar.</strong> Di luar 15 kampus Amerika-1 dan Amerika-2, ada puluhan dept kuat (Columbia, NYU, UCSD, Duke, Brown, Cornell, BU, Wisconsin, UT Austin, dll.) ditambah lembaga non-kampus yang produktif: Federal Reserve, Bank Dunia, IMF, Census Bureau.</p>
+    <ul class="clean">
+      <li><strong>Banyak dept di sini setara Amerika-2</strong> secara publikasi, misalnya Columbia, NYU, UCSD, Duke, dan Brown.</li>
+      <li><strong>Sekolah spesialis</strong> yang sering terlewat oleh peringkat dept ekonomi justru relevan untuk area Anda: kesehatan masyarakat (Johns Hopkins Bloomberg), mineral dan energi (Colorado School of Mines), dan pusat studi transportasi.</li>
+      <li><strong>Lembaga non-kampus</strong> merekrut banyak lulusan S3 dan menerbitkan di jurnal top. Bank Dunia sangat relevan untuk Indonesia.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Dept dan sekolah yang perlu dicermati untuk area Anda</h2>
+  <div class="tbl"><table><thead><tr><th>Area</th><th>Kampus / lembaga</th><th>Alasan</th></tr></thead><tbody>
+    <tr><td>Area 1</td><td>Dartmouth, Yale-lainnya, Duke, Columbia</td><td>Perdagangan dan ekonomi spasial kuantitatif (mis. Daniel Xu di Duke)<sup class="u">*</sup></td></tr>
+    <tr><td>Area 1</td><td>UC Davis (Institute of Transportation Studies, ARE), Texas A&amp;M Transportation Institute, Georgia Tech (rantai pasok)<sup class="u">*</sup></td><td>Transportasi dan logistik di luar dept ekonomi</td></tr>
+    <tr><td>Area 1 &amp; 3</td><td>Colorado School of Mines (ekonomi mineral dan energi)<sup class="u">*</sup></td><td>Sudah tercatat di halaman S3 utama sebagai "universitas yang terlewat"</td></tr>
+    <tr><td>Area 2</td><td>Johns Hopkins (Bloomberg School), Columbia (Gowrisankaran), UT Austin (Cabral)</td><td>Pembiayaan dan pasar layanan kesehatan; JHU sudah didukung untuk Area 2 di halaman S3 utama</td></tr>
+    <tr><td>Area 3</td><td>NYU, UC Davis (ARE), Resources for the Future<sup class="u">*</sup></td><td>Energi dan lingkungan</td></tr>
+    <tr><td>Indonesia</td><td>Boston University (Samuel Bazzi)<sup class="u">*</sup>, Bank Dunia</td><td>Riset tentang Indonesia (transmigrasi, pembangunan)</td></tr>
+  </tbody></table></div>
+  <p class="note"><sup class="u">*</sup> belum diverifikasi ke sumber resmi.</p>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <p class="verdict prose"><strong>Implikasi praktis:</strong> kampus di halaman ini umumnya lebih realistis untuk diterima daripada Amerika-1, dan beberapa punya pusat spesialis yang tidak ada di dept elite. Gunakan filter "Area" di tab Ekonom, lalu cek kampus di tab Kampus.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Di jurnal mana peneliti kampus dan lembaga AS di luar Amerika-1 dan Amerika-2 paling sering terbit. Data OpenAlex: artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di kampus itu. Jumlah artikel: Kampus lain di AS 10.210 (2.711 Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kampus lain di AS %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:22.1;--c:var(--g0)"></span>8.8</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:19.9;--c:var(--g0)"></span>8.0</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:13.6;--c:var(--g0)"></span>5.4</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:14.8;--c:var(--g0)"></span>5.9</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:66.4;--c:var(--g0)"></span>26.6</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:19.3;--c:var(--g0)"></span>7.7</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:14.2;--c:var(--g0)"></span>5.7</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:6.5;--c:var(--g0)"></span>2.6</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.7;--c:var(--g0)"></span>1.9</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel kampus itu di 20 jurnal. NBER dan CEPR tidak dihitung sebagai afiliasi karena hampir semua ekonom AS terdaftar di sana.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> sebaran bidangnya mirip rata-rata AS. Porsi makro-moneter terangkat oleh Federal Reserve, dan porsi ekonomi pembangunan oleh Bank Dunia.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dan lembaga lain</h2>
+  <p class="prose">Lembaga AS di luar Amerika-1 dan Amerika-2 dengan artikel terbanyak di 20 jurnal top selama 2014–2026. Gunakan filter untuk memisahkan kampus dan lembaga non-kampus.</p>
+  <div class="filters" role="group" aria-label="Filter jenis lembaga" data-target="kamp" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="kampus" aria-pressed="false">Kampus</button><button type="button" data-f="non" aria-pressed="false">Lembaga non-kampus</button></div>
+  <div class="tbl"><table id="kamp" class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Jenis</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">% Top 5</th><th data-sort="5" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr data-r="kampus"><td>Columbia University</td><td>Kampus</td><td class="num">648</td><td class="num">293</td><td class="num">45%</td><td class="num">11</td></tr>
+<tr data-r="kampus"><td>New York University</td><td>Kampus</td><td class="num">529</td><td class="num">258</td><td class="num">49%</td><td class="num">11</td></tr>
+<tr data-r="non"><td>World Bank</td><td>Lembaga non-kampus</td><td class="num">514</td><td class="num">61</td><td class="num">12%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>Duke University</td><td>Kampus</td><td class="num">397</td><td class="num">155</td><td class="num">39%</td><td class="num">7</td></tr>
+<tr data-r="non"><td>Federal Reserve Board of Governors</td><td>Lembaga non-kampus</td><td class="num">388</td><td class="num">93</td><td class="num">24%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of California San Diego</td><td>Kampus</td><td class="num">388</td><td class="num">119</td><td class="num">31%</td><td class="num">5</td></tr>
+<tr data-r="kampus"><td>Cornell University</td><td>Kampus</td><td class="num">317</td><td class="num">92</td><td class="num">29%</td><td class="num">4</td></tr>
+<tr data-r="kampus"><td>Boston University</td><td>Kampus</td><td class="num">301</td><td class="num">122</td><td class="num">41%</td><td class="num">4</td></tr>
+<tr data-r="non"><td>International Monetary Fund</td><td>Lembaga non-kampus</td><td class="num">279</td><td class="num">30</td><td class="num">11%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Wisconsin–Madison</td><td>Kampus</td><td class="num">269</td><td class="num">95</td><td class="num">35%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>University of Southern California</td><td>Kampus</td><td class="num">264</td><td class="num">88</td><td class="num">33%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>The University of Texas at Austin</td><td>Kampus</td><td class="num">248</td><td class="num">89</td><td class="num">36%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>Brown University</td><td>Kampus</td><td class="num">215</td><td class="num">101</td><td class="num">47%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>University of California, Davis</td><td>Kampus</td><td class="num">206</td><td class="num">35</td><td class="num">17%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>Georgetown University</td><td>Kampus</td><td class="num">202</td><td class="num">47</td><td class="num">23%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>University of Virginia</td><td>Kampus</td><td class="num">202</td><td class="num">45</td><td class="num">22%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Johns Hopkins University</td><td>Kampus</td><td class="num">190</td><td class="num">58</td><td class="num">31%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>Pennsylvania State University</td><td>Kampus</td><td class="num">184</td><td class="num">55</td><td class="num">30%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Notre Dame</td><td>Kampus</td><td class="num">168</td><td class="num">39</td><td class="num">23%</td><td class="num">1</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of Minneapolis</td><td>Lembaga non-kampus</td><td class="num">164</td><td class="num">87</td><td class="num">53%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>Dartmouth College</td><td>Kampus</td><td class="num">160</td><td class="num">61</td><td class="num">38%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Illinois Urbana-Champaign</td><td>Kampus</td><td class="num">159</td><td class="num">27</td><td class="num">17%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Boston College</td><td>Kampus</td><td class="num">158</td><td class="num">56</td><td class="num">35%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>Arizona State University</td><td>Kampus</td><td class="num">142</td><td class="num">55</td><td class="num">39%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Washington University in St. Louis</td><td>Kampus</td><td class="num">142</td><td class="num">53</td><td class="num">37%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of New York</td><td>Lembaga non-kampus</td><td class="num">139</td><td class="num">65</td><td class="num">47%</td><td class="num">2</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of Chicago</td><td>Lembaga non-kampus</td><td class="num">138</td><td class="num">41</td><td class="num">30%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Texas A&amp;M University</td><td>Kampus</td><td class="num">137</td><td class="num">27</td><td class="num">20%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of California, Santa Barbara</td><td>Kampus</td><td class="num">134</td><td class="num">37</td><td class="num">28%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Michigan State University</td><td>Kampus</td><td class="num">133</td><td class="num">24</td><td class="num">18%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Vanderbilt University</td><td>Kampus</td><td class="num">132</td><td class="num">21</td><td class="num">16%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of San Francisco</td><td>Lembaga non-kampus</td><td class="num">131</td><td class="num">33</td><td class="num">25%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Indiana University</td><td>Kampus</td><td class="num">127</td><td class="num">25</td><td class="num">20%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>California Institute of Technology</td><td>Kampus</td><td class="num">120</td><td class="num">56</td><td class="num">47%</td><td class="num">5</td></tr>
+<tr data-r="non"><td>Inter-American Development Bank</td><td>Lembaga non-kampus</td><td class="num">119</td><td class="num">9</td><td class="num">8%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of North Carolina at Chapel Hill</td><td>Kampus</td><td class="num">119</td><td class="num">23</td><td class="num">19%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>World Bank Group</td><td>Lembaga non-kampus</td><td class="num">118</td><td class="num">16</td><td class="num">14%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>The Ohio State University</td><td>Kampus</td><td class="num">116</td><td class="num">31</td><td class="num">27%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of California, Irvine</td><td>Kampus</td><td class="num">115</td><td class="num">26</td><td class="num">23%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>Emory University</td><td>Kampus</td><td class="num">108</td><td class="num">30</td><td class="num">28%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>University of Washington</td><td>Kampus</td><td class="num">103</td><td class="num">21</td><td class="num">20%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Pittsburgh</td><td>Kampus</td><td class="num">103</td><td class="num">37</td><td class="num">36%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of St. Louis</td><td>Lembaga non-kampus</td><td class="num">98</td><td class="num">27</td><td class="num">28%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>Federal Reserve Bank of Philadelphia</td><td>Lembaga non-kampus</td><td class="num">98</td><td class="num">38</td><td class="num">39%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Rutgers, The State University of New Jersey</td><td>Kampus</td><td class="num">95</td><td class="num">13</td><td class="num">14%</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Columbia, NYU, UCSD, Duke, Cornell, dan BU adalah dept terbesar di luar dua kelompok sebelumnya. Federal Reserve Board, Bank Dunia, dan IMF adalah lembaga non-kampus paling produktif.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dari ekonom di daftar</h2>
+  <div class="prose"><p>Ekonom AS menulis langsung dalam bahasa Inggris. Banyak buku mereka justru diterjemahkan ke bahasa lain, termasuk bahasa Indonesia (misalnya <em>Why Nations Fail</em> karya Acemoglu dan Robinson)<sup class="u">*</sup>. Tabel di bawah memuat buku ajar, monograf, dan buku populer dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit, tahun</th><th data-sort="3" data-num="1" class="num">Sitasi</th></tr></thead><tbody>
+<tr><td>Michael R. Woodford</td><td>Interest and Prices: Foundations of a Theory of Monetary Policy</td><td class="sm">Princeton University Press, 2004</td><td class="num">4281</td></tr>
+<tr><td>Debraj Ray</td><td>Development Economics</td><td class="sm">Princeton University Press, 1998</td><td class="num">1855</td></tr>
+<tr><td>Alan M. Taylor</td><td>Global Capital Markets: Integration, Crisis, and Growth</td><td class="sm">Cambridge University Press, 2004</td><td class="num">1066</td></tr>
+<tr><td>Thomas J. Sargent</td><td>The Conquest of American Inflation</td><td class="sm">Princeton University Press, 1999</td><td class="num">956</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Robustness</td><td class="sm">Princeton University Press, 2007</td><td class="num">804</td></tr>
+<tr><td>Alfred Galichon</td><td>Optimal Transport Methods in Economics</td><td class="sm">Princeton University Press, 2016</td><td class="num">442</td></tr>
+<tr><td>Laura Veldkamp</td><td>Information Choice in Macroeconomics and Finance</td><td class="sm">Princeton University Press, 2011</td><td class="num">345</td></tr>
+<tr><td>Alan M. Taylor</td><td>Globalization in Historical Perspective</td><td class="sm">University of Chicago Press, 2003</td><td class="num">319</td></tr>
+<tr><td>Thomas J. Sargent</td><td>The Big Problem of Small Change</td><td class="sm">Princeton University Press, 2002</td><td class="num">274</td></tr>
+<tr><td>Jess Benhabib</td><td>Cycles and Chaos in Economic Equilibrium</td><td class="sm">Princeton University Press, 1992</td><td class="num">208</td></tr>
+<tr><td>Guillaume Rocheteau</td><td>Money, Payments, and Liquidity</td><td class="sm">The MIT Press, 2011</td><td class="num">207</td></tr>
+<tr><td>Christopher P. Chambers</td><td>Revealed Preference Theory</td><td class="sm">Cambridge University Press, 2015</td><td class="num">205</td></tr>
+<tr><td>Thomas Rossman Palfrey</td><td>Quantal Response Equilibrium: A Stochastic Theory of Games</td><td class="sm">Princeton University Press, 2016</td><td class="num">195</td></tr>
+<tr><td>Andrew Caplin</td><td>The Foundations of Positive and Normative Economics</td><td class="sm">Oxford University Press, 2008</td><td class="num">164</td></tr>
+<tr><td>Michael R. Woodford</td><td>The Inflation-Targeting Debate</td><td class="sm">University of Chicago Press, 2004</td><td class="num">158</td></tr>
+<tr><td>Thomas J. Sargent</td><td>The Ends of Four Big Inflations</td><td class="sm">Princeton University Press, 2017</td><td class="num">152</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Rational Expectations and Inflation</td><td class="sm">Princeton University Press, 2017</td><td class="num">118</td></tr>
+<tr><td>Tim Bollerslev</td><td>Volatility and Time Series Econometrics</td><td class="sm">Oxford University Press, 2010</td><td class="num">113</td></tr>
+<tr><td>Alan M. Taylor</td><td>A new economic history of Argentina</td><td class="sm">Cambridge University Press, 2003</td><td class="num">97</td></tr>
+<tr><td>Stijn Van Nieuwerburgh</td><td>Guaranteed to Fail: Fannie Mae, Freddie Mac, and the Debacle of Mortgage Finance</td><td class="sm">Princeton University Press, 2011</td><td class="num">94</td></tr>
+<tr><td>Andrew Caplin</td><td>Housing Partnerships: A New Approach to a Market at a Crossroads</td><td class="sm">MIT Press Books, 1997</td><td class="num">92</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Recursive Models of Dynamic Linear Economies</td><td class="sm">Princeton University Press, 2013</td><td class="num">81</td></tr>
+<tr><td>Alan M. Taylor</td><td>Globalization in an Age of Crisis: Multilateral Economic Cooperation in the Twenty-First Century</td><td class="sm">University of Chicago Press, 2013</td><td class="num">62</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Stopping Moderate Inflations: The Methods of Poincaré and Thatcher</td><td class="sm">Princeton University Press, 2017</td><td class="num">59</td></tr>
+<tr><td>Alan M. Taylor</td><td>The New Comparative Economic History: Essays in Honor of Jeffrey G. Williamson</td><td class="sm">The MIT Press, 2007</td><td class="num">58</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Rational Expectations and Inflation (Third Edition)</td><td class="sm">Princeton University Press, 2013</td><td class="num">52</td></tr>
+<tr><td>Laura Veldkamp</td><td>The Data Economy: Tools and Applications</td><td class="sm">Princeton University Press, 2025</td><td class="num">43</td></tr>
+<tr><td>Raymond J. Fisman</td><td>Economic Gangsters: Corruption, Violence, and the Poverty of Nations</td><td class="sm">Princeton University Press, 2010</td><td class="num">40</td></tr>
+<tr><td>Debraj Ray</td><td>Comparing Polarization Measures</td><td class="sm">Oxford University Press, 2012</td><td class="num">35</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Rational Expectations and Inflation Ed. 3</td><td class="sm">Princeton University Press, 2013</td><td class="num">26</td></tr>
+<tr><td>Olivier Coibion</td><td>Expectations Matter: The New Causal Macroeconomics of Surveys and Experiments</td><td class="sm">Princeton University Press, 2026</td><td class="num">22</td></tr>
+<tr><td>Raymond J. Fisman</td><td>Risky Business: Why Insurance Markets Fail and What to Do About It</td><td class="sm">Yale University Press, 2023</td><td class="num">19</td></tr>
+<tr><td>Ron S. Jarmin</td><td>Big Data for Twenty-First-Century Economic Statistics</td><td class="sm">University of Chicago Press, 2022</td><td class="num">19</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Uncertainty within Economic Models</td><td class="sm">World Scientific series in economic theory, 2013</td><td class="num">18</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Economic Networks: Theory and Computation</td><td class="sm">Cambridge University Press, 2024</td><td class="num">17</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Dynamic Programming: Finite States</td><td class="sm">Cambridge University Press, 2025</td><td class="num">13</td></tr>
+<tr><td>Alan M. Taylor</td><td>Colonial America: A Very Short Introduction</td><td class="sm">Oxford University Press, 2012</td><td class="num">13</td></tr>
+<tr><td>Giovanni Peri</td><td>The Economics of International Migration</td><td class="sm">World Scientific Studies in International Economics, 2015</td><td class="num">13</td></tr>
+<tr><td>Thomas J. Sargent</td><td>Macroeconomics at the Service of Public Policy</td><td class="sm">Oxford University Press, 2013</td><td class="num">12</td></tr>
+<tr><td>Thomas J. Sargent</td><td>United States Then, Europe Now</td><td class="sm">Princeton University Press, 2017</td><td class="num">11</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun otomatis dari katalog buku OpenAlex untuk nama-nama di tab Ekonom, hanya penerbit universitas dan penerbit besar, diurutkan dari sitasi terbanyak (maksimal 40). Laporan, kertas kerja, dan disertasi tidak dimasukkan. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Delapan puluh ekonom paling produktif yang saat ini berbasis di kampus atau lembaga AS di luar Amerika-1 dan Amerika-2, berdasarkan artikel di 20 jurnal top selama 2014–2026 saat berafiliasi di AS.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5034004951" target="_blank" rel="noopener">Olivier Coibion</a></td><td>The University of Texas at Austin</td><td>Kebijakan moneter</td><td class="num">21</td><td class="num">10</td><td class="sm">American Economic Review (5), J. the European Economic Association (4), AEJ Macroeconomics (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5060266296" target="_blank" rel="noopener">Javier Bianchi</a><sup class="u">*</sup></td><td>University of Wisconsin–Madison</td><td>Makro internasional, keuangan</td><td class="num">17</td><td class="num">11</td><td class="sm">American Economic Review (3), Review of Economic Studies (3), J. International Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5005139544" target="_blank" rel="noopener">Raymond J. Fisman</a></td><td>Boston University</td><td>Ekonomi eksperimental</td><td class="num">22</td><td class="num">8</td><td class="sm">J. Public Economics (6), J. Political Economy (3), American Economic Review (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5060447177" target="_blank" rel="noopener">Yeon‐Koo Che</a></td><td>Columbia University</td><td>Desain pasar, voting</td><td class="num">17</td><td class="num">10</td><td class="sm">J. Political Economy (3), AEJ Microeconomics (3), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5064406662" target="_blank" rel="noopener">Stijn Van Nieuwerburgh</a></td><td>Columbia University</td><td>Pasar perumahan</td><td class="num">13</td><td class="num">12</td><td class="sm">J. Political Economy (4), Econometrica (3), American Economic Review (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5024272023" target="_blank" rel="noopener">Peter Hull</a><sup class="u">*</sup></td><td>Brown University</td><td>Ekonomi pendidikan</td><td class="num">13</td><td class="num">12</td><td class="sm">Quarterly J. Economics (5), American Economic Review (4), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5113983666" target="_blank" rel="noopener">Achyuta R. Adhvaryu</a></td><td>University of California San Diego</td><td>Pasar tenaga kerja</td><td class="num">24</td><td class="num">6</td><td class="sm">Economic Journal (6), J. Development Economics (5), J. Political Economy (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5101650308" target="_blank" rel="noopener">David John McKenzie</a></td><td>World Bank</td><td>Migrasi</td><td class="num">27</td><td class="num">4</td><td class="sm">J. Development Economics (10), AEJ Applied Economics (4), Review of Economics and Statistics (4)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072583771" target="_blank" rel="noopener">Andrea Prat</a></td><td>Columbia University</td><td>Ekonomi eksperimental</td><td class="num">13</td><td class="num">11</td><td class="sm">American Economic Review (3), Quarterly J. Economics (3), J. Political Economy (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5112433548" target="_blank" rel="noopener">Jae Geun Song</a></td><td>United States Social Security Administration</td><td>Pasar tenaga kerja</td><td class="num">14</td><td class="num">10</td><td class="sm">American Economic Review (6), AEJ Applied Economics (3), Quarterly J. Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5061524830" target="_blank" rel="noopener">Omer Tamuz</a></td><td>California Institute of Technology</td><td>Teori permainan</td><td class="num">14</td><td class="num">10</td><td class="sm">Econometrica (6), J. Economic Theory (4), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5063508868" target="_blank" rel="noopener">Virgiliu Midrigan</a></td><td>New York University</td><td>Kebijakan moneter</td><td class="num">13</td><td class="num">10</td><td class="sm">American Economic Review (5), J. Monetary Economics (3), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5065414610" target="_blank" rel="noopener">Charles D. Sprenger</a><sup class="u">*</sup></td><td>University of California San Diego</td><td>Ekonomi perilaku, keputusan</td><td class="num">15</td><td class="num">9</td><td class="sm">American Economic Review (3), J. the European Economic Association (3), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5025775055" target="_blank" rel="noopener">Heidi Williams</a><sup class="u">*</sup></td><td>Dartmouth College</td><td>Inovasi, paten</td><td class="num">13</td><td class="num">10</td><td class="sm">American Economic Review (6), Quarterly J. Economics (4), AEJ Economic Policy (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5001018029" target="_blank" rel="noopener">Pierre Yared</a><sup class="u">*</sup></td><td>Columbia University</td><td>Ekonomi politik fiskal</td><td class="num">12</td><td class="num">10</td><td class="sm">J. Political Economy (3), Econometrica (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5073644728" target="_blank" rel="noopener">Daniel Yi Xu</a></td><td>Duke University</td><td>Perdagangan internasional</td><td class="num">11</td><td class="num">10</td><td class="sm">American Economic Review (6), J. Political Economy (3), J. Monetary Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072108441" target="_blank" rel="noopener">Gordon B. Dahl</a><sup class="u">*</sup></td><td>University of California San Diego</td><td>Ekonomi keluarga, gender</td><td class="num">17</td><td class="num">7</td><td class="sm">Review of Economics and Statistics (3), Quarterly J. Economics (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5043371757" target="_blank" rel="noopener">Suresh Naidu</a></td><td>Columbia University</td><td>Migrasi</td><td class="num">13</td><td class="num">9</td><td class="sm">American Economic Review (3), J. Political Economy (3), Quarterly J. Economics (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5073666806" target="_blank" rel="noopener">S. Nageeb Ali</a></td><td>Pennsylvania State University</td><td>Desain pasar, voting</td><td class="num">13</td><td class="num">9</td><td class="sm">American Economic Review (3), Review of Economic Studies (3), J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072573663" target="_blank" rel="noopener">Johannes Stroebel</a></td><td>New York University</td><td>Pasar perumahan</td><td class="num">12</td><td class="num">9</td><td class="sm">Quarterly J. Economics (3), American Economic Review (2), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5058539967" target="_blank" rel="noopener">Andrew Caplin</a></td><td>New York University</td><td>Ekonomi perilaku, keputusan</td><td class="num">12</td><td class="num">9</td><td class="sm">J. Political Economy (3), American Economic Review (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5075086910" target="_blank" rel="noopener">Karthik Muralidharan</a></td><td>University of California San Diego</td><td>Ekonomi pendidikan</td><td class="num">14</td><td class="num">8</td><td class="sm">Quarterly J. Economics (3), American Economic Review (3), AEJ Applied Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5102183600" target="_blank" rel="noopener">Debraj Ray</a></td><td>New York University</td><td>Teori permainan</td><td class="num">13</td><td class="num">8</td><td class="sm">American Economic Review (4), J. Political Economy (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5045707834" target="_blank" rel="noopener">Juan Francisco Rubio-Ramírez</a></td><td>Emory University</td><td>Kebijakan moneter</td><td class="num">15</td><td class="num">7</td><td class="sm">J. Econometrics (3), Review of Economic Studies (3), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5007070331" target="_blank" rel="noopener">Marco Battaglini</a></td><td>Cornell University</td><td>Ekonomi politik fiskal</td><td class="num">15</td><td class="num">7</td><td class="sm">J. Political Economy (4), J. the European Economic Association (3), J. Public Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5103000465" target="_blank" rel="noopener">Christopher P. Chambers</a></td><td>Georgetown University</td><td>Ekonomi perilaku, keputusan</td><td class="num">17</td><td class="num">6</td><td class="sm">Econometrica (4), AEJ Microeconomics (4), J. Economic Theory (4)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5111210370" target="_blank" rel="noopener">Erica Field</a></td><td>Duke University</td><td>Ekonomi keluarga, gender</td><td class="num">12</td><td class="num">8</td><td class="sm">American Economic Review (7), AEJ Applied Economics (2), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5080908193" target="_blank" rel="noopener">John N. Friedman</a></td><td>Brown University</td><td>Ekonomi pendidikan</td><td class="num">9</td><td class="num">9</td><td class="sm">American Economic Review (5), Quarterly J. Economics (4)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5002088217" target="_blank" rel="noopener">Thomas J. Sargent</a></td><td>New York University</td><td>Teori makro</td><td class="num">17</td><td class="num">5</td><td class="sm">Economic Journal (3), J. Monetary Economics (3), J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5014426024" target="_blank" rel="noopener">Gautam Gowrisankaran</a></td><td>Columbia University</td><td>Ekonomi kesehatan</td><td class="num">11</td><td class="num">8</td><td class="sm">American Economic Review (3), J. Political Economy (3), Review of Economics and Statistics (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5016123684" target="_blank" rel="noopener">Guido Menzio</a></td><td>New York University</td><td>Teori makro</td><td class="num">13</td><td class="num">7</td><td class="sm">J. Economic Theory (3), J. Political Economy (3), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5104110709" target="_blank" rel="noopener">Samuel Bazzi</a><sup class="u">*</sup></td><td>Boston University</td><td>Migrasi</td><td class="num">13</td><td class="num">7</td><td class="sm">American Economic Review (2), AEJ Applied Economics (2), Quarterly J. Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5057482746" target="_blank" rel="noopener">Eric T. Chyn</a></td><td>The University of Texas at Austin</td><td>Perkotaan, segregasi</td><td class="num">12</td><td class="num">7</td><td class="sm">American Economic Review (4), AEJ Economic Policy (2), J. Political Economy (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5002468591" target="_blank" rel="noopener">James W. Roberts</a></td><td>Duke University</td><td>Teori lelang</td><td class="num">11</td><td class="num">7</td><td class="sm">RAND J. Economics (3), J. Political Economy (3), American Economic Review (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5109486762" target="_blank" rel="noopener">Thomas Philippon</a></td><td>New York University</td><td>Perbankan</td><td class="num">11</td><td class="num">7</td><td class="sm">Econometrica (3), American Economic Review (2), J. Monetary Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5033529619" target="_blank" rel="noopener">Tarek A. Hassan</a></td><td>Boston University</td><td>Makro internasional, keuangan</td><td class="num">9</td><td class="num">8</td><td class="sm">Review of Economic Studies (3), American Economic Review (3), Quarterly J. Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5090790676" target="_blank" rel="noopener">Cosmin Ilut</a></td><td>Duke University</td><td>Kebijakan moneter</td><td class="num">10</td><td class="num">7</td><td class="sm">Review of Economic Studies (3), J. Monetary Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5012746321" target="_blank" rel="noopener">Jonathan Heathcote</a></td><td>Federal Reserve Bank of Minneapolis</td><td>Ekonomi fiskal</td><td class="num">10</td><td class="num">7</td><td class="sm">American Economic Review (3), J. Political Economy (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072791098" target="_blank" rel="noopener">Michael R. Woodford</a></td><td>Columbia University</td><td>Ekonomi perilaku, keputusan</td><td class="num">12</td><td class="num">6</td><td class="sm">American Economic Review (5), J. Monetary Economics (3), J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5079164180" target="_blank" rel="noopener">Tayfun Sönmez</a></td><td>Boston College</td><td>Desain pasar, voting</td><td class="num">12</td><td class="num">6</td><td class="sm">J. Economic Theory (3), Econometrica (3), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5016532457" target="_blank" rel="noopener">Panle Jia</a><sup class="u">*</sup></td><td>University of Wisconsin–Madison</td><td>Pasar perumahan</td><td class="num">12</td><td class="num">6</td><td class="sm">American Economic Review (4), RAND J. Economics (2), Review of Economics and Statistics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5049984442" target="_blank" rel="noopener">Evan D. Sadler</a><sup class="u">*</sup></td><td>Columbia University</td><td>Teori permainan</td><td class="num">10</td><td class="num">7</td><td class="sm">Econometrica (3), American Economic Review (2), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5040024443" target="_blank" rel="noopener">Giovanni Peri</a></td><td>University of California, Davis</td><td>Migrasi</td><td class="num">21</td><td class="num">1</td><td class="sm">J. the European Economic Association (4), J. Labor Economics (3), AEJ Applied Economics (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5038071846" target="_blank" rel="noopener">Francesco Bianchi</a></td><td>Johns Hopkins University</td><td>Kebijakan moneter</td><td class="num">13</td><td class="num">5</td><td class="sm">J. Monetary Economics (5), Review of Economic Studies (3), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5090612972" target="_blank" rel="noopener">José Luis Montiel Olea</a></td><td>Cornell University</td><td>Kebijakan moneter</td><td class="num">11</td><td class="num">6</td><td class="sm">J. Econometrics (4), Quarterly J. Economics (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5051153018" target="_blank" rel="noopener">Matthew Shum</a><sup class="u">*</sup></td><td>California Institute of Technology</td><td>Ekonometrika kausal</td><td class="num">11</td><td class="num">6</td><td class="sm">J. Econometrics (3), Econometrica (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5083950821" target="_blank" rel="noopener">Guillaume R Fréchette</a></td><td>New York University</td><td>Ekonomi eksperimental</td><td class="num">9</td><td class="num">7</td><td class="sm">American Economic Review (3), Review of Economic Studies (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5023559123" target="_blank" rel="noopener">Stelios Michalopoulos</a></td><td>Brown University</td><td>Budaya dan ekonomi</td><td class="num">11</td><td class="num">6</td><td class="sm">Economic Journal (2), Econometrica (2), Quarterly J. Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5050312988" target="_blank" rel="noopener">Alberto Bisin</a></td><td>New York University</td><td>Ketimpangan pendapatan</td><td class="num">11</td><td class="num">6</td><td class="sm">American Economic Review (4), Economic Journal (3), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5001708196" target="_blank" rel="noopener">Laura Veldkamp</a></td><td>Columbia University</td><td>Keuangan</td><td class="num">11</td><td class="num">6</td><td class="sm">J. Monetary Economics (3), J. Political Economy (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5076458548" target="_blank" rel="noopener">Marzena J. Rostek</a></td><td>University of Wisconsin–Madison</td><td>Teori lelang</td><td class="num">10</td><td class="num">6</td><td class="sm">Review of Economic Studies (2), J. Economic Theory (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5036939043" target="_blank" rel="noopener">Ron S. Jarmin</a></td><td>United States Census Bureau</td><td>Inovasi perusahaan</td><td class="num">8</td><td class="num">7</td><td class="sm">American Economic Review (7), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5081456457" target="_blank" rel="noopener">Alfred Galichon</a><sup class="u">*</sup></td><td>New York University</td><td>Desain pasar, voting</td><td class="num">8</td><td class="num">7</td><td class="sm">J. Political Economy (3), Review of Economic Studies (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5070327607" target="_blank" rel="noopener">Thomas Rossman Palfrey</a></td><td>California Institute of Technology</td><td>Desain pasar, voting</td><td class="num">14</td><td class="num">4</td><td class="sm">J. Public Economics (4), Economic Journal (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5069962252" target="_blank" rel="noopener">Guillaume Rocheteau</a></td><td>University of California, Irvine</td><td>Teori makro</td><td class="num">16</td><td class="num">3</td><td class="sm">J. Economic Theory (6), J. Monetary Economics (4), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5113742401" target="_blank" rel="noopener">Eran Shmaya</a></td><td>Stony Brook University</td><td>Teori makro</td><td class="num">10</td><td class="num">6</td><td class="sm">J. Economic Theory (4), American Economic Review (3), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5078381594" target="_blank" rel="noopener">Jess Benhabib</a></td><td>New York University</td><td>Teori makro</td><td class="num">14</td><td class="num">4</td><td class="sm">J. Economic Theory (4), American Economic Review (3), Economic Journal (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5064452774" target="_blank" rel="noopener">Johannes F. Schmieder</a></td><td>Boston University</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">6</td><td class="sm">Quarterly J. Economics (3), American Economic Review (3), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5066995465" target="_blank" rel="noopener">Alisdair McKay</a></td><td>Federal Reserve Bank of Minneapolis</td><td>Kebijakan moneter</td><td class="num">8</td><td class="num">7</td><td class="sm">Econometrica (3), Review of Economic Studies (3), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5101678477" target="_blank" rel="noopener">Ayşegül Şahin</a></td><td>Federal Reserve Bank of New York</td><td>Pasar tenaga kerja</td><td class="num">9</td><td class="num">6</td><td class="sm">American Economic Review (5), J. Monetary Economics (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5081749378" target="_blank" rel="noopener">Patrick J. Kehoe</a></td><td>Federal Reserve Bank of Minneapolis</td><td>Kebijakan moneter</td><td class="num">9</td><td class="num">6</td><td class="sm">J. Monetary Economics (3), J. Political Economy (3), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5047439313" target="_blank" rel="noopener">Qingmin Liu</a></td><td>Columbia University</td><td>Teori permainan</td><td class="num">9</td><td class="num">6</td><td class="sm">J. Economic Theory (2), Review of Economic Studies (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5060508704" target="_blank" rel="noopener">Ryan Chahrour</a></td><td>Cornell University</td><td>Teori makro</td><td class="num">11</td><td class="num">5</td><td class="sm">J. Monetary Economics (3), Review of Economic Studies (3), AEJ Macroeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5024587620" target="_blank" rel="noopener">Xun Tang</a><sup class="u">*</sup></td><td>Rice University</td><td>Ekonometrika</td><td class="num">13</td><td class="num">4</td><td class="sm">J. Econometrics (7), J. Political Economy (3), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5006731910" target="_blank" rel="noopener">Arthur Lewbel</a><sup class="u">*</sup></td><td>Boston College</td><td>Ekonometrika</td><td class="num">15</td><td class="num">3</td><td class="sm">J. Econometrics (8), Review of Economics and Statistics (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5009864169" target="_blank" rel="noopener">Gaurav Khanna</a></td><td>University of California San Diego</td><td>Migrasi</td><td class="num">15</td><td class="num">3</td><td class="sm">J. Development Economics (4), Review of Economics and Statistics (2), J. Public Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5090669176" target="_blank" rel="noopener">Marina Agranov</a></td><td>California Institute of Technology</td><td>Desain pasar, voting</td><td class="num">15</td><td class="num">3</td><td class="sm">J. Public Economics (3), J. the European Economic Association (3), AEJ Microeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5022984037" target="_blank" rel="noopener">Collin Raymond</a><sup class="u">*</sup></td><td>Cornell University</td><td>Ekonomi perilaku, keputusan</td><td class="num">9</td><td class="num">6</td><td class="sm">American Economic Review (5), Econometrica (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5036705801" target="_blank" rel="noopener">Yingni Guo</a></td><td>Duke University</td><td>Teori permainan</td><td class="num">7</td><td class="num">7</td><td class="sm">American Economic Review (2), Econometrica (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5064904036" target="_blank" rel="noopener">Fatih Karahan</a></td><td>Federal Reserve Bank of New York</td><td>Pasar tenaga kerja</td><td class="num">7</td><td class="num">7</td><td class="sm">American Economic Review (4), J. Political Economy (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5065653856" target="_blank" rel="noopener">Yuhta Ishii</a><sup class="u">*</sup></td><td>Pennsylvania State University</td><td>Teori permainan</td><td class="num">7</td><td class="num">7</td><td class="sm">Econometrica (2), Review of Economic Studies (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5063748244" target="_blank" rel="noopener">Alan M. Taylor</a><sup class="u">*</sup></td><td>University of California, Davis</td><td>Kebijakan moneter</td><td class="num">14</td><td class="num">3</td><td class="sm">J. International Economics (4), Review of Economics and Statistics (3), J. Monetary Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5021223042" target="_blank" rel="noopener">Atila Abdulkadiroğlu</a></td><td>Duke University</td><td>Ekonomi pendidikan</td><td class="num">8</td><td class="num">6</td><td class="sm">American Economic Review (4), Econometrica (2), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5016051238" target="_blank" rel="noopener">Marika Cabral</a></td><td>The University of Texas at Austin</td><td>Ekonomi kesehatan</td><td class="num">10</td><td class="num">5</td><td class="sm">American Economic Review (3), Review of Economic Studies (2), AEJ Economic Policy (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5102799463" target="_blank" rel="noopener">Tim Bollerslev</a></td><td>Duke University</td><td>Ekonometrika</td><td class="num">14</td><td class="num">3</td><td class="sm">J. Econometrics (11), Review of Economic Studies (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5060114340" target="_blank" rel="noopener">Peter Arcidiacono</a></td><td>Johns Hopkins University</td><td>Pendidikan tinggi</td><td class="num">10</td><td class="num">5</td><td class="sm">AEJ Applied Economics (2), J. Labor Economics (2), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5055944249" target="_blank" rel="noopener">Joseph P. Kaboski</a><sup class="u">*</sup></td><td>University of Notre Dame</td><td>Keuangan mikro, pembangunan</td><td class="num">10</td><td class="num">5</td><td class="sm">Review of Economic Studies (3), American Economic Review (2), J. Development Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5077974777" target="_blank" rel="noopener">Luciano Pomatto</a></td><td>California Institute of Technology</td><td>Ekonomi perilaku, keputusan</td><td class="num">8</td><td class="num">6</td><td class="sm">Econometrica (3), American Economic Review (2), J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5064635419" target="_blank" rel="noopener">Jonathan Zinman</a><sup class="u">*</sup></td><td>Dartmouth College</td><td>Keuangan mikro, pembangunan</td><td class="num">12</td><td class="num">4</td><td class="sm">AEJ Applied Economics (3), Review of Economic Studies (3), J. Development Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5105423435" target="_blank" rel="noopener">Pierre‐André Chiappori</a><sup class="u">*</sup></td><td>Columbia University</td><td>Ekonomi keluarga, gender</td><td class="num">12</td><td class="num">4</td><td class="sm">Economic Journal (6), J. Political Economy (2), J. Econometrics (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = OpenAlex mencatat lebih dari satu kampus sebagai afiliasi terakhir (jabatan ganda atau baru pindah); cek situs kampus. "Artikel" menghitung artikel 2014–2026 di 20 jurnal top saat penulis berafiliasi di AS, termasuk saat di kampus lain. Bidang dan area ditebak otomatis dari jurnal dan topik, jadi perlakukan sebagai petunjuk kasar.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 2: Gowrisankaran (Columbia), Cabral (UT Austin). Untuk Indonesia: Samuel Bazzi (riset transmigrasi) dan David McKenzie (Bank Dunia). Gunakan filter Area untuk nama lainnya.</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel; kampus sekarang dari "last known institution" OpenAlex. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li>Angka Top 5 untuk AER termasuk edisi Papers &amp; Proceedings (terbitan Mei) sebelum 2018, yang berisi makalah pendek. Ini membuat porsi Top 5 kampus AS tampak lebih tinggi daripada di halaman negara lain.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: nama sekolah spesialis dan pusat riset, afiliasi Bazzi saat ini, edisi terjemahan bahasa Indonesia.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
