@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Inggris (2)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+:root{--g0:#2f5d9c;--g1:#b0413e;--g2:#1f7a5a;--g3:#9a6b00;--g4:#6b4f9e;--g5:#0f6b5c;--g6:#a8326e;--g7:#5a5fa8;--g8:#7a5c2e;--g9:#2e6f8e;--g10:#8e3b2e;--g11:#4f7a28;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}}:root[data-theme="dark"]{--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}.tag.k0{color:var(--g0)}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Inggris (2)</h1>
+  <p class="lede prose">Kampus dan lembaga Inggris di luar Oxford, Cambridge, dan LSE: dept kuat lainnya, pusat spesialis, lembaga non-kampus, dan ekonom paling produktif di jurnal top.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Di luar Oxford, Cambridge, dan LSE, Inggris punya banyak dept kuat</strong>: UCL, Warwick, Essex, Queen Mary, Bristol, Nottingham, Imperial, LBS, Edinburgh, York, Exeter, dan lainnya, ditambah lembaga non-kampus yang sangat produktif seperti Institute for Fiscal Studies (IFS) dan Bank of England.</p>
+    <ul class="clean">
+      <li><strong>UCL dan Warwick</strong> setara lapis pertama di banyak bidang (UCL: tenaga kerja, IO, ekonometrika bersama IFS; Warwick: makro, pembangunan, ekonomi politik).</li>
+      <li><strong>Pusat spesialis</strong> sering lebih relevan untuk area Anda daripada dept ekonominya: transportasi (Leeds), ekonomi kesehatan (York), lingkungan (Exeter, UEA).</li>
+      <li><strong>Peluang masuk</strong> lebih realistis daripada Inggris-1, dengan kualitas riset yang tetap tinggi.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Dept dan pusat spesialis yang perlu dicermati</h2>
+  <div class="tbl"><table><thead><tr><th>Area</th><th>Kampus / lembaga</th><th>Alasan</th></tr></thead><tbody>
+    <tr><td>Area 1</td><td>Institute for Transport Studies, University of Leeds<sup class="u">*</sup></td><td>Salah satu pusat ekonomi transportasi terbesar di dunia; tidak muncul di 20 jurnal top karena terbit di jurnal transportasi</td></tr>
+    <tr><td>Area 1</td><td>Nottingham (Globalisation and Economic Policy Centre), Cardiff (logistik), Southampton (transportasi)<sup class="u">*</sup></td><td>Perdagangan, logistik, dan transportasi</td></tr>
+    <tr><td>Area 2</td><td>Centre for Health Economics, University of York<sup class="u">*</sup></td><td>Pusat ekonomi kesehatan terkemuka, termasuk evaluasi biaya-manfaat obat kanker</td></tr>
+    <tr><td>Area 2</td><td>IFS, Essex (Institute for Social and Economic Research, panel Understanding Society)<sup class="u">*</sup></td><td>Data panel rumah tangga dan kesehatan</td></tr>
+    <tr><td>Area 3</td><td>Exeter (lingkungan dan sumber daya), UEA (Tyndall Centre), Imperial (Grantham Institute)<sup class="u">*</sup></td><td>Ekonomi lingkungan dan iklim</td></tr>
+    <tr><td>Keuangan hijau</td><td>Bank of England, Imperial dan LBS<sup class="u">*</sup></td><td>Risiko iklim di sektor keuangan</td></tr>
+  </tbody></table></div>
+  <p class="note"><sup class="u">*</sup> belum diverifikasi ke sumber resmi.</p>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <p class="verdict prose"><strong>Implikasi praktis:</strong> untuk Area 1, Leeds (transportasi) dipadu ekonom perdagangan di UCL/Warwick/Nottingham. Untuk Area 2, York dan IFS. Untuk Area 3, Exeter, UEA, dan Imperial. Gunakan filter Area di tab Ekonom.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Di jurnal mana peneliti kampus dan lembaga Inggris di luar Oxford, Cambridge, dan LSE paling sering terbit. Data OpenAlex: artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di kampus itu. Jumlah artikel: Kampus lain di Inggris 2.692 (574 Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kampus lain di Inggris %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:27.7;--c:var(--g0)"></span>11.1</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:16.7;--c:var(--g0)"></span>6.7</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:19.8;--c:var(--g0)"></span>7.9</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:13.5;--c:var(--g0)"></span>5.4</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:53.3;--c:var(--g0)"></span>21.3</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.0;--c:var(--g0)"></span>6.8</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:9.8;--c:var(--g0)"></span>3.9</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:4.6;--c:var(--g0)"></span>1.9</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:3.8;--c:var(--g0)"></span>1.5</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel kampus itu di 20 jurnal. CEPR (dan NBER) tidak dihitung sebagai afiliasi karena hampir semua ekonom terdaftar di sana sebagai anggota jaringan.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> sebaran bidang mirip rata-rata Inggris. Ekonometrika kuat di Essex, UCL, dan Warwick; makro-moneter terangkat oleh Bank of England; ekonomi publik oleh IFS.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dan lembaga lain</h2>
+  <p class="prose">Lembaga Inggris di luar Oxford, Cambridge, dan LSE dengan artikel terbanyak di 20 jurnal top selama 2014–2026. Gunakan filter untuk memisahkan kampus dan lembaga non-kampus.</p>
+  <div class="filters" role="group" aria-label="Filter jenis lembaga" data-target="kamp" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="kampus" aria-pressed="false">Kampus</button><button type="button" data-f="non" aria-pressed="false">Lembaga non-kampus</button></div>
+  <div class="tbl"><table id="kamp" class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Jenis</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">% Top 5</th><th data-sort="5" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr data-r="kampus"><td>University College London</td><td>Kampus</td><td class="num">421</td><td class="num">148</td><td class="num">35%</td><td class="num">28</td></tr>
+<tr data-r="kampus"><td>University of Warwick</td><td>Kampus</td><td class="num">346</td><td class="num">88</td><td class="num">25%</td><td class="num">11</td></tr>
+<tr data-r="non"><td>Institute for Fiscal Studies</td><td>Lembaga non-kampus</td><td class="num">185</td><td class="num">50</td><td class="num">27%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Essex</td><td>Kampus</td><td class="num">184</td><td class="num">31</td><td class="num">17%</td><td class="num">5</td></tr>
+<tr data-r="kampus"><td>Queen Mary University of London</td><td>Kampus</td><td class="num">176</td><td class="num">38</td><td class="num">22%</td><td class="num">4</td></tr>
+<tr data-r="kampus"><td>University of Bristol</td><td>Kampus</td><td class="num">141</td><td class="num">31</td><td class="num">22%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>University of Nottingham</td><td>Kampus</td><td class="num">122</td><td class="num">12</td><td class="num">10%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>Imperial College London</td><td>Kampus</td><td class="num">108</td><td class="num">26</td><td class="num">24%</td><td class="num">6</td></tr>
+<tr data-r="kampus"><td>London Business School</td><td>Kampus</td><td class="num">108</td><td class="num">44</td><td class="num">41%</td><td class="num">6</td></tr>
+<tr data-r="non"><td>Bank of England</td><td>Lembaga non-kampus</td><td class="num">105</td><td class="num">17</td><td class="num">16%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Surrey</td><td>Kampus</td><td class="num">93</td><td class="num">15</td><td class="num">16%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>King&#x27;s College London</td><td>Kampus</td><td class="num">87</td><td class="num">10</td><td class="num">11%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Manchester</td><td>Kampus</td><td class="num">84</td><td class="num">9</td><td class="num">11%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Edinburgh</td><td>Kampus</td><td class="num">82</td><td class="num">25</td><td class="num">30%</td><td class="num">3</td></tr>
+<tr data-r="kampus"><td>University of York</td><td>Kampus</td><td class="num">81</td><td class="num">13</td><td class="num">16%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>University of Exeter</td><td>Kampus</td><td class="num">69</td><td class="num">15</td><td class="num">22%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>University of Southampton</td><td>Kampus</td><td class="num">69</td><td class="num">7</td><td class="num">10%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of Glasgow</td><td>Kampus</td><td class="num">68</td><td class="num">10</td><td class="num">15%</td><td class="num">1</td></tr>
+<tr data-r="kampus"><td>Royal Holloway University of London</td><td>Kampus</td><td class="num">66</td><td class="num">10</td><td class="num">15%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Lancaster University</td><td>Kampus</td><td class="num">59</td><td class="num">6</td><td class="num">10%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Sussex</td><td>Kampus</td><td class="num">52</td><td class="num">8</td><td class="num">15%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>City, University of London</td><td>Kampus</td><td class="num">49</td><td class="num">4</td><td class="num">8%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Leicester</td><td>Kampus</td><td class="num">44</td><td class="num">7</td><td class="num">16%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Birmingham</td><td>Kampus</td><td class="num">43</td><td class="num">2</td><td class="num">5%</td><td class="num">2</td></tr>
+<tr data-r="kampus"><td>University of East Anglia</td><td>Kampus</td><td class="num">43</td><td class="num">5</td><td class="num">12%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of St Andrews</td><td>Kampus</td><td class="num">38</td><td class="num">6</td><td class="num">16%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Durham University</td><td>Kampus</td><td class="num">36</td><td class="num">3</td><td class="num">8%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>Cemmap</td><td>Lembaga non-kampus</td><td class="num">30</td><td class="num">5</td><td class="num">17%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Liverpool</td><td>Kampus</td><td class="num">30</td><td class="num">3</td><td class="num">10%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Bath</td><td>Kampus</td><td class="num">28</td><td class="num">2</td><td class="num">7%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Kent</td><td>Kampus</td><td class="num">26</td><td class="num">3</td><td class="num">12%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>City St George&#x27;s, University of London</td><td>Kampus</td><td class="num">26</td><td class="num">3</td><td class="num">12%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>European Bank for Reconstruction and Development</td><td>Lembaga non-kampus</td><td class="num">25</td><td class="num">2</td><td class="num">8%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of London</td><td>Kampus</td><td class="num">24</td><td class="num">3</td><td class="num">12%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Strathclyde</td><td>Kampus</td><td class="num">15</td><td class="num">0</td><td class="num">0%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Reading</td><td>Kampus</td><td class="num">14</td><td class="num">3</td><td class="num">21%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Birkbeck, University of London</td><td>Kampus</td><td class="num">13</td><td class="num">3</td><td class="num">23%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>University of Sheffield</td><td>Kampus</td><td class="num">13</td><td class="num">0</td><td class="num">0%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Newcastle University</td><td>Kampus</td><td class="num">13</td><td class="num">1</td><td class="num">8%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Cardiff University</td><td>Kampus</td><td class="num">11</td><td class="num">0</td><td class="num">0%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Loughborough University</td><td>Kampus</td><td class="num">11</td><td class="num">2</td><td class="num">18%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Queen&#x27;s University Belfast</td><td>Kampus</td><td class="num">10</td><td class="num">1</td><td class="num">10%</td><td class="num">0</td></tr>
+<tr data-r="non"><td>National Institute of Economic and Social Research</td><td>Lembaga non-kampus</td><td class="num">9</td><td class="num">1</td><td class="num">11%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>Institute for Social and Economic Research</td><td>Kampus</td><td class="num">9</td><td class="num">1</td><td class="num">11%</td><td class="num">0</td></tr>
+<tr data-r="kampus"><td>The Alan Turing Institute</td><td>Kampus</td><td class="num">7</td><td class="num">4</td><td class="num">57%</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> UCL dan Warwick memimpin, disusul IFS, Essex, Queen Mary, Bristol, Nottingham, Imperial, dan LBS.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dari ekonom di daftar</h2>
+  <div class="prose"><p>Ekonom di Inggris menulis langsung dalam bahasa Inggris. Tabel memuat buku ajar, monograf, dan buku populer dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit, tahun</th><th data-sort="3" data-num="1" class="num">Sitasi</th></tr></thead><tbody>
+<tr><td>Mark Armstrong</td><td>Regulatory Reform: Economic Analysis and British Experience</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 1994</td><td class="num">1076</td></tr>
+<tr><td>Alan M. Taylor</td><td>Global Capital Markets: Integration, Crisis, and Growth</td><td class="sm">Cambridge University Press, 2004</td><td class="num">1066</td></tr>
+<tr><td>José‐Luis Peydró</td><td>Systemic Risk, Crises, and Macroprudential Regulation</td><td class="sm">The MIT Press, 2015</td><td class="num">392</td></tr>
+<tr><td>Ran Spiegler</td><td>Bounded Rationality and Industrial Organization</td><td class="sm">Oxford University Press, 2011</td><td class="num">372</td></tr>
+<tr><td>Alan M. Taylor</td><td>Globalization in Historical Perspective</td><td class="sm">University of Chicago Press, 2003</td><td class="num">319</td></tr>
+<tr><td>Andrea Galeotti</td><td>The Oxford Handbook of the Economics of Networks</td><td class="sm">Oxford University Press, 2016</td><td class="num">298</td></tr>
+<tr><td>Sergei M. Guriev</td><td>Spin Dictators: The Changing Face of Tyranny in the 21st Century</td><td class="sm">Princeton University Press, 2022</td><td class="num">210</td></tr>
+<tr><td>Alan M. Taylor</td><td>A new economic history of Argentina</td><td class="sm">Cambridge University Press, 2003</td><td class="num">97</td></tr>
+<tr><td>Richard W. Blundell</td><td>Seeking a Premier Economy: The Economic Effects of British Economic Reforms, 1980-2000</td><td class="sm">University of Chicago Press, 2004</td><td class="num">73</td></tr>
+<tr><td>Yves Zénou</td><td>Economic Analyses of Social Networks</td><td class="sm">Edward Elgar Publishing, 2013</td><td class="num">67</td></tr>
+<tr><td>Richard W. Blundell</td><td>Advances in Economics and Econometrics: Theory and Applications, Ninth World Congress</td><td class="sm">Cambridge University Press, 2006</td><td class="num">65</td></tr>
+<tr><td>Alan M. Taylor</td><td>Globalization in an Age of Crisis: Multilateral Economic Cooperation in the Twenty-First Century</td><td class="sm">University of Chicago Press, 2013</td><td class="num">62</td></tr>
+<tr><td>Richard W. Blundell</td><td>The Measurement of Household Welfare</td><td class="sm">Cambridge University Press, 1994</td><td class="num">60</td></tr>
+<tr><td>Alan M. Taylor</td><td>The New Comparative Economic History: Essays in Honor of Jeffrey G. Williamson</td><td class="sm">The MIT Press, 2007</td><td class="num">58</td></tr>
+<tr><td>Yves Zénou</td><td>Urban Labor Economics</td><td class="sm">Cambridge University Press, 2001</td><td class="num">57</td></tr>
+<tr><td>Carol Propper</td><td>The Elgar Companion to Health Economics</td><td class="sm">Edward Elgar Publishing, 2006</td><td class="num">51</td></tr>
+<tr><td>Richard W. Blundell</td><td>Labor Supply and Taxation</td><td class="sm">Oxford University Press, 2016</td><td class="num">49</td></tr>
+<tr><td>Simon Quinn</td><td>Empirical Development Economics</td><td class="sm">Routledge, 2014</td><td class="num">41</td></tr>
+<tr><td>José‐Luis Peydró</td><td>Systemic Risk in Banking</td><td class="sm">Oxford University Press, 2012</td><td class="num">39</td></tr>
+<tr><td>Alex Gershkov</td><td>Dynamic Allocation and Pricing: A Mechanism Design Approach</td><td class="sm">The MIT Press, 2014</td><td class="num">30</td></tr>
+<tr><td>Anthony Heyes</td><td>The Law and Economics of the Environment</td><td class="sm">Edward Elgar Publishing, 2001</td><td class="num">28</td></tr>
+<tr><td>Carol Propper</td><td>Quality of Life</td><td class="sm">Routledge, 2002</td><td class="num">19</td></tr>
+<tr><td>Hélène Rey</td><td>NBER International Seminar on Macroeconomics 2005</td><td class="sm">The MIT Press, 2007</td><td class="num">18</td></tr>
+<tr><td>Tarun Ramadorai</td><td>Fixed: Why Personal Finance Is Broken and How to Make It Work for Everyone</td><td class="sm">Princeton University Press, 2025</td><td class="num">17</td></tr>
+<tr><td>Sergei M. Guriev</td><td>Business Groups in Russia</td><td class="sm">Oxford University Press, 2010</td><td class="num">14</td></tr>
+<tr><td>Richard W. Blundell</td><td>Econometrics and Economic Theory in the 20th Century</td><td class="sm">Cambridge University Press, 2011</td><td class="num">14</td></tr>
+<tr><td>Alan M. Taylor</td><td>Colonial America: A Very Short Introduction</td><td class="sm">Oxford University Press, 2012</td><td class="num">13</td></tr>
+<tr><td>Peter M. Robinson</td><td>Time series analysis in memory of E.J. Hannan</td><td class="sm">Springer, 1996</td><td class="num">8</td></tr>
+<tr><td>Christian Dustmann</td><td>Migration: Economic Change, Social Challenge</td><td class="sm">Oxford University Press, 2015</td><td class="num">7</td></tr>
+<tr><td>Mark Armstrong</td><td>Behavioral Economics and Antitrust</td><td class="sm">Oxford University Press, 2014</td><td class="num">6</td></tr>
+<tr><td>Oleksandr Talavera</td><td>Handbook of Research Methods and Applications in Empirical Microeconomics</td><td class="sm">Edward Elgar Publishing, 2021</td><td class="num">6</td></tr>
+<tr><td>Alan M. Taylor</td><td>The Economics of Transformation</td><td class="sm">Springer, 1994</td><td class="num">6</td></tr>
+<tr><td>Ran Spiegler</td><td>The Curious Culture of Economic Theory</td><td class="sm">The MIT Press, 2024</td><td class="num">5</td></tr>
+<tr><td>Şule Alan</td><td>Estimating Intertemporal Allocation Parameters using Simulated Expectation Errors</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 2006</td><td class="num">5</td></tr>
+<tr><td>Costas Meghir</td><td>Household Labor Economics</td><td class="sm">Edward Elgar Publishing, 2021</td><td class="num">4</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun otomatis dari katalog buku OpenAlex untuk nama-nama di tab Ekonom, hanya penerbit universitas dan penerbit besar, diurutkan dari sitasi terbanyak (maksimal 35). Laporan, kertas kerja, dan disertasi tidak dimasukkan. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Delapan puluh ekonom paling produktif yang saat ini berbasis di kampus atau lembaga Inggris di luar Oxford, Cambridge, dan LSE, berdasarkan artikel di 20 jurnal top selama 2014–2026 saat berafiliasi di Inggris.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5019216207" target="_blank" rel="noopener">Christian Dustmann</a></td><td>University College London</td><td>Migrasi</td><td class="num">26</td><td class="num">11</td><td class="sm">Economic Journal (7), J. Political Economy (4), Review of Economic Studies (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5089998471" target="_blank" rel="noopener">Richard W. Blundell</a><sup class="u">*</sup></td><td>University College London</td><td>Ketimpangan pendapatan</td><td class="num">24</td><td class="num">8</td><td class="sm">J. Econometrics (5), American Economic Review (3), J. Public Economics (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5089283068" target="_blank" rel="noopener">Imran Rasul</a><sup class="u">*</sup></td><td>University College London</td><td>Kebijakan publik</td><td class="num">18</td><td class="num">6</td><td class="sm">Economic Journal (4), AEJ Applied Economics (2), AEJ Economic Policy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5004235086" target="_blank" rel="noopener">Sonia R. Bhalotra</a><sup class="u">*</sup></td><td>University of Warwick</td><td>Demografi, gender</td><td class="num">22</td><td class="num">4</td><td class="sm">J. the European Economic Association (4), Review of Economics and Statistics (4), Economic Journal (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5002726046" target="_blank" rel="noopener">Pedro Carneiro</a><sup class="u">*</sup></td><td>University College London</td><td>Ekonomi pendidikan</td><td class="num">16</td><td class="num">6</td><td class="sm">J. Political Economy (4), Economic Journal (4), J. Development Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5000219591" target="_blank" rel="noopener">Orazio Pietro Attanasio</a><sup class="u">*</sup></td><td>University College London</td><td>Pendidikan anak usia dini</td><td class="num">17</td><td class="num">5</td><td class="sm">AEJ Applied Economics (3), J. the European Economic Association (3), Economic Journal (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5080174692" target="_blank" rel="noopener">Paolo Surico</a></td><td>London Business School</td><td>Kebijakan moneter</td><td class="num">16</td><td class="num">5</td><td class="sm">J. Monetary Economics (4), Review of Economic Studies (3), AEJ Macroeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5112360343" target="_blank" rel="noopener">Elias Papaioannou</a></td><td>London Business School</td><td>Konflik politik, tata kelola</td><td class="num">10</td><td class="num">7</td><td class="sm">Econometrica (3), Economic Journal (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5071011494" target="_blank" rel="noopener">Victor Lavy</a></td><td>University of Warwick</td><td>Ekonomi pendidikan</td><td class="num">20</td><td class="num">2</td><td class="sm">Economic Journal (6), J. Public Economics (5), J. the European Economic Association (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5027301044" target="_blank" rel="noopener">Ran Spiegler</a><sup class="u">*</sup></td><td>University College London</td><td>Teori permainan</td><td class="num">14</td><td class="num">5</td><td class="sm">AEJ Microeconomics (3), American Economic Review (2), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5045735744" target="_blank" rel="noopener">Ilan Kremer</a></td><td>University of Warwick</td><td>Teori lelang</td><td class="num">11</td><td class="num">6</td><td class="sm">American Economic Review (4), J. Political Economy (2), AEJ Microeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5011019492" target="_blank" rel="noopener">Fabien Postel‐Vinay</a></td><td>University College London</td><td>Pasar tenaga kerja</td><td class="num">11</td><td class="num">6</td><td class="sm">American Economic Review (4), AEJ Macroeconomics (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5008087835" target="_blank" rel="noopener">Philippe Jéhiel</a></td><td>University College London</td><td>Teori permainan</td><td class="num">13</td><td class="num">5</td><td class="sm">J. Economic Theory (3), American Economic Review (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5022557040" target="_blank" rel="noopener">Alex Gershkov</a></td><td>University of Southampton</td><td>Desain pasar, voting</td><td class="num">9</td><td class="num">6</td><td class="sm">Review of Economic Studies (2), J. Political Economy (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5034565938" target="_blank" rel="noopener">Thiemo Fetzer</a><sup class="u">*</sup></td><td>University of Warwick</td><td>Keuangan mikro, pembangunan</td><td class="num">16</td><td class="num">2</td><td class="sm">Review of Economics and Statistics (4), Economic Journal (4), J. the European Economic Association (3)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5006392283" target="_blank" rel="noopener">Marco Mariotti</a><sup class="u">*</sup></td><td>Queen Mary University of London</td><td>Ekonomi perilaku, keputusan</td><td class="num">12</td><td class="num">4</td><td class="sm">J. Economic Theory (5), Economic Journal (3), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5011740437" target="_blank" rel="noopener">Morten Overgaard Ravn</a></td><td>University College London</td><td>Kebijakan moneter</td><td class="num">8</td><td class="num">6</td><td class="sm">Review of Economic Studies (2), American Economic Review (2), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5032383469" target="_blank" rel="noopener">Uta Schönberg</a></td><td>University College London</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">4</td><td class="sm">J. the European Economic Association (2), Quarterly J. Economics (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5006074067" target="_blank" rel="noopener">Yanos Zylberberg</a></td><td>University of Bristol</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">4</td><td class="sm">AEJ Applied Economics (2), J. the European Economic Association (2), Review of Economic Studies (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5017693750" target="_blank" rel="noopener">Martin Weidner</a><sup class="u">*</sup></td><td>University College London</td><td>Ekonometrika</td><td class="num">12</td><td class="num">3</td><td class="sm">J. Econometrics (8), J. International Economics (1), Econometrica (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5102722541" target="_blank" rel="noopener">Mark Armstrong</a></td><td>University College London</td><td>Organisasi industri, persaingan</td><td class="num">8</td><td class="num">5</td><td class="sm">J. Political Economy (2), J. the European Economic Association (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5005398233" target="_blank" rel="noopener">Rachel Griffith</a><sup class="u">*</sup></td><td>University of Manchester</td><td>Penetapan harga, konsumen</td><td class="num">11</td><td class="num">3</td><td class="sm">J. Public Economics (2), American Economic Review (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5001729664" target="_blank" rel="noopener">Paola Manzini</a></td><td>University of Bristol</td><td>Ekonomi perilaku, keputusan</td><td class="num">9</td><td class="num">4</td><td class="sm">J. Economic Theory (3), Econometrica (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5057309313" target="_blank" rel="noopener">Attila Lindner</a></td><td>University College London</td><td>Pasar tenaga kerja</td><td class="num">8</td><td class="num">4</td><td class="sm">Quarterly J. Economics (2), J. Labor Economics (2), AEJ Applied Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5040742000" target="_blank" rel="noopener">José‐Luis Peydró</a></td><td>Imperial College London</td><td>Perbankan</td><td class="num">10</td><td class="num">3</td><td class="sm">J. International Economics (4), Econometrica (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5044251909" target="_blank" rel="noopener">Costas Meghir</a><sup class="u">*</sup></td><td>University of Essex</td><td>Pendidikan anak usia dini</td><td class="num">6</td><td class="num">5</td><td class="sm">J. Political Economy (3), American Economic Review (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5036109808" target="_blank" rel="noopener">Andrea Galeotti</a></td><td>London Business School</td><td>Teori permainan</td><td class="num">8</td><td class="num">4</td><td class="sm">Review of Economic Studies (3), AEJ Microeconomics (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="3"><td><a href="https://openalex.org/authors/A5014870225" target="_blank" rel="noopener">Ralf Martin</a><sup class="u">*</sup></td><td>Imperial College London</td><td>Kebijakan iklim</td><td class="num">7</td><td class="num">4</td><td class="sm">American Economic Review (2), J. Political Economy (1), J. Public Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072629231" target="_blank" rel="noopener">Vincent Sterk</a></td><td>University College London</td><td>Makro-moneter</td><td class="num">9</td><td class="num">3</td><td class="sm">J. Monetary Economics (5), American Economic Review (2), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5017376589" target="_blank" rel="noopener">Yves Zénou</a></td><td>University of Southampton</td><td>Organisasi industri, persaingan</td><td class="num">7</td><td class="num">4</td><td class="sm">RAND J. Economics (2), J. Economic Theory (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5035713394" target="_blank" rel="noopener">Magne Mogstad</a></td><td>University College London</td><td>Pasar tenaga kerja</td><td class="num">6</td><td class="num">4</td><td class="sm">Quarterly J. Economics (3), American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5043974083" target="_blank" rel="noopener">Gabriel Ulyssea</a></td><td>University College London</td><td>Pajak, kepatuhan</td><td class="num">8</td><td class="num">3</td><td class="sm">J. Development Economics (2), Econometrica (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5034682157" target="_blank" rel="noopener">Vasiliki Skreta</a></td><td>University College London</td><td>Teori lelang</td><td class="num">8</td><td class="num">3</td><td class="sm">Econometrica (2), J. Economic Theory (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072102791" target="_blank" rel="noopener">José-V́ıctor Ŕıos-Rull</a></td><td>University College London</td><td>Teori makro</td><td class="num">6</td><td class="num">4</td><td class="sm">J. Political Economy (2), Econometrica (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5060716664" target="_blank" rel="noopener">Toru Kitagawa</a><sup class="u">*</sup></td><td>University College London</td><td>Ekonometrika</td><td class="num">9</td><td class="num">2</td><td class="sm">J. Econometrics (5), Econometrica (2), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5037672345" target="_blank" rel="noopener">Anthony Heyes</a></td><td>University of Birmingham</td><td>Ekonometrika kausal</td><td class="num">7</td><td class="num">3</td><td class="sm">American Economic Review (2), AEJ Applied Economics (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5025817205" target="_blank" rel="noopener">Sergei M. Guriev</a></td><td>London Business School</td><td>Teknologi informasi</td><td class="num">7</td><td class="num">3</td><td class="sm">Quarterly J. Economics (1), J. Public Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5001553825" target="_blank" rel="noopener">Giovanni Facchini</a></td><td>University of Nottingham</td><td>Perdagangan internasional</td><td class="num">9</td><td class="num">2</td><td class="sm">J. International Economics (2), Economic Journal (2), J. Political Economy (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5085860673" target="_blank" rel="noopener">Francesco Squintani</a></td><td>University of Warwick</td><td>Teori permainan</td><td class="num">5</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), J. Political Economy (2), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5003646779" target="_blank" rel="noopener">Ludovic Renou</a></td><td>Queen Mary University of London</td><td>Teori ekonomi</td><td class="num">7</td><td class="num">3</td><td class="sm">J. Economic Theory (4), Econometrica (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5002661648" target="_blank" rel="noopener">Konrad Mierendorff</a></td><td>University College London</td><td>Teori permainan</td><td class="num">5</td><td class="num">4</td><td class="sm">American Economic Review (3), J. Economic Theory (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5101852266" target="_blank" rel="noopener">Wei Cui</a></td><td>University College London</td><td>Teori makro</td><td class="num">7</td><td class="num">3</td><td class="sm">J. Monetary Economics (2), J. the European Economic Association (2), J. Political Economy (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5082378545" target="_blank" rel="noopener">Piero Gottardi</a></td><td>University of Essex</td><td>Teori makro</td><td class="num">9</td><td class="num">2</td><td class="sm">J. Economic Theory (4), Review of Economic Studies (2), J. Public Economics (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5004047578" target="_blank" rel="noopener">Mirko Draca</a></td><td>University of Warwick</td><td>Perdagangan internasional</td><td class="num">6</td><td class="num">3</td><td class="sm">Review of Economic Studies (3), Economic Journal (2), J. the European Economic Association (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5083555065" target="_blank" rel="noopener">Eugenio Proto</a></td><td>University of Glasgow</td><td>Ekonomi eksperimental</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Labor Economics (1), J. Political Economy (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5077051381" target="_blank" rel="noopener">Hélène Rey</a></td><td>London Business School</td><td>Makro internasional, keuangan</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Monetary Economics (3), Review of Economic Studies (2), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5087414125" target="_blank" rel="noopener">Carol Propper</a><sup class="u">*</sup></td><td>University of Bristol</td><td>Ekonomi kesehatan</td><td class="num">8</td><td class="num">2</td><td class="sm">Economic Journal (4), Review of Economic Studies (1), American Economic Review (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5069000062" target="_blank" rel="noopener">James E. Fenske</a></td><td>University of Warwick</td><td>Ekonomi pembangunan</td><td class="num">10</td><td class="num">1</td><td class="sm">J. Development Economics (6), Economic Journal (2), J. Political Economy (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5063748244" target="_blank" rel="noopener">Alan M. Taylor</a></td><td>Bank of England</td><td>Kebijakan moneter</td><td class="num">9</td><td class="num">1</td><td class="sm">J. International Economics (4), J. Monetary Economics (2), Review of Economics and Statistics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5108146035" target="_blank" rel="noopener">Şule Alan</a><sup class="u">*</sup></td><td>University of Essex</td><td>Ekonomi eksperimental</td><td class="num">5</td><td class="num">3</td><td class="sm">J. Political Economy (2), Quarterly J. Economics (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5087614198" target="_blank" rel="noopener">Martin O’Connell</a></td><td>University College London</td><td>Ekonomi fiskal</td><td class="num">7</td><td class="num">2</td><td class="sm">J. Public Economics (3), Review of Economic Studies (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5010133583" target="_blank" rel="noopener">James S. Cloyne</a></td><td>Bank of England</td><td>Kebijakan moneter</td><td class="num">5</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), AEJ Macroeconomics (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5110756367" target="_blank" rel="noopener">Simon Quinn</a></td><td>Imperial College London</td><td>Keuangan mikro, pembangunan</td><td class="num">7</td><td class="num">2</td><td class="sm">Economic Journal (4), Review of Economic Studies (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5044006344" target="_blank" rel="noopener">Tommaso Valletti</a></td><td>Imperial College London</td><td>Teknologi informasi</td><td class="num">9</td><td class="num">1</td><td class="sm">J. the European Economic Association (2), AEJ Microeconomics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5054401037" target="_blank" rel="noopener">François Gérard</a></td><td>University College London</td><td>Diskriminasi</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), AEJ Economic Policy (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="2"><td><a href="https://openalex.org/authors/A5052362664" target="_blank" rel="noopener">André Veiga</a><sup class="u">*</sup></td><td>Imperial College London</td><td>Platform digital</td><td class="num">7</td><td class="num">2</td><td class="sm">AEJ Microeconomics (2), Quarterly J. Economics (1), RAND J. Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5032995218" target="_blank" rel="noopener">Marcos Vera‐Hernández</a><sup class="u">*</sup></td><td>University College London</td><td>Ekonomi eksperimental</td><td class="num">9</td><td class="num">1</td><td class="sm">AEJ Applied Economics (3), Review of Economics and Statistics (2), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5065764571" target="_blank" rel="noopener">George Kapetanios</a><sup class="u">*</sup></td><td>King&#x27;s College London</td><td>Ekonometrika</td><td class="num">9</td><td class="num">1</td><td class="sm">J. Econometrics (7), Econometrica (1), Review of Economics and Statistics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5101741366" target="_blank" rel="noopener">Peter M. Robinson</a></td><td>University College London</td><td>Ekonometrika</td><td class="num">11</td><td class="num">0</td><td class="sm">J. Econometrics (11)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5068883981" target="_blank" rel="noopener">Giuseppe Cavaliere</a></td><td>University of Exeter</td><td>Ekonometrika</td><td class="num">7</td><td class="num">2</td><td class="sm">J. Econometrics (5), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5044176523" target="_blank" rel="noopener">Stephen E. Hansen</a></td><td>University College London</td><td>Kebijakan moneter</td><td class="num">4</td><td class="num">3</td><td class="sm">Quarterly J. Economics (1), J. Political Economy (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5086383420" target="_blank" rel="noopener">Sascha O. Becker</a><sup class="u">*</sup></td><td>University of Warwick</td><td>Migrasi</td><td class="num">6</td><td class="num">2</td><td class="sm">American Economic Review (2), Economic Journal (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5031952778" target="_blank" rel="noopener">Thomas Cornelißen</a></td><td>University of Essex</td><td>Pendidikan anak usia dini</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (2), J. Political Economy (1), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5003563323" target="_blank" rel="noopener">Michael Elsby</a></td><td>University of Edinburgh</td><td>Pasar tenaga kerja</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Monetary Economics (2), J. Labor Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5042695170" target="_blank" rel="noopener">Tarun Ramadorai</a><sup class="u">*</sup></td><td>Imperial College London</td><td>Pasar perumahan</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (2), Review of Economic Studies (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5038418560" target="_blank" rel="noopener">Elif Kubilay</a></td><td>University of Essex</td><td>Ekonomi eksperimental</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Development Economics (2), Quarterly J. Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5001843400" target="_blank" rel="noopener">Haroon Mumtaz</a></td><td>Queen Mary University of London</td><td>Kebijakan moneter</td><td class="num">10</td><td class="num">0</td><td class="sm">J. International Economics (4), J. Monetary Economics (3), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072767758" target="_blank" rel="noopener">Cevat Giray Aksoy</a><sup class="u">*</sup></td><td>King&#x27;s College London</td><td>Ekonomi pembangunan</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Development Economics (5), J. Public Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5035300858" target="_blank" rel="noopener">Hyejin Ku</a></td><td>University College London</td><td>Migrasi</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Labor Economics (2), Economic Journal (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5015415854" target="_blank" rel="noopener">Degui Li</a><sup class="u">*</sup></td><td>University of York</td><td>Ekonometrika</td><td class="num">10</td><td class="num">0</td><td class="sm">J. Econometrics (10)</td><td class="num"></td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5057617903" target="_blank" rel="noopener">Ahmed Tahoun</a></td><td>London Business School</td><td>Political Influence and Corporate Strategies</td><td class="num">3</td><td class="num">3</td><td class="sm">Quarterly J. Economics (2), Review of Economic Studies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5062624283" target="_blank" rel="noopener">Oleksandr Talavera</a></td><td>University of Birmingham</td><td>Penetapan harga, konsumen</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (2), J. the European Economic Association (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5002789200" target="_blank" rel="noopener">Lucie Gadenne</a></td><td>University of Warwick</td><td>Pajak, kepatuhan</td><td class="num">5</td><td class="num">2</td><td class="sm">AEJ Applied Economics (1), Review of Economic Studies (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5067000265" target="_blank" rel="noopener">Maia Güell</a></td><td>University of Edinburgh</td><td>Mobilitas antargenerasi</td><td class="num">5</td><td class="num">2</td><td class="sm">Economic Journal (2), Review of Economic Studies (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5064695397" target="_blank" rel="noopener">Giulio Fella</a></td><td>Queen Mary University of London</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">2</td><td class="sm">Review of Economic Studies (2), J. the European Economic Association (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5070047769" target="_blank" rel="noopener">Emma Tominey</a></td><td>University of Manchester</td><td>Mobilitas antargenerasi</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Political Economy (1), Economic Journal (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5024894168" target="_blank" rel="noopener">Saleem Bahaj</a></td><td>University College London</td><td>Makro internasional, keuangan</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Monetary Economics (2), American Economic Review (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5010479044" target="_blank" rel="noopener">Andriy Zapechelnyuk</a></td><td>University of Edinburgh</td><td>Teori permainan</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (1), Econometrica (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5052169312" target="_blank" rel="noopener">Daniele Condorelli</a></td><td>University of Warwick</td><td>Teori lelang</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Political Economy (1), Review of Economic Studies (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5007633422" target="_blank" rel="noopener">Pedro Souza</a><sup class="u">*</sup></td><td>University of Warwick</td><td>Ekonometrika panel, spasial</td><td class="num">5</td><td class="num">2</td><td class="sm">Review of Economic Studies (1), J. Development Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = OpenAlex mencatat lebih dari satu kampus sebagai afiliasi terakhir (jabatan ganda atau baru pindah); cek situs kampus. "Artikel" menghitung artikel 2014–2026 di 20 jurnal top saat penulis berafiliasi di Inggris, termasuk saat di kampus lain. Bidang dan area ditebak otomatis dari jurnal dan topik, jadi perlakukan sebagai petunjuk kasar.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> gunakan filter Area, lalu padukan dengan pusat spesialis di tab Intro (Leeds untuk transportasi, York untuk kesehatan, Exeter/UEA untuk lingkungan).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel; kampus sekarang dari "last known institution" OpenAlex. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li>Angka Top 5 untuk AER termasuk edisi Papers &amp; Proceedings (terbitan Mei) sebelum 2018.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: nama dan fokus pusat spesialis.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
