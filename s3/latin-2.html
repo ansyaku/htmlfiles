@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Amerika Latin (2)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.cl{color:var(--cl)}.tag.co{color:var(--co)}.tag.uy{color:var(--uy)}.tag.pe{color:var(--pe)}.tag.bo{color:var(--bo)}.tag.ve{color:var(--ve)}.tag.cr{color:var(--cr)}.tag.gt{color:var(--gt)}.tag.jm{color:var(--jm)}.tag.tt{color:var(--tt)}.tag.pr{color:var(--pr)}.tag.bb{color:var(--bb)}.tag.ec{color:var(--ec)}.tag.py{color:var(--py)}.tag.pa{color:var(--pa)}.tag.hn{color:var(--hn)}.tag.sv{color:var(--sv)}.tag.ni{color:var(--ni)}.tag.do{color:var(--do)}.tag.cu{color:var(--cu)}.tag.ht{color:var(--ht)}.tag.bs{color:var(--bs)}.tag.bz{color:var(--bz)}.tag.gy{color:var(--gy)}.tag.sr{color:var(--sr)}.tag.ag{color:var(--ag)}.tag.dm{color:var(--dm)}.tag.gd{color:var(--gd)}.tag.kn{color:var(--kn)}.tag.lc{color:var(--lc)}.tag.vc{color:var(--vc)}.tag.cw{color:var(--cw)}.tag.aw{color:var(--aw)}.tag.ky{color:var(--ky)}.tag.bm{color:var(--bm)}:root{--cl:#2f5d9c;--co:#b0413e;--uy:#1f7a5a;--pe:#9a6b00;--bo:#6b4f9e;--ve:#0f6b5c;--cr:#a8326e;--gt:#5a5fa8;--jm:#2f5d9c;--tt:#b0413e;--pr:#1f7a5a;--bb:#9a6b00;--ec:#6b4f9e;--py:#0f6b5c;--pa:#a8326e;--hn:#5a5fa8;--sv:#2f5d9c;--ni:#b0413e;--do:#1f7a5a;--cu:#9a6b00;--ht:#6b4f9e;--bs:#0f6b5c;--bz:#a8326e;--gy:#5a5fa8;--sr:#2f5d9c;--ag:#b0413e;--dm:#1f7a5a;--gd:#9a6b00;--kn:#6b4f9e;--lc:#0f6b5c;--vc:#a8326e;--cw:#5a5fa8;--aw:#2f5d9c;--ky:#b0413e;--bm:#1f7a5a;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--cl:#7fa8e6;--co:#e5847c;--uy:#6cd1aa;--pe:#e0b25c;--bo:#b29ae0;--ve:#5cc4ad;--cr:#e07fae;--gt:#a3a7e8;--jm:#7fa8e6;--tt:#e5847c;--pr:#6cd1aa;--bb:#e0b25c;--ec:#b29ae0;--py:#5cc4ad;--pa:#e07fae;--hn:#a3a7e8;--sv:#7fa8e6;--ni:#e5847c;--do:#6cd1aa;--cu:#e0b25c;--ht:#b29ae0;--bs:#5cc4ad;--bz:#e07fae;--gy:#a3a7e8;--sr:#7fa8e6;--ag:#e5847c;--dm:#6cd1aa;--gd:#e0b25c;--kn:#b29ae0;--lc:#5cc4ad;--vc:#e07fae;--cw:#a3a7e8;--aw:#7fa8e6;--ky:#e5847c;--bm:#6cd1aa;}}:root[data-theme="dark"]{--cl:#7fa8e6;--co:#e5847c;--uy:#6cd1aa;--pe:#e0b25c;--bo:#b29ae0;--ve:#5cc4ad;--cr:#e07fae;--gt:#a3a7e8;--jm:#7fa8e6;--tt:#e5847c;--pr:#6cd1aa;--bb:#e0b25c;--ec:#b29ae0;--py:#5cc4ad;--pa:#e07fae;--hn:#a3a7e8;--sv:#7fa8e6;--ni:#e5847c;--do:#6cd1aa;--cu:#e0b25c;--ht:#b29ae0;--bs:#5cc4ad;--bz:#e07fae;--gy:#a3a7e8;--sr:#7fa8e6;--ag:#e5847c;--dm:#6cd1aa;--gd:#e0b25c;--kn:#b29ae0;--lc:#5cc4ad;--vc:#e07fae;--cw:#a3a7e8;--aw:#7fa8e6;--ky:#e5847c;--bm:#6cd1aa;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Amerika Latin (2)</h1>
+  <p class="lede prose">Amerika Latin dan Karibia di luar Brasil, Meksiko, dan Argentina: Chili, Kolombia, Uruguay, Peru, Amerika Tengah, dan Karibia.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Di luar Brasil, Meksiko, dan Argentina, Chili jauh paling kuat</strong> (216 artikel di 20 jurnal top, 30 di Top 5), disusul Kolombia (98), Uruguay (25), dan Peru (22). Negara Amerika Tengah dan Karibia hanya beberapa artikel.</p>
+    <ul class="clean">
+      <li><strong>Chili</strong>: PUC Chile, Universidad de Chile, Universidad de los Andes, Universidad Diego Portales, dan Banco Central de Chile. Banyak dosen lulusan AS; kebijakan Chili (pensiun AFP, voucher sekolah, perdagangan bebas) menjadi bahan riset dunia.</li>
+      <li><strong>Kolombia</strong>: Universidad de los Andes (sangat kuat), Rosario, EAFIT, dan Banco de la República; riset konflik, kriminal, dan dinamika perusahaan.</li>
+      <li><strong>Peru dan Uruguay</strong>: GRADE, Universidad del Pacífico, PUCP; Universidad de Montevideo dan Universidad de la República.</li>
+      <li><strong>Kosta Rika</strong>: data pajak dan transaksi antarperusahaan dipakai untuk riset jaringan produksi dan perusahaan multinasional (Alfaro-Ureña).</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Chili (ekspor tembaga lewat pelabuhan utara)<sup class="u">*</sup> dan Peru (pertambangan) untuk komoditas; Montero (PUC Chile) untuk regulasi dan transportasi; Eslava (Los Andes) dan Alfaro-Ureña (Kosta Rika) untuk perdagangan dan jaringan perusahaan; Bonilla-Mejía (Banco de la República) untuk pertambangan.</p>
+    <p><strong>Area 2.</strong> Sistem kesehatan campuran Chili (FONASA publik dan ISAPRE swasta)<sup class="u">*</sup>; Muñoz dan Celhay (Chili).</p>
+    <p><strong>Area 3.</strong> Montero (PUC Chile): pasar emisi dan regulasi lingkungan; Gallego (PUC Chile): energi dan transportasi.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> PUC Chile dan Universidad de los Andes (Kolombia) punya S3 berkualitas, umumnya berbahasa Spanyol. Kasus Chili dan Peru berguna sebagai pembanding komoditas tambang untuk Indonesia.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Amerika Latin dan Karibia lainnya paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Amerika Latin dan Karibia lainnya. Jumlahnya: Chili 216 artikel (30 di Top 5); Kolombia 98 artikel (14 di Top 5); Uruguay 25 artikel (3 di Top 5); Peru 22 artikel (1 di Top 5); Bolivia 9 artikel (2 di Top 5); Venezuela 7 artikel (3 di Top 5); Kosta Rika 5 artikel (2 di Top 5); Guatemala 4 artikel (0 di Top 5); Jamaika 3 artikel (0 di Top 5); Trinidad dan Tobago 1 artikel (0 di Top 5); Puerto Riko 1 artikel (1 di Top 5); Barbados 1 artikel (0 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Chili %</th><th class="num">Kolombia %</th><th class="num">Uruguay %</th><th class="num">Peru %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:8.1;--c:var(--cl)"></span>3.2</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--co)"></span>0.0</td><td class="num"><span class="bar" style="--w:20.0;--c:var(--uy)"></span>8.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pe)"></span>0.0</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:33.6;--c:var(--cl)"></span>13.4</td><td class="num"><span class="bar" style="--w:63.8;--c:var(--co)"></span>25.5</td><td class="num"><span class="bar" style="--w:20.0;--c:var(--uy)"></span>8.0</td><td class="num"><span class="bar" style="--w:113.6;--c:var(--pe)"></span>45.5</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:13.9;--c:var(--cl)"></span>5.6</td><td class="num"><span class="bar" style="--w:7.7;--c:var(--co)"></span>3.1</td><td class="num"><span class="bar" style="--w:10.0;--c:var(--uy)"></span>4.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pe)"></span>0.0</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:27.8;--c:var(--cl)"></span>11.1</td><td class="num"><span class="bar" style="--w:20.4;--c:var(--co)"></span>8.2</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--uy)"></span>0.0</td><td class="num"><span class="bar" style="--w:22.7;--c:var(--pe)"></span>9.1</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:34.7;--c:var(--cl)"></span>13.9</td><td class="num"><span class="bar" style="--w:35.7;--c:var(--co)"></span>14.3</td><td class="num"><span class="bar" style="--w:30.0;--c:var(--uy)"></span>12.0</td><td class="num"><span class="bar" style="--w:11.4;--c:var(--pe)"></span>4.5</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.4;--c:var(--cl)"></span>6.9</td><td class="num"><span class="bar" style="--w:28.1;--c:var(--co)"></span>11.2</td><td class="num"><span class="bar" style="--w:50.0;--c:var(--uy)"></span>20.0</td><td class="num"><span class="bar" style="--w:56.8;--c:var(--pe)"></span>22.7</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:16.2;--c:var(--cl)"></span>6.5</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--co)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--uy)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pe)"></span>0.0</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:9.3;--c:var(--cl)"></span>3.7</td><td class="num"><span class="bar" style="--w:5.1;--c:var(--co)"></span>2.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--uy)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pe)"></span>0.0</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:8.1;--c:var(--cl)"></span>3.2</td><td class="num"><span class="bar" style="--w:5.1;--c:var(--co)"></span>2.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--uy)"></span>0.0</td><td class="num"><span class="bar" style="--w:11.4;--c:var(--pe)"></span>4.5</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> Chili kuat di IO, ekonomi publik, pendidikan, dan makro (bank sentral); Kolombia di pembangunan, konflik, dan dinamika perusahaan.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>Pontificia Universidad Católica de Chile</td><td><span class="tag cl">Chili</span></td><td class="num">90</td><td class="num">13</td><td class="num">11</td></tr>
+<tr><td>Universidad de Chile</td><td><span class="tag cl">Chili</span></td><td class="num">54</td><td class="num">5</td><td class="num">2</td></tr>
+<tr><td>Universidad de Los Andes</td><td><span class="tag co">Kolombia</span></td><td class="num">49</td><td class="num">8</td><td class="num">7</td></tr>
+<tr><td>Banco Central de Chile</td><td><span class="tag cl">Chili</span></td><td class="num">45</td><td class="num">8</td><td class="num">4</td></tr>
+<tr><td>Universidad del Rosario</td><td><span class="tag co">Kolombia</span></td><td class="num">25</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>Banco de la República Colombia</td><td><span class="tag co">Kolombia</span></td><td class="num">15</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>Universidad de la República de Uruguay</td><td><span class="tag uy">Uruguay</span></td><td class="num">13</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Universidad de los Andes</td><td><span class="tag cl">Chili</span></td><td class="num">12</td><td class="num">3</td><td class="num">1</td></tr>
+<tr><td>Universidad de Montevideo</td><td><span class="tag uy">Uruguay</span></td><td class="num">11</td><td class="num">3</td><td class="num">2</td></tr>
+<tr><td>Universidad Adolfo Ibáñez</td><td><span class="tag cl">Chili</span></td><td class="num">10</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Universidad Diego Portales</td><td><span class="tag cl">Chili</span></td><td class="num">9</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td>Pontificia Universidad Católica del Perú</td><td><span class="tag pe">Peru</span></td><td class="num">8</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Group for the Analysis of Development</td><td><span class="tag pe">Peru</span></td><td class="num">7</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>University of the Pacific</td><td><span class="tag pe">Peru</span></td><td class="num">7</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Universidad de Santiago de Chile</td><td><span class="tag cl">Chili</span></td><td class="num">6</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universidad EAFIT</td><td><span class="tag co">Kolombia</span></td><td class="num">6</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td>Complex Engineering System Institute</td><td><span class="tag cl">Chili</span></td><td class="num">5</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universidad Francisco Marroquín</td><td><span class="tag gt">Guatemala</span></td><td class="num">4</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universidad de Talca</td><td><span class="tag cl">Chili</span></td><td class="num">4</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>University of Piura</td><td><span class="tag pe">Peru</span></td><td class="num">4</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Universidad ORT Uruguay</td><td><span class="tag uy">Uruguay</span></td><td class="num">3</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>University of the West Indies</td><td><span class="tag bb">Barbados</span></td><td class="num">3</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>Instituto Centroamericano de Administración de Empresas</td><td><span class="tag cr">Kosta Rika</span></td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universidad Privada Boliviana</td><td><span class="tag bo">Bolivia</span></td><td class="num">3</td><td class="num">0</td><td class="num">2</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> PUC Chile memimpin, disusul Universidad de Chile, Universidad de los Andes, dan Banco Central de Chile. Catatan: ada dua Universidad de los Andes (Kolombia dan Chili); kolom Wilayah membedakannya.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Juan‐Pablo Montero</td><td>Markets for Clean Air: The U.S. Acid Rain Program</td><td class="sm">Cambridge University Press, 2000</td><td>Bahasa Inggris</td><td class="sm">538 sitasi (OpenAlex)</td></tr>
+<tr><td>Gustavo Duncan</td><td>Beyond &#x27;plata o plomo&#x27;: Drugs and State Reconfiguration in Colombia</td><td class="sm">Cambridge University Press, 2022</td><td>Bahasa Inggris</td><td class="sm">25 sitasi (OpenAlex)</td></tr>
+<tr><td>Marcela Eslava</td><td>The Political Economy of Public Spending and Fiscal Deficits: Lessons for Latin America</td><td class="sm">Oxford University Press, 2012</td><td>Bahasa Inggris</td><td class="sm">6 sitasi (OpenAlex)</td></tr>
+<tr><td>Santiago Cueto</td><td>Tracking Disparities : Who Gets Left Behind?. Initial findings from Peru</td><td class="sm">Oxford University Press, 2011</td><td>Bahasa Inggris</td><td class="sm">1 sitasi (OpenAlex)</td></tr>
+<tr><td>Gustavo Duncan</td><td>Social Capital and the Reintegration of Former Combatants: Colombian Paramilitaries, Guerrillas and Their Leaders</td><td class="sm">Routledge, 2025</td><td>Bahasa Inggris</td><td class="sm">1 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di kawasan ini, dengan minimal 2 artikel atau 1 artikel Top 5 di 20 jurnal top untuk Chili dan Kolombia, dan minimal 1 artikel untuk negara lain (beberapa orang per negara).</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="cl" aria-pressed="false">Chili</button><button type="button" data-f="co" aria-pressed="false">Kolombia</button><button type="button" data-f="uy" aria-pressed="false">Uruguay</button><button type="button" data-f="pe" aria-pressed="false">Peru</button><button type="button" data-f="bo" aria-pressed="false">Bolivia</button><button type="button" data-f="cr" aria-pressed="false">Kosta Rika</button><button type="button" data-f="jm" aria-pressed="false">Jamaika</button><button type="button" data-f="pr" aria-pressed="false">Puerto Riko</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5010260511" target="_blank" rel="noopener">Jeanne Lafortune</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Ekonomi keluarga, gender</td><td class="num">9</td><td class="num">2</td><td class="sm">AEJ Applied Economics (2), American Economic Review (2), J. Labor Economics (2)</td><td class="num"></td></tr>
+<tr data-r="co" data-a="1"><td><a href="https://openalex.org/authors/A5050078516" target="_blank" rel="noopener">Marcela Eslava</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Dinamika perusahaan, perdagangan</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), Review of Economic Studies (1), J. Public Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="cl" data-a="1,3"><td><a href="https://openalex.org/authors/A5061894884" target="_blank" rel="noopener">Juan‐Pablo Montero</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Regulasi lingkungan, transportasi</td><td class="num">6</td><td class="num">2</td><td class="sm">Economic Journal (2), Review of Economic Studies (1), American Economic Review (1)</td><td class="num">Area 1 Area 3</td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5061431716" target="_blank" rel="noopener">Emilio Depetris-Chauvín</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Pemilu, partisipasi politik</td><td class="num">7</td><td class="num">1</td><td class="sm">J. Development Economics (3), American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5102916662" target="_blank" rel="noopener">Damian Clarke</a></td><td><span class="tag cl">Chili</span></td><td>Universidad de Chile</td><td>Ekonomi politik, gender</td><td class="num">7</td><td class="num">1</td><td class="sm">J. the European Economic Association (2), Review of Economics and Statistics (2), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a="1"><td><a href="https://openalex.org/authors/A5089609072" target="_blank" rel="noopener">Sebastián Claro</a></td><td><span class="tag cl">Chili</span></td><td>Universidad de los Andes</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">2</td><td class="sm">AEJ Macroeconomics (1), J. Political Economy (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5042876529" target="_blank" rel="noopener">Ernesto Pastén</a></td><td><span class="tag cl">Chili</span></td><td>Banco Central de Chile</td><td>Makro-moneter</td><td class="num">6</td><td class="num">1</td><td class="sm">J. Monetary Economics (4), J. Political Economy (1), AEJ Macroeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5021747791" target="_blank" rel="noopener">Tibor Heumann</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Teori makro</td><td class="num">4</td><td class="num">2</td><td class="sm">J. Political Economy (1), American Economic Review (1), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5064367400" target="_blank" rel="noopener">Nicolás Figueroa</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">1</td><td class="sm">RAND J. Economics (2), J. Economic Theory (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="uy" data-a=""><td><a href="https://openalex.org/authors/A5024447904" target="_blank" rel="noopener">Giorgio Chiovelli</a></td><td><span class="tag uy">Uruguay</span></td><td>Universidad de Montevideo</td><td>Sejarah ekonomi, konflik</td><td class="num">4</td><td class="num">2</td><td class="sm">Economic Journal (1), Econometrica (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a="3"><td><a href="https://openalex.org/authors/A5010500039" target="_blank" rel="noopener">Francisco Gallego</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Energi, lingkungan, transportasi</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Development Economics (2), Review of Economic Studies (1), J. Public Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="cl" data-a="2"><td><a href="https://openalex.org/authors/A5101629983" target="_blank" rel="noopener">Pablo Muñoz</a></td><td><span class="tag cl">Chili</span></td><td>Universidad de Chile</td><td>Layanan kesehatan</td><td class="num">5</td><td class="num">1</td><td class="sm">American Economic Review (1), AEJ Economic Policy (1), J. the European Economic Association (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5060054056" target="_blank" rel="noopener">Elías Albagli I.</a></td><td><span class="tag cl">Chili</span></td><td>Banco Central de Chile</td><td>Keuangan perusahaan</td><td class="num">5</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Economic Theory (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5051860438" target="_blank" rel="noopener">Rachid Laajaj</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Inovasi pertanian</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Development Economics (2), AEJ Applied Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5009253779" target="_blank" rel="noopener">Santiago Tobón</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad EAFIT</td><td>Ekonomi kriminal</td><td class="num">4</td><td class="num">1</td><td class="sm">J. the European Economic Association (1), Review of Economic Studies (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5003620451" target="_blank" rel="noopener">Leopoldo Fergusson</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Konflik politik, tata kelola</td><td class="num">4</td><td class="num">1</td><td class="sm">Economic Journal (2), AEJ Economic Policy (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a="1"><td><a href="https://openalex.org/authors/A5057673211" target="_blank" rel="noopener">Will Jianyu Lu</a></td><td><span class="tag cl">Chili</span></td><td>Banco Central de Chile</td><td>Pasar tenaga kerja</td><td class="num">3</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), J. International Economics (1), J. Monetary Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5061679124" target="_blank" rel="noopener">Catherine Rodríguez</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Pendidikan tinggi</td><td class="num">3</td><td class="num">1</td><td class="sm">AEJ Economic Policy (1), J. Development Economics (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5000952250" target="_blank" rel="noopener">Mariana García-Schmidt</a></td><td><span class="tag cl">Chili</span></td><td>Banco Central de Chile</td><td>Kebijakan moneter</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5031393793" target="_blank" rel="noopener">Claudia Martínez A.</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Pendidikan tinggi</td><td class="num">4</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (2), J. Development Economics (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a="1"><td><a href="https://openalex.org/authors/A5035392011" target="_blank" rel="noopener">Andrés Zahler</a></td><td><span class="tag cl">Chili</span></td><td>Universidad Diego Portales</td><td>Perdagangan internasional</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), J. Development Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="cl" data-a="1"><td><a href="https://openalex.org/authors/A5054687499" target="_blank" rel="noopener">José Tessada</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Kewirausahaan</td><td class="num">4</td><td class="num">0</td><td class="sm">AEJ Applied Economics (1), Review of Economics and Statistics (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5083471318" target="_blank" rel="noopener">Andrés Hojman</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Ekonomi publik</td><td class="num">2</td><td class="num">1</td><td class="sm">J. Public Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a="2"><td><a href="https://openalex.org/authors/A5044179637" target="_blank" rel="noopener">Pablo Celhay</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Metodologi survei</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Econometrics (1), AEJ Applied Economics (1), Review of Economics and Statistics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5101754120" target="_blank" rel="noopener">Felipe González</a><sup class="u">*</sup></td><td><span class="tag cl">Chili</span></td><td>Universidad Diego Portales</td><td>Ekonomi pembangunan</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Economics (2), J. Public Economics (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="cl" data-a=""><td><a href="https://openalex.org/authors/A5046243363" target="_blank" rel="noopener">Javier Turén</a></td><td><span class="tag cl">Chili</span></td><td>Pontificia Universidad Católica de Chile</td><td>Makro</td><td class="num">4</td><td class="num">0</td><td class="sm">AEJ Macroeconomics (2), J. Monetary Economics (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5023530516" target="_blank" rel="noopener">José-Alberto Guerra</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Ekonomi publik</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Public Economics (2), Review of Economics and Statistics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="uy" data-a=""><td><a href="https://openalex.org/authors/A5046997644" target="_blank" rel="noopener">Rodrigo Lluberas</a></td><td><span class="tag uy">Uruguay</span></td><td>Universidad ORT Uruguay</td><td>Kebijakan moneter</td><td class="num">2</td><td class="num">1</td><td class="sm">Econometrica (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="uy" data-a=""><td><a href="https://openalex.org/authors/A5077769931" target="_blank" rel="noopener">Marcelo Bérgolo</a></td><td><span class="tag uy">Uruguay</span></td><td>Universidad de la República de Uruguay</td><td>Ekonomi publik</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Public Economics (2), AEJ Economic Policy (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5004127248" target="_blank" rel="noopener">Juan Ospina</a></td><td><span class="tag co">Kolombia</span></td><td>Banco de la República Colombia</td><td>Kebijakan moneter</td><td class="num">1</td><td class="num">1</td><td class="sm">J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5103028292" target="_blank" rel="noopener">Fabio Sánchez</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Pendidikan tinggi</td><td class="num">3</td><td class="num">0</td><td class="sm">AEJ Economic Policy (1), J. Development Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5039374520" target="_blank" rel="noopener">Gustavo Duncan</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad EAFIT</td><td>Ekonomi kriminal</td><td class="num">1</td><td class="num">1</td><td class="sm">Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a="1"><td><a href="https://openalex.org/authors/A5010267366" target="_blank" rel="noopener">Leonardo Bonilla‐Mejía</a></td><td><span class="tag co">Kolombia</span></td><td>Banco de la República Colombia</td><td>Pertambangan, pembangunan regional</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (1), Review of Economics and Statistics (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5080078493" target="_blank" rel="noopener">Javier Ávila Mahecha</a></td><td><span class="tag co">Kolombia</span></td><td>Gobierno de Colombia</td><td>Pajak, kepatuhan</td><td class="num">1</td><td class="num">1</td><td class="sm">Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="co" data-a=""><td><a href="https://openalex.org/authors/A5087486736" target="_blank" rel="noopener">Andrés Barrios Fernández</a></td><td><span class="tag co">Kolombia</span></td><td>Universidad de Los Andes</td><td>Mobilitas antargenerasi</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="uy" data-a=""><td><a href="https://openalex.org/authors/A5018008054" target="_blank" rel="noopener">Serafín Frache</a></td><td><span class="tag uy">Uruguay</span></td><td>Universidad de Montevideo</td><td>Kebijakan moneter</td><td class="num">1</td><td class="num">1</td><td class="sm">Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="pe" data-a=""><td><a href="https://openalex.org/authors/A5017776442" target="_blank" rel="noopener">Santiago Cueto</a></td><td><span class="tag pe">Peru</span></td><td>Group for the Analysis of Development</td><td>Ekonomi pendidikan</td><td class="num">3</td><td class="num">0</td><td class="sm">AEJ Applied Economics (1), J. Development Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="cr" data-a="1"><td><a href="https://openalex.org/authors/A5014124901" target="_blank" rel="noopener">Alonso Alfaro-Ureña</a></td><td><span class="tag cr">Kosta Rika</span></td><td>Universidad de Costa Rica</td><td>Jaringan perusahaan, multinasional</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="cr" data-a="1"><td><a href="https://openalex.org/authors/A5043533549" target="_blank" rel="noopener">Milagro Saborío‐Rodríguez</a><sup class="u">*</sup></td><td><span class="tag cr">Kosta Rika</span></td><td>Universidad de Costa Rica</td><td>Perdagangan internasional</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="pr" data-a=""><td><a href="https://openalex.org/authors/A5051242137" target="_blank" rel="noopener">Luis Raúl Cámara Fuertes</a></td><td><span class="tag pr">Puerto Riko</span></td><td>University of Puerto Rico at Río Piedras</td><td>Korupsi, pembangunan</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="pe" data-a=""><td><a href="https://openalex.org/authors/A5110244592" target="_blank" rel="noopener">Miguel Robles</a></td><td><span class="tag pe">Peru</span></td><td>University of the Pacific</td><td>Ekonomi pembangunan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Development Economics (2)</td><td class="num"></td></tr>
+<tr data-r="pe" data-a="1"><td><a href="https://openalex.org/authors/A5066898847" target="_blank" rel="noopener">Patricia Tovar</a></td><td><span class="tag pe">Peru</span></td><td>Pontificia Universidad Católica del Perú</td><td>Ekonomi pembangunan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Development Economics (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="bo" data-a=""><td><a href="https://openalex.org/authors/A5015745586" target="_blank" rel="noopener">Ricardo Nogales</a></td><td><span class="tag bo">Bolivia</span></td><td>Universidad Privada Boliviana</td><td>Ekonomi pembangunan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Development Economics (2)</td><td class="num"></td></tr>
+<tr data-r="jm" data-a=""><td><a href="https://openalex.org/authors/A5069304759" target="_blank" rel="noopener">Helen Baker‐Henningham</a></td><td><span class="tag jm">Jamaika</span></td><td>University of the West Indies</td><td>Gizi anak, air bersih</td><td class="num">2</td><td class="num">0</td><td class="sm">J. the European Economic Association (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="pe" data-a=""><td><a href="https://openalex.org/authors/A5074212461" target="_blank" rel="noopener">Martín Valdivia</a></td><td><span class="tag pe">Peru</span></td><td>Group for the Analysis of Development</td><td>Ekonomi pembangunan</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="bo" data-a="1"><td><a href="https://openalex.org/authors/A5036267670" target="_blank" rel="noopener">Luis Fernando Castro Peñarrieta</a></td><td><span class="tag bo">Bolivia</span></td><td>Universidad Privada Boliviana</td><td>Perdagangan internasional</td><td class="num">1</td><td class="num">0</td><td class="sm">J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jm" data-a="1"><td><a href="https://openalex.org/authors/A5086313183" target="_blank" rel="noopener">Moïse Nken</a></td><td><span class="tag jm">Jamaika</span></td><td>University of the West Indies</td><td>Perdagangan internasional</td><td class="num">1</td><td class="num">0</td><td class="sm">J. International Economics (1)</td><td class="num">Area 1</td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Amerika Latin dan Karibia lainnya.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Montero (PUC Chile), Eslava (Los Andes), Alfaro-Ureña (Kosta Rika), Bonilla-Mejía (Colombia). Area 3: Montero dan Gallego (PUC Chile).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: rute ekspor tembaga, sistem kesehatan Chili.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
