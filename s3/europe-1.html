@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Eropa (1)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.it{color:var(--it)}.tag.es{color:var(--es)}.tag.pt{color:var(--pt)}:root{--it:#1f7a5a;--es:#b0413e;--pt:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--it:#6cd1aa;--es:#e5847c;--pt:#7fa8e6;}}:root[data-theme="dark"]{--it:#6cd1aa;--es:#e5847c;--pt:#7fa8e6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Eropa (1)</h1>
+  <p class="lede prose">Italia, Spanyol, dan Portugal: apa yang berbeda dari dept Ilmu Ekonomi di sana, bidang fokusnya, kampus yang kuat, ekonomnya, dan buku mereka.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Eropa selatan punya beberapa pusat ekonomi kelas dunia di tengah sistem universitas yang lebih tradisional.</strong> Bocconi dan EIEF (Italia), serta klaster Barcelona (UPF, CREI, UAB) dan Madrid (UC3M, CEMFI) setara dept AS yang kuat. Universitas negeri lainnya lebih terikat aturan nasional.</p>
+    <ul class="clean">
+      <li><strong>Dalam angka</strong>: Italia 1.219 artikel di 20 jurnal top (245 di Top 5), Spanyol 825 (186), Portugal 126 (23).</li>
+      <li><strong>Pusat riset khusus</strong>: EIEF (didanai Bank of Italy), CEMFI (didirikan Bank of Spain), CREI dan IAE-CSIC di Barcelona, European University Institute di Firenze.</li>
+      <li><strong>Pola karier</strong>: banyak ekonom Italia dan Spanyol terbaik bekerja di luar negeri; pusat-pusat di atas dibangun untuk menarik mereka pulang lewat rekrutmen internasional dan jabatan riset seperti ICREA di Katalonia.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="filters" role="group" aria-label="Filter negara"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="it" aria-pressed="false">Italia</button><button type="button" data-f="es" aria-pressed="false">Spanyol</button><button type="button" data-f="pt" aria-pressed="false">Portugal</button></div><div class="tbl"><table id="cmp"><thead><tr><th>Aspek</th><th>Negara</th><th>Kondisi</th><th>Beda?</th></tr></thead><tbody><tr data-r="it"><td>Struktur</td><td><span class="tag it">Italia</span></td><td>Bocconi (swasta, berbahasa Inggris, model AS) dan EIEF berbeda jauh dari universitas negeri yang memakai habilitasi nasional (ASN) dan sering dikritik karena rekrutmen lokal.</td><td>Sebagian</td></tr><tr data-r="it"><td>S3</td><td><span class="tag it">Italia</span></td><td>Bocconi, Bologna, Collegio Carlo Alberto, EUI: S3 terstruktur dengan beasiswa. EUI terutama mendanai warga UE<sup class="u">*</sup>.</td><td>Tidak di pusat utama</td></tr><tr data-r="es"><td>Struktur</td><td><span class="tag es">Spanyol</span></td><td>Klaster Barcelona (UPF, UAB, CREI, IAE-CSIC) bekerja sama lewat Barcelona School of Economics; Madrid punya UC3M, CEMFI, dan Bank of Spain.</td><td>Penekanan</td></tr><tr data-r="es"><td>Pendanaan riset</td><td><span class="tag es">Spanyol</span></td><td>Jabatan ICREA (profesor riset Katalonia) dan program keunggulan nasional (Severo Ochoa, María de Maeztu)<sup class="u">*</sup>.</td><td>Ya</td></tr><tr data-r="pt"><td>Struktur</td><td><span class="tag pt">Portugal</span></td><td>Nova SBE dan Católica di Lisboa berbahasa Inggris dan berorientasi internasional; Banco de Portugal punya dept riset aktif.</td><td>Sedikit</td></tr></tbody></table></div>
+  <p class="note"><sup class="u">*</sup> belum diverifikasi ke sumber resmi.</p>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Diego Puga (CEMFI) untuk ekonomi perkotaan dan spasial; Ponzetto (CREI) dan Opromolla (Banco de Portugal) untuk perdagangan. Pelabuhan Algeciras, Valencia, dan Sines adalah simpul pelayaran besar<sup class="u">*</sup>.</p>
+    <p><strong>Area 2.</strong> Bocconi punya pusat riset manajemen dan kebijakan kesehatan<sup class="u">*</sup>; ekonomi kesehatan tidak menonjol di jurnal top.</p>
+    <p><strong>Area 3.</strong> Natalia Fabra (UC3M) adalah salah satu ahli pasar listrik dan transisi energi terkemuka di Eropa.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> Bocconi, UPF/BSE, UC3M, dan CEMFI menawarkan S3 berbahasa Inggris dengan pendanaan. Untuk Area 3 dengan pasar energi, UC3M sangat cocok.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Italia, Spanyol, dan Portugal paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Italia, Spanyol, dan Portugal. Jumlahnya: Italia 1.219 artikel (245 di Top 5); Spanyol 825 artikel (186 di Top 5); Portugal 126 artikel (23 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Italia %</th><th class="num">Spanyol %</th><th class="num">Portugal %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:23.8;--c:var(--it)"></span>9.5</td><td class="num"><span class="bar" style="--w:20.0;--c:var(--es)"></span>8.0</td><td class="num"><span class="bar" style="--w:25.8;--c:var(--pt)"></span>10.3</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:15.4;--c:var(--it)"></span>6.2</td><td class="num"><span class="bar" style="--w:14.5;--c:var(--es)"></span>5.8</td><td class="num"><span class="bar" style="--w:27.8;--c:var(--pt)"></span>11.1</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:16.4;--c:var(--it)"></span>6.6</td><td class="num"><span class="bar" style="--w:17.3;--c:var(--es)"></span>6.9</td><td class="num"><span class="bar" style="--w:6.0;--c:var(--pt)"></span>2.4</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:15.2;--c:var(--it)"></span>6.1</td><td class="num"><span class="bar" style="--w:14.5;--c:var(--es)"></span>5.8</td><td class="num"><span class="bar" style="--w:15.9;--c:var(--pt)"></span>6.3</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:50.2;--c:var(--it)"></span>20.1</td><td class="num"><span class="bar" style="--w:56.4;--c:var(--es)"></span>22.5</td><td class="num"><span class="bar" style="--w:45.6;--c:var(--pt)"></span>18.3</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:19.3;--c:var(--it)"></span>7.7</td><td class="num"><span class="bar" style="--w:20.3;--c:var(--es)"></span>8.1</td><td class="num"><span class="bar" style="--w:17.9;--c:var(--pt)"></span>7.1</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:14.6;--c:var(--it)"></span>5.8</td><td class="num"><span class="bar" style="--w:16.7;--c:var(--es)"></span>6.7</td><td class="num"><span class="bar" style="--w:21.8;--c:var(--pt)"></span>8.7</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:3.9;--c:var(--it)"></span>1.6</td><td class="num"><span class="bar" style="--w:3.3;--c:var(--es)"></span>1.3</td><td class="num"><span class="bar" style="--w:2.0;--c:var(--pt)"></span>0.8</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:3.5;--c:var(--it)"></span>1.4</td><td class="num"><span class="bar" style="--w:5.5;--c:var(--es)"></span>2.2</td><td class="num"><span class="bar" style="--w:9.9;--c:var(--pt)"></span>4.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> makro-moneter sangat kuat (EIEF, UPF/CREI, bank sentral), begitu juga teori keputusan (Bocconi) dan ekonomi politik. Porsi Top 5 Italia dan Spanyol sekitar 20–23%, setara Prancis.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>Bocconi University</td><td><span class="tag it">Italia</span></td><td class="num">327</td><td class="num">104</td><td class="num">13</td></tr>
+<tr><td>Universitat Pompeu Fabra</td><td><span class="tag es">Spanyol</span></td><td class="num">224</td><td class="num">81</td><td class="num">16</td></tr>
+<tr><td>University of Bologna</td><td><span class="tag it">Italia</span></td><td class="num">138</td><td class="num">21</td><td class="num">5</td></tr>
+<tr><td>Universidad Carlos III de Madrid</td><td><span class="tag es">Spanyol</span></td><td class="num">135</td><td class="num">23</td><td class="num">2</td></tr>
+<tr><td>Bank of Italy</td><td><span class="tag it">Italia</span></td><td class="num">107</td><td class="num">15</td><td class="num">0</td></tr>
+<tr><td>Einaudi Institute for Economics and Finance</td><td><span class="tag it">Italia</span></td><td class="num">101</td><td class="num">34</td><td class="num">6</td></tr>
+<tr><td>European University Institute</td><td><span class="tag it">Italia</span></td><td class="num">94</td><td class="num">27</td><td class="num">1</td></tr>
+<tr><td>Universitat Autònoma de Barcelona</td><td><span class="tag es">Spanyol</span></td><td class="num">77</td><td class="num">14</td><td class="num">0</td></tr>
+<tr><td>University of Rome Tor Vergata</td><td><span class="tag it">Italia</span></td><td class="num">72</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>Bank of Spain</td><td><span class="tag es">Spanyol</span></td><td class="num">70</td><td class="num">10</td><td class="num">2</td></tr>
+<tr><td>Centro de Estudios Monetarios y Financieros</td><td><span class="tag es">Spanyol</span></td><td class="num">64</td><td class="num">21</td><td class="num">2</td></tr>
+<tr><td>NOVA School of Business and Economics</td><td><span class="tag pt">Portugal</span></td><td class="num">61</td><td class="num">9</td><td class="num">5</td></tr>
+<tr><td>Collegio Carlo Alberto</td><td><span class="tag it">Italia</span></td><td class="num">57</td><td class="num">11</td><td class="num">0</td></tr>
+<tr><td>Libera Università Internazionale degli Studi Sociali Guido Carli</td><td><span class="tag it">Italia</span></td><td class="num">50</td><td class="num">9</td><td class="num">1</td></tr>
+<tr><td>Institut d&#x27;Anàlisi Econòmica</td><td><span class="tag es">Spanyol</span></td><td class="num">48</td><td class="num">7</td><td class="num">0</td></tr>
+<tr><td>Centre de Recerca en Economia Internacional</td><td><span class="tag es">Spanyol</span></td><td class="num">47</td><td class="num">19</td><td class="num">1</td></tr>
+<tr><td>University of Turin</td><td><span class="tag it">Italia</span></td><td class="num">45</td><td class="num">9</td><td class="num">0</td></tr>
+<tr><td>Universitat de Barcelona</td><td><span class="tag es">Spanyol</span></td><td class="num">44</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>University of Milan</td><td><span class="tag it">Italia</span></td><td class="num">43</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Università Cattolica del Sacro Cuore</td><td><span class="tag it">Italia</span></td><td class="num">43</td><td class="num">5</td><td class="num">0</td></tr>
+<tr><td>University of Naples Federico II</td><td><span class="tag it">Italia</span></td><td class="num">39</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Sapienza University of Rome</td><td><span class="tag it">Italia</span></td><td class="num">38</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Centre for Studies in Economics and Finance</td><td><span class="tag it">Italia</span></td><td class="num">36</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Ca&#x27; Foscari University of Venice</td><td><span class="tag it">Italia</span></td><td class="num">36</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Banco de Portugal</td><td><span class="tag pt">Portugal</span></td><td class="num">36</td><td class="num">8</td><td class="num">2</td></tr>
+<tr><td>Institut de Política Econòmica i Governança</td><td><span class="tag es">Spanyol</span></td><td class="num">33</td><td class="num">10</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Bocconi dan UPF memimpin, disusul Bologna, UC3M, EIEF, dan EUI. Barcelona School of Economics dan ICREA tidak dihitung karena berupa jaringan atau skema jabatan yang menaungi peneliti kampus lain.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Ekonom di daftar menulis artikel ilmiah dalam bahasa Inggris. Tabel memuat buku dari nama-nama di tab Ekonom; buku populer mereka dalam bahasa Italia, Spanyol, atau Portugis sebagian besar tidak tercatat di sini.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Xavier Vives</td><td>Oligopoly Pricing: Old Ideas and New Tools</td><td class="sm">MIT Press Books, 1999</td><td>Bahasa Inggris</td><td class="sm">1740 sitasi (OpenAlex)</td></tr>
+<tr><td>Guido Tabellini</td><td>The Economic Effects of Constitutions</td><td class="sm">The MIT Press, 2003</td><td>Bahasa Inggris</td><td class="sm">1740 sitasi (OpenAlex)</td></tr>
+<tr><td>Xavier Vives</td><td>Information and Learning in Markets: The Impact of Market Microstructure</td><td class="sm">Princeton University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">409 sitasi (OpenAlex)</td></tr>
+<tr><td>José‐Luis Peydró</td><td>Systemic Risk, Crises, and Macroprudential Regulation</td><td class="sm">The MIT Press, 2015</td><td>Bahasa Inggris</td><td class="sm">392 sitasi (OpenAlex)</td></tr>
+<tr><td>Luigi Guiso</td><td>Household Portfolios</td><td class="sm">The MIT Press, 2002</td><td>Bahasa Inggris</td><td class="sm">287 sitasi (OpenAlex)</td></tr>
+<tr><td>Nicola Gennaioli</td><td>A Crisis of Beliefs: Investor Psychology and Financial Fragility</td><td class="sm">Princeton University Press, 2018</td><td>Bahasa Inggris</td><td class="sm">264 sitasi (OpenAlex)</td></tr>
+<tr><td>Guido Tabellini</td><td>Macroeconomic Policy, Credibility and Politics</td><td class="sm">Routledge, 2012</td><td>Bahasa Inggris</td><td class="sm">248 sitasi (OpenAlex)</td></tr>
+<tr><td>Jordi Galí</td><td>Unemployment Fluctuations and Stabilization Policies: A New Keynesian Perspective</td><td class="sm">The MIT Press, 2011</td><td>Bahasa Inggris</td><td class="sm">112 sitasi (OpenAlex)</td></tr>
+<tr><td>Xavier Vives</td><td>Competition and Stability in Banking: The Role of Regulation and Competition Policy</td><td class="sm">Princeton University Press, 2016</td><td>Bahasa Inggris</td><td class="sm">100 sitasi (OpenAlex)</td></tr>
+<tr><td>Jan Eeckhout</td><td>The Profit Paradox: How Thriving Firms Threaten the Future of Work</td><td class="sm">Princeton University Press, 2021</td><td>Bahasa Inggris</td><td class="sm">97 sitasi (OpenAlex)</td></tr>
+<tr><td>Xavier Vives</td><td>Corporate Governance: Theoretical and Empirical Perspectives</td><td class="sm">Cambridge University Press, 2000</td><td>Bahasa Inggris</td><td class="sm">90 sitasi (OpenAlex)</td></tr>
+<tr><td>Guido Tabellini</td><td>Institutions and Economic Performance</td><td class="sm">Harvard University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">76 sitasi (OpenAlex)</td></tr>
+<tr><td>Paolo Pinotti</td><td>Does Immigration Increase Crime? Migration Policy and the Creation of the Criminal Immigrant</td><td class="sm">Cambridge University Press, 2019</td><td>Bahasa Inggris</td><td class="sm">53 sitasi (OpenAlex)</td></tr>
+<tr><td>Luigi Guiso</td><td>Saving and the Accumulation of Wealth: Essays on Italian Household and Government Saving Behavior</td><td class="sm">Cambridge University Press, 1994</td><td>Bahasa Inggris</td><td class="sm">40 sitasi (OpenAlex)</td></tr>
+<tr><td>José‐Luis Peydró</td><td>Systemic Risk in Banking</td><td class="sm">Oxford University Press, 2012</td><td>Bahasa Inggris</td><td class="sm">39 sitasi (OpenAlex)</td></tr>
+<tr><td>Jordi Galí</td><td>International Dimensions of Monetary Policy</td><td class="sm">University of Chicago Press, 2010</td><td>Bahasa Inggris</td><td class="sm">39 sitasi (OpenAlex)</td></tr>
+<tr><td>Ruben Enikolopov</td><td>Corporate Governance in Russia</td><td class="sm">Oxford University Press, 2013</td><td>Bahasa Inggris</td><td class="sm">38 sitasi (OpenAlex)</td></tr>
+<tr><td>Luigi Guiso</td><td>Stockholding in Europe</td><td class="sm">Palgrave Macmillan UK, 2003</td><td>Bahasa Inggris</td><td class="sm">28 sitasi (OpenAlex)</td></tr>
+<tr><td>Ramón Marimon</td><td>Advances in Economics and Econometrics: Theory and Applications</td><td class="sm">Cambridge University Press, 2011</td><td>Bahasa Inggris</td><td class="sm">24 sitasi (OpenAlex)</td></tr>
+<tr><td>Guido Tabellini</td><td>Two Paths to Prosperity: Culture and Institutions in Europe and China, 1000–2000</td><td class="sm">Princeton University Press, 2025</td><td>Bahasa Inggris</td><td class="sm">23 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Italia, Spanyol, atau Portugal, dengan minimal 4 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026. Ditampilkan paling banyak 28 untuk Italia, 25 untuk Spanyol, dan 10 untuk Portugal.</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="it" aria-pressed="false">Italia</button><button type="button" data-f="es" aria-pressed="false">Spanyol</button><button type="button" data-f="pt" aria-pressed="false">Portugal</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5050249057" target="_blank" rel="noopener">Nicola Gennaioli</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi perilaku, keputusan</td><td class="num">15</td><td class="num">14</td><td class="sm">Quarterly J. Economics (5), American Economic Review (4), Review of Economic Studies (3)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5063890448" target="_blank" rel="noopener">Paolo Pinotti</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi kriminal, migrasi</td><td class="num">17</td><td class="num">10</td><td class="sm">American Economic Review (4), Economic Journal (3), Econometrica (3)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5043222365" target="_blank" rel="noopener">Jan Eeckhout</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Pasar tenaga kerja</td><td class="num">15</td><td class="num">8</td><td class="sm">Review of Economic Studies (3), Econometrica (2), AEJ Macroeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5008112186" target="_blank" rel="noopener">Francesco Lippi</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Kebijakan moneter</td><td class="num">15</td><td class="num">7</td><td class="sm">J. Monetary Economics (4), Econometrica (3), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5025517678" target="_blank" rel="noopener">Luigi Guiso</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Tabungan, pensiun</td><td class="num">14</td><td class="num">7</td><td class="sm">American Economic Review (4), J. the European Economic Association (2), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5028758597" target="_blank" rel="noopener">Simone Cerreia‐Vioglio</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi perilaku, keputusan</td><td class="num">11</td><td class="num">7</td><td class="sm">Review of Economic Studies (3), J. Economic Theory (3), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5005839139" target="_blank" rel="noopener">Mássimo Marinacci</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi perilaku, keputusan</td><td class="num">14</td><td class="num">5</td><td class="sm">J. Economic Theory (5), J. the European Economic Association (3), American Economic Review (3)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5061091114" target="_blank" rel="noopener">Vladimir Asriyan</a></td><td><span class="tag es">Spanyol</span></td><td>Centre de Recerca en Economia Internacional</td><td>Teori makro</td><td class="num">9</td><td class="num">7</td><td class="sm">Review of Economic Studies (5), American Economic Review (2), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5000348305" target="_blank" rel="noopener">Luca Fornaro</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Makro internasional, keuangan</td><td class="num">10</td><td class="num">6</td><td class="sm">Review of Economic Studies (3), American Economic Review (3), J. International Economics (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5102714359" target="_blank" rel="noopener">Massimo Morelli</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Konflik politik, tata kelola</td><td class="num">10</td><td class="num">5</td><td class="sm">J. Political Economy (3), J. Development Economics (2), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5008945530" target="_blank" rel="noopener">Alberto Martín</a><sup class="u">*</sup></td><td><span class="tag es">Spanyol</span></td><td>Bank of Spain</td><td>Teori makro</td><td class="num">9</td><td class="num">5</td><td class="sm">Review of Economic Studies (4), J. Monetary Economics (2), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5083259949" target="_blank" rel="noopener">Guido Tabellini</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Desain pasar, voting</td><td class="num">9</td><td class="num">4</td><td class="sm">Economic Journal (2), J. the European Economic Association (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5033050813" target="_blank" rel="noopener">Claudio Michelacci</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Kebijakan moneter</td><td class="num">7</td><td class="num">5</td><td class="sm">American Economic Review (2), Review of Economic Studies (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5080830918" target="_blank" rel="noopener">Fabio Maccheroni</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi perilaku, keputusan</td><td class="num">9</td><td class="num">4</td><td class="sm">J. Economic Theory (3), Review of Economic Studies (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5068883981" target="_blank" rel="noopener">Giuseppe Cavaliere</a></td><td><span class="tag it">Italia</span></td><td>University of Bologna</td><td>Ekonometrika</td><td class="num">11</td><td class="num">3</td><td class="sm">J. Econometrics (8), Econometrica (3)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5090034574" target="_blank" rel="noopener">Ruben Durante</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Media dan politik</td><td class="num">9</td><td class="num">4</td><td class="sm">Economic Journal (3), American Economic Review (2), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5053315287" target="_blank" rel="noopener">Andrea Ichino</a></td><td><span class="tag it">Italia</span></td><td>University of Bologna</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">3</td><td class="sm">J. Labor Economics (3), J. the European Economic Association (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5051884508" target="_blank" rel="noopener">Luigi Iovino</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Kebijakan moneter</td><td class="num">8</td><td class="num">4</td><td class="sm">American Economic Review (2), J. Monetary Economics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5044457923" target="_blank" rel="noopener">Nezih Guner</a><sup class="u">*</sup></td><td><span class="tag es">Spanyol</span></td><td>Bank of Spain</td><td>Ekonomi keluarga, gender</td><td class="num">7</td><td class="num">4</td><td class="sm">American Economic Review (2), AEJ Macroeconomics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5076507287" target="_blank" rel="noopener">Jordi Galí</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Kebijakan moneter</td><td class="num">9</td><td class="num">3</td><td class="sm">AEJ Macroeconomics (3), American Economic Review (2), J. Monetary Economics (2)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5041656278" target="_blank" rel="noopener">Xavier Vives</a></td><td><span class="tag es">Spanyol</span></td><td>IESE Business School</td><td>Organisasi industri, persaingan</td><td class="num">7</td><td class="num">4</td><td class="sm">J. Political Economy (1), Econometrica (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5066087465" target="_blank" rel="noopener">Albert Marcet</a><sup class="u">*</sup></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Keuangan</td><td class="num">7</td><td class="num">4</td><td class="sm">J. Monetary Economics (2), American Economic Review (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5032219554" target="_blank" rel="noopener">Thomas Le Barbanchon</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">2</td><td class="sm">AEJ Applied Economics (3), J. Public Economics (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5101804566" target="_blank" rel="noopener">Barbara Rossi</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Kebijakan moneter</td><td class="num">10</td><td class="num">2</td><td class="sm">J. Econometrics (4), American Economic Review (2), J. Monetary Economics (2)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5000575461" target="_blank" rel="noopener">Antonio Penta</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Teori permainan</td><td class="num">8</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), AEJ Microeconomics (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5081593694" target="_blank" rel="noopener">Pedro Teles</a><sup class="u">*</sup></td><td><span class="tag pt">Portugal</span></td><td>Universidade Católica Portuguesa</td><td>Makro-moneter</td><td class="num">10</td><td class="num">2</td><td class="sm">J. Monetary Economics (6), Review of Economic Studies (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5026713109" target="_blank" rel="noopener">Salvatore Piccolo</a></td><td><span class="tag it">Italia</span></td><td>University of Bergamo</td><td>Organisasi industri, persaingan</td><td class="num">11</td><td class="num">1</td><td class="sm">RAND J. Economics (5), J. Public Economics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5006386521" target="_blank" rel="noopener">Marco Ottaviani</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Teori permainan</td><td class="num">5</td><td class="num">4</td><td class="sm">American Economic Review (2), Economic Journal (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5062331021" target="_blank" rel="noopener">Guido Ascari</a></td><td><span class="tag it">Italia</span></td><td>University of Pavia</td><td>Kebijakan moneter</td><td class="num">11</td><td class="num">1</td><td class="sm">J. Monetary Economics (5), Economic Journal (2), J. International Economics (2)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5090708319" target="_blank" rel="noopener">Luigi Paciello</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Kebijakan moneter</td><td class="num">7</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), J. the European Economic Association (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5055036156" target="_blank" rel="noopener">Ruben Enikolopov</a><sup class="u">*</sup></td><td><span class="tag es">Spanyol</span></td><td>IPEG / Universitat Pompeu Fabra</td><td>Media dan politik</td><td class="num">9</td><td class="num">2</td><td class="sm">AEJ Applied Economics (3), J. Public Economics (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5022440338" target="_blank" rel="noopener">José Apesteguía</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Ekonomi perilaku, keputusan</td><td class="num">7</td><td class="num">3</td><td class="sm">J. Political Economy (2), Econometrica (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5088068145" target="_blank" rel="noopener">Ramón Marimon</a><sup class="u">*</sup></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Teori makro</td><td class="num">7</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Econometrica (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a="1"><td><a href="https://openalex.org/authors/A5008909945" target="_blank" rel="noopener">Giacomo A. M. Ponzetto</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Perdagangan internasional</td><td class="num">7</td><td class="num">3</td><td class="sm">J. the European Economic Association (2), Quarterly J. Economics (1), J. Public Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5084255752" target="_blank" rel="noopener">Fabiano Schivardi</a></td><td><span class="tag it">Italia</span></td><td>Libera Università Internazionale degli Studi Sociali Guido Carli</td><td>Perbankan</td><td class="num">8</td><td class="num">2</td><td class="sm">Economic Journal (2), J. Labor Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5108146035" target="_blank" rel="noopener">Şule Alan</a><sup class="u">*</sup></td><td><span class="tag it">Italia</span></td><td>European University Institute</td><td>Ekonomi eksperimental</td><td class="num">6</td><td class="num">3</td><td class="sm">Quarterly J. Economics (2), Economic Journal (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5070930915" target="_blank" rel="noopener">Matteo Cervellati</a></td><td><span class="tag it">Italia</span></td><td>University of Bologna</td><td>Konflik politik, tata kelola</td><td class="num">8</td><td class="num">2</td><td class="sm">Economic Journal (2), J. Development Economics (2), AEJ Macroeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5040742000" target="_blank" rel="noopener">José‐Luis Peydró</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Perbankan</td><td class="num">6</td><td class="num">3</td><td class="sm">Econometrica (1), J. Political Economy (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5071390181" target="_blank" rel="noopener">Jan Leonard Stuhler</a></td><td><span class="tag es">Spanyol</span></td><td>Universidad Carlos III de Madrid</td><td>Mobilitas antargenerasi</td><td class="num">8</td><td class="num">2</td><td class="sm">Economic Journal (2), Quarterly J. Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5005979151" target="_blank" rel="noopener">Luigi Pascali</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Sejarah ekonomi</td><td class="num">6</td><td class="num">3</td><td class="sm">American Economic Review (2), J. Political Economy (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5053227124" target="_blank" rel="noopener">Davide Debortoli</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Kebijakan moneter</td><td class="num">6</td><td class="num">3</td><td class="sm">AEJ Macroeconomics (2), Review of Economic Studies (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5051407252" target="_blank" rel="noopener">Facundo Piguillem</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Ekonomi politik fiskal</td><td class="num">5</td><td class="num">3</td><td class="sm">Economic Journal (1), Review of Economic Studies (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5050335831" target="_blank" rel="noopener">Pierpaolo Benigno</a></td><td><span class="tag it">Italia</span></td><td>Einaudi Institute for Economics and Finance</td><td>Kebijakan moneter</td><td class="num">11</td><td class="num">0</td><td class="sm">AEJ Macroeconomics (4), J. Monetary Economics (3), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5004566192" target="_blank" rel="noopener">Nicola Pavoni</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Ekonomi fiskal</td><td class="num">7</td><td class="num">2</td><td class="sm">Economic Journal (2), J. the European Economic Association (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a="3"><td><a href="https://openalex.org/authors/A5087245319" target="_blank" rel="noopener">Natalia Fabra</a></td><td><span class="tag es">Spanyol</span></td><td>Universidad Carlos III de Madrid</td><td>Pasar listrik, energi</td><td class="num">9</td><td class="num">1</td><td class="sm">Economic Journal (3), RAND J. Economics (2), American Economic Review (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5027509883" target="_blank" rel="noopener">Joan Monràs</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Migrasi</td><td class="num">5</td><td class="num">3</td><td class="sm">J. Political Economy (2), J. Labor Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5064795051" target="_blank" rel="noopener">Albrecht Glitz</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">3</td><td class="sm">J. Labor Economics (2), American Economic Review (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5031362210" target="_blank" rel="noopener">Gianmarco León</a></td><td><span class="tag es">Spanyol</span></td><td>Universitat Pompeu Fabra</td><td>Pemilu, partisipasi politik</td><td class="num">9</td><td class="num">1</td><td class="sm">AEJ Applied Economics (2), Review of Economics and Statistics (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a=""><td><a href="https://openalex.org/authors/A5091465417" target="_blank" rel="noopener">Enrique Sentana</a></td><td><span class="tag es">Spanyol</span></td><td>Centro de Estudios Monetarios y Financieros</td><td>Ekonometrika</td><td class="num">11</td><td class="num">0</td><td class="sm">J. Econometrics (10), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5065744102" target="_blank" rel="noopener">Pedro C. Vicente</a><sup class="u">*</sup></td><td><span class="tag pt">Portugal</span></td><td>NOVA School of Business and Economics</td><td>Pemilu, partisipasi politik</td><td class="num">9</td><td class="num">1</td><td class="sm">J. Development Economics (3), Economic Journal (2), Review of Economics and Statistics (2)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5066651507" target="_blank" rel="noopener">Alex Armand</a></td><td><span class="tag pt">Portugal</span></td><td>NOVA School of Business and Economics</td><td>Ekonomi keluarga, gender</td><td class="num">7</td><td class="num">2</td><td class="sm">Economic Journal (2), American Economic Review (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a="1"><td><a href="https://openalex.org/authors/A5056468348" target="_blank" rel="noopener">Julien Sauvagnat</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Jaringan rantai pasok</td><td class="num">4</td><td class="num">3</td><td class="sm">Quarterly J. Economics (1), J. the European Economic Association (1), Review of Economic Studies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5082323302" target="_blank" rel="noopener">Giacomo Calzolari</a></td><td><span class="tag it">Italia</span></td><td>University of Bologna</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">2</td><td class="sm">American Economic Review (2), RAND J. Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5029036509" target="_blank" rel="noopener">Vincenzo Denicolò</a></td><td><span class="tag it">Italia</span></td><td>University of Bologna</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">2</td><td class="sm">American Economic Review (2), RAND J. Economics (2), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="it" data-a=""><td><a href="https://openalex.org/authors/A5050964406" target="_blank" rel="noopener">Carlo Rasmus Schwarz</a></td><td><span class="tag it">Italia</span></td><td>Bocconi University</td><td>Media sosial dan politik</td><td class="num">8</td><td class="num">1</td><td class="sm">Economic Journal (4), J. the European Economic Association (2), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="es" data-a="1"><td><a href="https://openalex.org/authors/A5016166651" target="_blank" rel="noopener">Diego Puga</a></td><td><span class="tag es">Spanyol</span></td><td>Centro de Estudios Monetarios y Financieros</td><td>Ekonomi spasial, perkotaan</td><td class="num">4</td><td class="num">3</td><td class="sm">Review of Economic Studies (1), Quarterly J. Economics (1), Econometrica (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5037962814" target="_blank" rel="noopener">Adeline Delavande</a><sup class="u">*</sup></td><td><span class="tag pt">Portugal</span></td><td>NOVA School of Business and Economics</td><td>Ekspektasi, kesehatan</td><td class="num">6</td><td class="num">2</td><td class="sm">Economic Journal (3), J. Political Economy (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a="1"><td><a href="https://openalex.org/authors/A5081032399" target="_blank" rel="noopener">Luca David Opromolla</a></td><td><span class="tag pt">Portugal</span></td><td>Banco de Portugal</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">2</td><td class="sm">J. Political Economy (2), Review of Economics and Statistics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5080835485" target="_blank" rel="noopener">Mónica Costa Dias</a></td><td><span class="tag pt">Portugal</span></td><td>Universidade do Porto</td><td>Ekonomi keluarga, gender</td><td class="num">3</td><td class="num">2</td><td class="sm">Econometrica (1), J. Political Economy (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5015733704" target="_blank" rel="noopener">Francisco Queiró</a></td><td><span class="tag pt">Portugal</span></td><td>NOVA School of Business and Economics</td><td>Inovasi perusahaan</td><td class="num">2</td><td class="num">2</td><td class="sm">Review of Economic Studies (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5064093699" target="_blank" rel="noopener">Cátia Batista</a></td><td><span class="tag pt">Portugal</span></td><td>NOVA School of Business and Economics</td><td>Migrasi</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Development Economics (2), Review of Economics and Statistics (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5091374307" target="_blank" rel="noopener">Paulo M.M. Rodrigues</a></td><td><span class="tag pt">Portugal</span></td><td>Banco de Portugal</td><td>Ekonometrika</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Econometrics (4), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="pt" data-a=""><td><a href="https://openalex.org/authors/A5025956987" target="_blank" rel="noopener">Nuno Palma</a></td><td><span class="tag pt">Portugal</span></td><td>University of Lisbon</td><td>Kebijakan moneter</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Italia, Spanyol, dan Portugal.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Puga (CEMFI), Ponzetto (CREI/UPF), Opromolla (Banco de Portugal), Sauvagnat (Bocconi, rantai pasok). Area 3: Fabra (UC3M).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: aturan pendanaan EUI, program keunggulan Spanyol, pusat kesehatan Bocconi, data pelabuhan.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
