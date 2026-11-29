@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Jepang</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.jp{color:var(--jp)}:root{--jp:#b0413e}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--jp:#e5847c}}:root[data-theme="dark"]{--jp:#e5847c}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Jepang</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Jepang dibanding departemen IE konvensional, apa bidang fokusnya, kampus mana yang kuat, siapa ekonomnya, dan adakah buku mereka dalam bahasa Inggris?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Kurikulum inti di kampus-kampus utama Jepang sudah arus utama.</strong> Mikro, makro, dan ekonometrika diajarkan seperti di AS, dan banyak dosen top meraih PhD di AS. Yang khas dari Jepang ada di sejarah, struktur, data, dan bahasa:</p>
+    <ul class="clean">
+      <li><strong>Warisan dua aliran.</strong> Sampai 1980-an, banyak fakultas ekonomi terbelah antara ekonomi Marxian (マル経) dan "ekonomi modern" (近経). Ekonomi Marxian kini tinggal di mata kuliah sejarah pemikiran dan ekonomi politik.</li>
+      <li><strong>Lembaga riset di dalam kampus</strong> (ISER Osaka, KIER Kyoto, IER Hitotsubashi, RIEB Kobe) dan <strong>kedekatan dengan lembaga pemerintah</strong> (RIETI, Bank of Japan, ESRI Kabinet). Banyak ekonom kampus sekaligus menjadi fellow RIETI.</li>
+      <li><strong>Data jaringan perusahaan dan data kesehatan.</strong> Data transaksi antarperusahaan dari lembaga kredit swasta dipakai dalam riset jaringan produksi kelas dunia. Data klaim asuransi kesehatan nasional (NDB) juga dibuka untuk peneliti sejak 2011.</li>
+      <li><strong>Bahasa.</strong> Banyak program S3 masih berbahasa Jepang. Jalur berbahasa Inggris ada, tetapi terbatas.</li>
+    </ul>
+    <p>Dibanding China, Jepang menghasilkan jauh lebih sedikit artikel di jurnal top (335 vs 1.458 dalam 2014–2026), tetapi proporsi Top 5-nya lebih tinggi (16% vs 8%) dan kekuatannya ada di teori: teori permainan, desain pasar, lelang.</p>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi di Jepang</th><th>Beda?</th></tr></thead><tbody>
+    <tr><td>Kurikulum inti</td><td>Standar internasional di Tokyo, Kyoto, Hitotsubashi, Osaka, Keio, Waseda. Mata kuliah ekonomi Marxian masih ada di beberapa fakultas sebagai pilihan atau sejarah pemikiran.</td><td>Hampir tidak</td></tr>
+    <tr><td>Struktur pendidikan</td><td>S1 berbasis seminar kecil (ゼミ) dengan satu dosen pembimbing. Jumlah lulusan S3 kecil; jalur akademik banyak lewat S3 luar negeri.</td><td>Ya</td></tr>
+    <tr><td>Bahasa program S3</td><td>Umumnya bahasa Jepang. Jalur Inggris: <a href="https://www.economics.ynu.ac.jp/igp" target="_blank" rel="noopener">Yokohama National Univ. International PhD</a>, <a href="https://www.econ.osaka-u.ac.jp/en/en-graduate/en-g-courses/" target="_blank" rel="noopener">jalur Inggris Osaka</a>, ujian berbahasa Inggris di <a href="https://www.keio.ac.jp/en/gsecon/admission/doctor/" target="_blank" rel="noopener">Keio</a>, GRIPS (seluruhnya bahasa Inggris, fokus kebijakan).</td><td>Ya</td></tr>
+    <tr><td>Lembaga riset</td><td>Institut riset di dalam kampus dengan staf sendiri (ISER, KIER, IER, RIEB, CIRJE) dan jaringan lembaga pemerintah (RIETI di bawah METI, Bank of Japan IMES, ESRI, MOF PRI).</td><td>Ya, dalam penekanan</td></tr>
+    <tr><td>Data mikro</td><td>UU Statistik 2007 membuka penggunaan sekunder data mikro pemerintah. Survei penuaan JSTAR (RIETI–Hitotsubashi–Tokyo), data klaim NDB, dan data transaksi antarperusahaan dari lembaga kredit (Tokyo Shoko Research)<sup class="u">*</sup>.</td><td>Ya</td></tr>
+    <tr><td>Topik khas</td><td>Penuaan dan pensiun, deflasi dan suku bunga nol, jaringan rantai pasok, bencana (gempa 2011) sebagai eksperimen alami, pasar listrik setelah Fukushima.</td><td>Topik</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Di mana logistik, transportasi, dan energi dikaji?</h2>
+  <p class="prose">Seperti di China, sebagian topik yang dekat dengan area Anda berada di luar dept IE:</p>
+  <div class="tbl"><table><thead><tr><th>Topik</th><th>Unit yang biasanya mengkaji</th><th>Contoh</th></tr></thead><tbody>
+    <tr><td>Maritim, pelabuhan, pelayaran</td><td>Sekolah ilmu maritim</td><td>Kobe University Graduate School of Maritime Sciences<sup class="u">*</sup>; Tokyo University of Marine Science and Technology<sup class="u">*</sup></td></tr>
+    <tr><td>Ekonomi transportasi, kereta</td><td>Dept ekonomi dan teknik sipil; Japan Society of Transportation Economics (日本交通学会)<sup class="u">*</sup></td><td>Banyak terbit dalam bahasa Jepang</td></tr>
+    <tr><td>Jaringan rantai pasok</td><td>Dept IE dan RIETI</td><td>Yukiko Saito (Waseda), Kentaro Nakajima (Hitotsubashi), Makoto Nirei (Tokyo)</td></tr>
+    <tr><td>Pasar listrik, energi</td><td>GRIPS, Kyoto, sekolah teknik</td><td>Makoto Tanaka (GRIPS), Takanori Ida (Kyoto)</td></tr>
+    <tr><td>Kesehatan, penuaan</td><td>Dept IE, sekolah kesehatan masyarakat</td><td>Toshiaki Iizuka (Tokyo), Ponpoje Porapakkarm (GRIPS)</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1, transportasi laut–kereta × potensi komoditas.</strong> Jepang lebih menjanjikan daripada China untuk sisi "sistem": riset jaringan produksi dan rantai pasok berbasis data transaksi antarperusahaan termasuk yang terbaik di dunia, dan ada sekolah maritim khusus.</p>
+    <p><strong>Area 2, pembiayaan dan layanan kanker.</strong> Asuransi kesehatan universal, populasi menua, dan data klaim NDB. Porapakkarm (GRIPS) membangun model makro struktural tentang asuransi kesehatan, dekat dengan selera Anda pada desain kebijakan ex ante.</p>
+    <p><strong>Area 3, polusi lintas sektor × keuangan hijau.</strong> Kekuatan Jepang ada di pasar listrik dan eksperimen permintaan energi (GRIPS, Kyoto), bukan di keuangan hijau.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> rute paling realistis untuk mahasiswa Indonesia adalah program berbahasa Inggris (GRIPS, YNU, jalur Inggris Osaka/Keio) dengan beasiswa MEXT atau LPDP. Di Tokyo dan Hitotsubashi, cek dulu apakah calon pembimbing menerima mahasiswa S3 berbahasa Inggris.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Jepang paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Jepang. Jumlahnya: Jepang 335 artikel (54 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Jepang %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:35.1;--c:var(--jp)"></span>14.0</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:14.9;--c:var(--jp)"></span>6.0</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:48.5;--c:var(--jp)"></span>19.4</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:16.4;--c:var(--jp)"></span>6.6</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:40.3;--c:var(--jp)"></span>16.1</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.9;--c:var(--jp)"></span>7.2</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:15.7;--c:var(--jp)"></span>6.3</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:4.5;--c:var(--jp)"></span>1.8</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:6.7;--c:var(--jp)"></span>2.7</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong></p><ul class="clean">
+      <li><strong>Teori ekonomi paling dominan</strong>: hampir satu dari lima artikel terbit di <em>Journal of Economic Theory</em>. Topik terbanyak adalah teori permainan, voting, lelang, dan desain pasar (Kojima, Kandori, Oyama, ISER Osaka).</li>
+      <li><strong>Proporsi Top 5 tinggi</strong>: 54 dari 335 artikel (16%), dua kali proporsi China daratan.</li>
+      <li><strong>Ekonometrika dan makro-moneter</strong> menyusul. Makro dekat dengan Bank of Japan (deflasi, suku bunga nol).</li>
+      <li><strong>Ekonomi pembangunan relatif kecil</strong> (6%), kebalikan dari China. Riset empiris Jepang lebih banyak tentang tenaga kerja, kesehatan, rantai pasok, dan perkotaan di Jepang sendiri.</li>
+      <li><strong>Jumlah total kecil</strong>: banyak ekonom Jepang menerbitkan di jurnal bidang lain (mis. <em>Journal of Health Economics</em>, <em>Journal of the Japanese and International Economies</em>) atau dalam bahasa Jepang, yang tidak masuk hitungan ini.</li></ul></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>The University of Tokyo</td><td class="num">74</td><td class="num">18</td><td class="num">13</td></tr>
+<tr><td>Hitotsubashi University</td><td class="num">47</td><td class="num">7</td><td class="num">11</td></tr>
+<tr><td>The University of Osaka</td><td class="num">45</td><td class="num">7</td><td class="num">6</td></tr>
+<tr><td>Waseda University</td><td class="num">32</td><td class="num">3</td><td class="num">5</td></tr>
+<tr><td>Kyoto University</td><td class="num">30</td><td class="num">9</td><td class="num">6</td></tr>
+<tr><td>Keio University</td><td class="num">28</td><td class="num">4</td><td class="num">6</td></tr>
+<tr><td>Kobe University</td><td class="num">19</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td>Research Institute of Economy, Trade and Industry</td><td class="num">14</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>National Graduate Institute for Policy Studies</td><td class="num">14</td><td class="num">2</td><td class="num">3</td></tr>
+<tr><td>Bank of Japan</td><td class="num">8</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>University of Tsukuba</td><td class="num">8</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Yokohama National University</td><td class="num">8</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Nagoya University</td><td class="num">6</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Tokyo Institute of Technology</td><td class="num">6</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Tohoku University</td><td class="num">6</td><td class="num">1</td><td class="num">1</td></tr>
+<tr><td>Otaru University of Commerce</td><td class="num">4</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Kindai University</td><td class="num">4</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Soka University</td><td class="num">4</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> University of Tokyo jauh di depan, baik jumlah maupun Top 5. Osaka (dengan ISER), Hitotsubashi, Kyoto (dengan KIER), Keio, dan Waseda membentuk lapis kedua. RIETI dan Bank of Japan muncul sebagai lembaga non-kampus. GRIPS kecil tetapi paling ramah untuk mahasiswa internasional.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku berbahasa Inggris dari ekonom di daftar</h2>
+  <div class="prose"><p>Hanya satu buku yang jelas terjemahan dari bahasa Jepang: buku ajar mikro karya Michihiro Kandori. Sisanya ditulis langsung dalam bahasa Inggris, dan beberapa relevan untuk Area 3 (pasar listrik).</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Michihiro Kandori</td><td><a href="https://www.cambridge.org/core/books/mighty-microeconomics/E0E3A228770E3F4BEA40104D1AE9DABB" target="_blank" rel="noopener">Mighty Microeconomics: A Guide to Thinking Like An Economist</a></td><td class="sm">Cambridge UP, 2023</td><td>Terjemahan</td><td class="sm">Dari buku ajar laris 『ミクロ経済学の力』 (Nippon Hyoronsha, 2010)</td></tr>
+<tr><td>Takanori Ida, Makoto Tanaka</td><td>Smart Grid Economics: A Field Experimental Approach to Demand Response</td><td class="sm">Springer (Advances in Japanese Business and Economics), 2024</td><td>Asli bahasa Inggris</td><td class="sm">Relevan untuk Area 3</td></tr>
+<tr><td>Makoto Tanaka</td><td>Economics of Power Systems</td><td class="sm">Springer, 2022</td><td>Asli bahasa Inggris</td><td class="sm">Bersama penulis lain; model pasar listrik</td></tr>
+<tr><td>Makoto Tanaka</td><td>Analysis of Environmental Policy in the Power Sector: Equilibrium Methods and Bi-Level Modeling</td><td class="sm">Springer, 2020</td><td>Asli bahasa Inggris</td><td class="sm">Model ekuilibrium, relevan untuk Area 3</td></tr>
+<tr><td>Takanori Ida</td><td>Broadband Economics: Lessons from Japan</td><td class="sm">Routledge, 2008</td><td>Asli bahasa Inggris</td><td class="sm"></td></tr>
+<tr><td>Takashi Unayama</td><td>Introduction to Japanese Household Surveys</td><td class="sm">SpringerBriefs in Economics, 2018</td><td>Asli bahasa Inggris</td><td class="sm">Panduan data survei rumah tangga Jepang</td></tr>
+<tr><td>Jota Ishikawa</td><td>Strategic Trade Policy</td><td class="sm">World Scientific, 2024</td><td>Asli bahasa Inggris</td><td class="sm">Kumpulan paper</td></tr>
+<tr><td>Kazuo Nishimura</td><td>Optimization and Chaos</td><td class="sm">Springer, 2000</td><td>Asli bahasa Inggris</td><td class="sm">Bersama M. Majumdar &amp; T. Mitra</td></tr>
+<tr><td>Kazuo Nishimura</td><td>Handbook on Optimal Growth 1: Discrete Time</td><td class="sm">Springer, 2006</td><td>Asli bahasa Inggris</td><td class="sm">Editor bersama</td></tr>
+<tr><td>Michihiro Kandori</td><td>One Hundred Years of Game Theory: A Nobel Symposium</td><td class="sm">Cambridge UP, 2026</td><td>Asli bahasa Inggris</td><td class="sm">Kontributor/editor</td></tr>
+  </tbody></table></div>
+  <p class="note">Daftar disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom ditambah pencarian web. Disertasi, kertas kerja, dan seri diskusi tidak dimasukkan. Banyak ekonom Jepang menulis buku populer dan buku ajar dalam bahasa Jepang yang belum diterjemahkan.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data menunjukkan) berbasis di Jepang, diurutkan dari jumlah artikel di 20 jurnal top selama 2014–2026 yang ditulis saat berafiliasi di Jepang. Karena jumlah artikel per orang kecil, ambangnya minimal 2 artikel atau 1 artikel Top 5. Peneliti yang sudah pindah ke luar negeri (mis. Mira Frick dan Ryota Iijima ke Princeton) tidak dimasukkan.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5072023922" target="_blank" rel="noopener">Fuhito Kojima</a></td><td>University of Tokyo</td><td>Desain pasar, matching</td><td class="num">6</td><td class="num">3</td><td class="sm">J. Economic Theory (2), Econometrica (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5068281746" target="_blank" rel="noopener">Jun Nakabayashi</a><sup class="u">*</sup></td><td>Kyoto University</td><td>Lelang, pengadaan publik</td><td class="num">4</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), J. Political Economy (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5027895940" target="_blank" rel="noopener">Ippei Fujiwara</a><sup class="u">*</sup></td><td>Keio University</td><td>Makro-moneter</td><td class="num">6</td><td class="num">1</td><td class="sm">J. Monetary Economics (3), J. International Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5078944096" target="_blank" rel="noopener">Yukiko Saito</a></td><td>Waseda University</td><td>Jaringan rantai pasok, perusahaan</td><td class="num">4</td><td class="num">2</td><td class="sm">Quarterly J. Economics (1), J. Political Economy (1), J. Labor Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5030652976" target="_blank" rel="noopener">Makoto Nirei</a></td><td>University of Tokyo</td><td>Makro, jaringan produksi</td><td class="num">3</td><td class="num">2</td><td class="sm">Quarterly J. Economics (1), AEJ Macroeconomics (1), J. Political Economy (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5077953163" target="_blank" rel="noopener">Daisuke Oyama</a></td><td>University of Tokyo</td><td>Teori permainan</td><td class="num">3</td><td class="num">2</td><td class="sm">Econometrica (2), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5013918876" target="_blank" rel="noopener">Daisuke Ikeda</a><sup class="u">*</sup></td><td>Kyushu University / Bank of Japan</td><td>Makro-keuangan</td><td class="num">5</td><td class="num">1</td><td class="sm">AEJ Macroeconomics (3), American Economic Review (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5071070575" target="_blank" rel="noopener">Kei Kawai</a></td><td>University of Tokyo</td><td>Organisasi industri empiris, lelang</td><td class="num">2</td><td class="num">2</td><td class="sm">Review of Economic Studies (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5047644314" target="_blank" rel="noopener">Takeshi Murooka</a></td><td>University of Osaka</td><td>Ekonomi perilaku, IO</td><td class="num">4</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), J. Public Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5030800965" target="_blank" rel="noopener">Masaki Aoyagi</a></td><td>University of Osaka (ISER)</td><td>Teori, eksperimen</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Economic Theory (2), American Economic Review (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5039749593" target="_blank" rel="noopener">Junichiro Ishida</a></td><td>University of Osaka (ISER)</td><td>Teori kontrak, organisasi</td><td class="num">4</td><td class="num">1</td><td class="sm">Econometrica (1), J. Economic Theory (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5028718413" target="_blank" rel="noopener">Atsushi Ohyama</a></td><td>Hitotsubashi University</td><td>Inovasi, organisasi industri</td><td class="num">2</td><td class="num">2</td><td class="sm">American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="2"><td><a href="https://openalex.org/authors/A5004905714" target="_blank" rel="noopener">Hitoshi Shigeoka</a><sup class="u">*</sup></td><td>University of Tokyo</td><td>Ekonomi kesehatan, perilaku</td><td class="num">5</td><td class="num">0</td><td class="sm">AEJ Applied Economics (2), J. Public Economics (2), Review of Economics and Statistics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5067033692" target="_blank" rel="noopener">Norio Takeoka</a></td><td>Hitotsubashi University</td><td>Teori keputusan</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Economic Theory (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="2"><td><a href="https://openalex.org/authors/A5053616597" target="_blank" rel="noopener">Ponpoje Porapakkarm</a></td><td>National Graduate Institute for Policy Studies (GRIPS)</td><td>Makro struktural, asuransi kesehatan</td><td class="num">3</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), AEJ Economic Policy (1), J. Public Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="jp" data-a="3"><td><a href="https://openalex.org/authors/A5089886366" target="_blank" rel="noopener">Takanori Ida</a></td><td>Kyoto University</td><td>Eksperimen lapangan, permintaan listrik</td><td class="num">2</td><td class="num">1</td><td class="sm">AEJ Economic Policy (1), American Economic Review (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5022875653" target="_blank" rel="noopener">Naoki Takayama</a></td><td>Hitotsubashi University</td><td>Makro, tenaga kerja</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5109876027" target="_blank" rel="noopener">Yukitoshi Matsushita</a></td><td>Hitotsubashi University</td><td>Ekonometrika</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Econometrics (4)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5038498930" target="_blank" rel="noopener">Morimitsu Kurino</a></td><td>Keio University</td><td>Desain pasar</td><td class="num">2</td><td class="num">1</td><td class="sm">J. Economic Theory (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5069440595" target="_blank" rel="noopener">Masatoshi Tsumagari</a></td><td>Keio University</td><td>Teori lelang</td><td class="num">2</td><td class="num">1</td><td class="sm">J. Political Economy (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5087044228" target="_blank" rel="noopener">Kōzō Ueda</a></td><td>Waseda University</td><td>Makro, harga</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Monetary Economics (3), AEJ Macroeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="3"><td><a href="https://openalex.org/authors/A5031814752" target="_blank" rel="noopener">Makoto Tanaka</a></td><td>National Graduate Institute for Policy Studies (GRIPS)</td><td>Ekonomi energi, eksperimen</td><td class="num">2</td><td class="num">1</td><td class="sm">AEJ Economic Policy (1), American Economic Review (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5036839594" target="_blank" rel="noopener">Atsushi Kajii</a></td><td>Kwansei Gakuin University</td><td>Teori ekonomi</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="2"><td><a href="https://openalex.org/authors/A5091213274" target="_blank" rel="noopener">Toshiaki Iizuka</a></td><td>University of Tokyo</td><td>Ekonomi kesehatan, farmasi</td><td class="num">3</td><td class="num">0</td><td class="sm">AEJ Applied Economics (1), J. Public Economics (1), Review of Economics and Statistics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5001530922" target="_blank" rel="noopener">Michihiro Kandori</a></td><td>University of Tokyo</td><td>Teori permainan</td><td class="num">1</td><td class="num">1</td><td class="sm">Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5111446979" target="_blank" rel="noopener">Tomoyuki Nakajima</a></td><td>University of Tokyo</td><td>Makro teori</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5008700260" target="_blank" rel="noopener">Shosei Sakaguchi</a></td><td>University of Tokyo</td><td>Ekonometrika kausal</td><td class="num">1</td><td class="num">1</td><td class="sm">Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5077584444" target="_blank" rel="noopener">Eric Weese</a></td><td>University of Tokyo (ISS)</td><td>Ekonomi politik, sejarah</td><td class="num">1</td><td class="num">1</td><td class="sm">Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5071190763" target="_blank" rel="noopener">Ken Yamada</a></td><td>Kyoto University</td><td>Tenaga kerja, gender</td><td class="num">1</td><td class="num">1</td><td class="sm">Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5056616451" target="_blank" rel="noopener">Jonathan Newton</a></td><td>Kyoto University (KIER)</td><td>Teori permainan evolusioner</td><td class="num">1</td><td class="num">1</td><td class="sm">Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5076087471" target="_blank" rel="noopener">Takuro Yamashita</a></td><td>University of Osaka (ISER)</td><td>Desain mekanisme</td><td class="num">3</td><td class="num">0</td><td class="sm">AEJ Microeconomics (2), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5079652208" target="_blank" rel="noopener">Jota Ishikawa</a></td><td>Hitotsubashi University</td><td>Perdagangan internasional</td><td class="num">3</td><td class="num">0</td><td class="sm">J. International Economics (3)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5104033630" target="_blank" rel="noopener">Kentaro Nakajima</a></td><td>Hitotsubashi University</td><td>Ekonomi spasial, jaringan perusahaan</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5113260362" target="_blank" rel="noopener">Mari Tanaka</a></td><td>Hitotsubashi University</td><td>Pembangunan, tenaga kerja</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5128186432" target="_blank" rel="noopener">Atsushi Yamagishi</a></td><td>Hitotsubashi University</td><td>Perkotaan, ekonomi publik</td><td class="num">1</td><td class="num">1</td><td class="sm">J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5065240814" target="_blank" rel="noopener">Toshihiro Okubo</a></td><td>Keio University</td><td>Perdagangan, ekonomi spasial</td><td class="num">3</td><td class="num">0</td><td class="sm">J. International Economics (2), J. Development Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5009716135" target="_blank" rel="noopener">Tadao Hoshino</a></td><td>Waseda University</td><td>Ekonometrika</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Econometrics (3)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5066809274" target="_blank" rel="noopener">Patrick DeJarnette</a></td><td>Waseda University</td><td>Ekonomi perilaku</td><td class="num">1</td><td class="num">1</td><td class="sm">Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5076313865" target="_blank" rel="noopener">Stephan Litschig</a></td><td>National Graduate Institute for Policy Studies (GRIPS)</td><td>Ekonomi publik, pembangunan</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (1), AEJ Applied Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5101927283" target="_blank" rel="noopener">Kazuo Nishimura</a></td><td>Kobe University (RIEB)</td><td>Dinamika ekonomi</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Economic Theory (3)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5100806806" target="_blank" rel="noopener">Yasusada Murata</a></td><td>Nihon University</td><td>Ekonomi spasial, perkotaan</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5069387448" target="_blank" rel="noopener">Takuya Ishihara</a></td><td>Tohoku University</td><td>Ekonometrika</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Econometrics (3)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5059939068" target="_blank" rel="noopener">Yasutora Watanabe</a></td><td>University of Tokyo</td><td>Organisasi industri empiris (struktural)</td><td class="num">2</td><td class="num">0</td><td class="sm">AEJ Applied Economics (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5056683187" target="_blank" rel="noopener">Katsumi Shimotsu</a></td><td>University of Tokyo</td><td>Ekonometrika</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Econometrics (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5103205850" target="_blank" rel="noopener">Kengo Kato</a><sup class="u">*</sup></td><td>University of Tokyo</td><td>Ekonometrika, statistika</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Econometrics (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5037979129" target="_blank" rel="noopener">Takahide Yanagi</a></td><td>Kyoto University</td><td>Ekonometrika</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Econometrics (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5061350980" target="_blank" rel="noopener">Noriaki Matsushima</a></td><td>University of Osaka (ISER)</td><td>Organisasi industri teori</td><td class="num">2</td><td class="num">0</td><td class="sm">RAND J. Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5082348457" target="_blank" rel="noopener">Shuhei Kitamura</a></td><td>University of Osaka</td><td>Sejarah ekonomi, ekonomi politik</td><td class="num">2</td><td class="num">0</td><td class="sm">Economic Journal (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5073093823" target="_blank" rel="noopener">Takashi Unayama</a></td><td>Hitotsubashi University</td><td>Konsumsi rumah tangga, fiskal</td><td class="num">2</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5018800328" target="_blank" rel="noopener">Shoya Ishimaru</a></td><td>Hitotsubashi University</td><td>Tenaga kerja</td><td class="num">2</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="1"><td><a href="https://openalex.org/authors/A5041361027" target="_blank" rel="noopener">Yoichi Sugita</a></td><td>Hitotsubashi University</td><td>Perdagangan internasional</td><td class="num">2</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (1), J. the European Economic Association (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5045155780" target="_blank" rel="noopener">Tatsuro Senga</a></td><td>Keio University</td><td>Makro, dinamika perusahaan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Monetary Economics (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5020087291" target="_blank" rel="noopener">Yuki Teranishi</a></td><td>Keio University</td><td>Kebijakan moneter</td><td class="num">2</td><td class="num">0</td><td class="sm">Economic Journal (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="3"><td><a href="https://openalex.org/authors/A5003649168" target="_blank" rel="noopener">Yuta Toyama</a><sup class="u">*</sup></td><td>Waseda University</td><td>IO empiris, energi</td><td class="num">2</td><td class="num">0</td><td class="sm">AEJ Microeconomics (2)</td><td class="num">Area 3</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5073513012" target="_blank" rel="noopener">Takashi Kamihigashi</a></td><td>Kobe University (RIEB)</td><td>Optimasi dinamis</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="jp" data-a="2"><td><a href="https://openalex.org/authors/A5081260847" target="_blank" rel="noopener">Chie Hanaoka</a></td><td>Toyo University</td><td>Kesehatan, perilaku</td><td class="num">2</td><td class="num">0</td><td class="sm">AEJ Applied Economics (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="jp" data-a=""><td><a href="https://openalex.org/authors/A5031549671" target="_blank" rel="noopener">Makoto Watanabe</a></td><td>Kyoto University (KIER)</td><td>Teori pencarian (search)</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Economic Theory (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Jepang.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1 punya kandidat terkuat sejauh ini: Yukiko Saito (Waseda), Kentaro Nakajima (Hitotsubashi), dan Makoto Nirei (Tokyo) untuk jaringan produksi, ditambah Okubo, Ishikawa, Sugita, dan Murata untuk perdagangan dan ekonomi spasial. Area 2: Iizuka (Tokyo), Shigeoka (Tokyo), Porapakkarm (GRIPS, model struktural). Area 3: Ida (Kyoto) dan Tanaka (GRIPS) untuk pasar listrik.</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><a href="https://openresearch-repository.anu.edu.au/bitstream/1885/116963/1/Iyotani.pdf" target="_blank" rel="noopener">Iyotani: sejarah ekonomi Marxian di kampus Jepang</a> · <a href="https://web.iss.u-tokyo.ac.jp/discussion/dpf/pdf/f-144.pdf" target="_blank" rel="noopener">ISS Tokyo discussion paper F-144</a></li>
+<li><a href="https://www.economics.ynu.ac.jp/igp" target="_blank" rel="noopener">YNU International PhD in Economics</a> · <a href="https://www.econ.osaka-u.ac.jp/en/en-graduate/en-g-courses/" target="_blank" rel="noopener">Osaka: Fields of Specialization</a> · <a href="https://www.keio.ac.jp/en/gsecon/admission/doctor/" target="_blank" rel="noopener">Keio: Doctoral admission</a> · <a href="https://www.econ.kyoto-u.ac.jp/en/about/grad/" target="_blank" rel="noopener">Kyoto: Graduate School</a></li>
+<li><a href="https://www.rieti.go.jp/en/projects/jstar/" target="_blank" rel="noopener">RIETI: JSTAR</a> · <a href="https://hermes-ir.lib.hit-u.ac.jp/hermes/ir/re/18036/gd09-105.pdf" target="_blank" rel="noopener">Hi-Stat DP 105 (UU Statistik 2007)</a> · <a href="https://www.jstage.jst.go.jp/article/jniph/68/2/68_158/_article/-char/en" target="_blank" rel="noopener">NDB untuk riset</a> · <a href="https://www.rieti.go.jp/en/columns/a01_0708.html" target="_blank" rel="noopener">RIETI: data administratif</a></li>
+<li><a href="https://www.cambridge.org/core/books/mighty-microeconomics/E0E3A228770E3F4BEA40104D1AE9DABB" target="_blank" rel="noopener">Cambridge: Mighty Microeconomics</a> · <a href="https://www.u-tokyo.ac.jp/biblioplaza/ja/B_00098.html" target="_blank" rel="noopener">UTokyo Biblioplaza: ミクロ経済学の力</a></li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: nama sekolah maritim, asosiasi transportasi, dan sumber data transaksi antarperusahaan.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
