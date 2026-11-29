@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Afrika</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.dz{color:var(--dz)}.tag.ao{color:var(--ao)}.tag.bj{color:var(--bj)}.tag.bw{color:var(--bw)}.tag.bf{color:var(--bf)}.tag.bi{color:var(--bi)}.tag.cv{color:var(--cv)}.tag.cm{color:var(--cm)}.tag.cf{color:var(--cf)}.tag.td{color:var(--td)}.tag.km{color:var(--km)}.tag.cg{color:var(--cg)}.tag.cd{color:var(--cd)}.tag.ci{color:var(--ci)}.tag.dj{color:var(--dj)}.tag.eg{color:var(--eg)}.tag.gq{color:var(--gq)}.tag.er{color:var(--er)}.tag.sz{color:var(--sz)}.tag.et{color:var(--et)}.tag.ga{color:var(--ga)}.tag.gm{color:var(--gm)}.tag.gh{color:var(--gh)}.tag.gn{color:var(--gn)}.tag.gw{color:var(--gw)}.tag.ke{color:var(--ke)}.tag.ls{color:var(--ls)}.tag.lr{color:var(--lr)}.tag.ly{color:var(--ly)}.tag.mg{color:var(--mg)}.tag.mw{color:var(--mw)}.tag.ml{color:var(--ml)}.tag.mr{color:var(--mr)}.tag.mu{color:var(--mu)}.tag.ma{color:var(--ma)}.tag.mz{color:var(--mz)}.tag.na{color:var(--na)}.tag.ne{color:var(--ne)}.tag.ng{color:var(--ng)}.tag.rw{color:var(--rw)}.tag.st{color:var(--st)}.tag.sn{color:var(--sn)}.tag.sc{color:var(--sc)}.tag.sl{color:var(--sl)}.tag.so{color:var(--so)}.tag.ss{color:var(--ss)}.tag.sd{color:var(--sd)}.tag.tz{color:var(--tz)}.tag.tg{color:var(--tg)}.tag.tn{color:var(--tn)}.tag.ug{color:var(--ug)}.tag.zm{color:var(--zm)}.tag.zw{color:var(--zw)}.tag.eh{color:var(--eh)}.tag.re{color:var(--re)}.tag.yt{color:var(--yt)}.tag.sh{color:var(--sh)}:root{--dz:#2f5d9c;--ao:#b0413e;--bj:#1f7a5a;--bw:#9a6b00;--bf:#6b4f9e;--bi:#0f6b5c;--cv:#a8326e;--cm:#5a5fa8;--cf:#2f5d9c;--td:#b0413e;--km:#1f7a5a;--cg:#9a6b00;--cd:#6b4f9e;--ci:#0f6b5c;--dj:#a8326e;--eg:#5a5fa8;--gq:#2f5d9c;--er:#b0413e;--sz:#1f7a5a;--et:#9a6b00;--ga:#6b4f9e;--gm:#0f6b5c;--gh:#a8326e;--gn:#5a5fa8;--gw:#2f5d9c;--ke:#b0413e;--ls:#1f7a5a;--lr:#9a6b00;--ly:#6b4f9e;--mg:#0f6b5c;--mw:#a8326e;--ml:#5a5fa8;--mr:#2f5d9c;--mu:#b0413e;--ma:#1f7a5a;--mz:#9a6b00;--na:#6b4f9e;--ne:#0f6b5c;--ng:#a8326e;--rw:#5a5fa8;--st:#2f5d9c;--sn:#b0413e;--sc:#1f7a5a;--sl:#9a6b00;--so:#6b4f9e;--ss:#0f6b5c;--sd:#a8326e;--tz:#5a5fa8;--tg:#2f5d9c;--tn:#b0413e;--ug:#1f7a5a;--zm:#9a6b00;--zw:#6b4f9e;--eh:#0f6b5c;--re:#a8326e;--yt:#5a5fa8;--sh:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--dz:#7fa8e6;--ao:#e5847c;--bj:#6cd1aa;--bw:#e0b25c;--bf:#b29ae0;--bi:#5cc4ad;--cv:#e07fae;--cm:#a3a7e8;--cf:#7fa8e6;--td:#e5847c;--km:#6cd1aa;--cg:#e0b25c;--cd:#b29ae0;--ci:#5cc4ad;--dj:#e07fae;--eg:#a3a7e8;--gq:#7fa8e6;--er:#e5847c;--sz:#6cd1aa;--et:#e0b25c;--ga:#b29ae0;--gm:#5cc4ad;--gh:#e07fae;--gn:#a3a7e8;--gw:#7fa8e6;--ke:#e5847c;--ls:#6cd1aa;--lr:#e0b25c;--ly:#b29ae0;--mg:#5cc4ad;--mw:#e07fae;--ml:#a3a7e8;--mr:#7fa8e6;--mu:#e5847c;--ma:#6cd1aa;--mz:#e0b25c;--na:#b29ae0;--ne:#5cc4ad;--ng:#e07fae;--rw:#a3a7e8;--st:#7fa8e6;--sn:#e5847c;--sc:#6cd1aa;--sl:#e0b25c;--so:#b29ae0;--ss:#5cc4ad;--sd:#e07fae;--tz:#a3a7e8;--tg:#7fa8e6;--tn:#e5847c;--ug:#6cd1aa;--zm:#e0b25c;--zw:#b29ae0;--eh:#5cc4ad;--re:#e07fae;--yt:#a3a7e8;--sh:#7fa8e6;}}:root[data-theme="dark"]{--dz:#7fa8e6;--ao:#e5847c;--bj:#6cd1aa;--bw:#e0b25c;--bf:#b29ae0;--bi:#5cc4ad;--cv:#e07fae;--cm:#a3a7e8;--cf:#7fa8e6;--td:#e5847c;--km:#6cd1aa;--cg:#e0b25c;--cd:#b29ae0;--ci:#5cc4ad;--dj:#e07fae;--eg:#a3a7e8;--gq:#7fa8e6;--er:#e5847c;--sz:#6cd1aa;--et:#e0b25c;--ga:#b29ae0;--gm:#5cc4ad;--gh:#e07fae;--gn:#a3a7e8;--gw:#7fa8e6;--ke:#e5847c;--ls:#6cd1aa;--lr:#e0b25c;--ly:#b29ae0;--mg:#5cc4ad;--mw:#e07fae;--ml:#a3a7e8;--mr:#7fa8e6;--mu:#e5847c;--ma:#6cd1aa;--mz:#e0b25c;--na:#b29ae0;--ne:#5cc4ad;--ng:#e07fae;--rw:#a3a7e8;--st:#7fa8e6;--sn:#e5847c;--sc:#6cd1aa;--sl:#e0b25c;--so:#b29ae0;--ss:#5cc4ad;--sd:#e07fae;--tz:#a3a7e8;--tg:#7fa8e6;--tn:#e5847c;--ug:#6cd1aa;--zm:#e0b25c;--zw:#b29ae0;--eh:#5cc4ad;--re:#e07fae;--yt:#a3a7e8;--sh:#7fa8e6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Afrika</h1>
+  <p class="lede prose">Seluruh Afrika kecuali Afrika Selatan: apa yang khas dari riset ekonominya, bidang fokus, kampus dan lembaga yang aktif, penelitinya, dan buku mereka.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Di 20 jurnal top, Afrika (tanpa Afrika Selatan) hanya punya 128 artikel selama 2014–2026.</strong> Dengan daftar 41 jurnal, jumlahnya 969 artikel, dipimpin Kenya, Etiopia, Ghana, Nigeria, Tunisia, Tanzania, Mesir, dan Uganda.</p>
+    <ul class="clean">
+      <li><strong>Lembaga internasional mendominasi</strong>: pusat riset pertanian CGIAR (CIMMYT, IITA, ILRI, ICRISAT), laboratorium uji acak seperti Busara dan Innovations for Poverty Action, dan African Development Bank (Abidjan).</li>
+      <li><strong>Program S3 regional</strong>: African Economic Research Consortium (AERC, Nairobi) menjalankan program S3 kolaboratif antaruniversitas Afrika<sup class="u">*</sup>.</li>
+      <li><strong>Afrika Utara</strong> terhubung ke jaringan Timur Tengah lewat Economic Research Forum (Kairo).</li>
+      <li><strong>Banyak ekonom Afrika terbaik bekerja di luar benua</strong>, sehingga riset tentang Afrika di jurnal top lebih sering berafiliasi ke kampus AS dan Eropa.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Apa yang khas</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi</th><th>Beda?</th></tr></thead><tbody>
+    <tr><td>Pendanaan riset</td><td>Sebagian besar dari donor, lembaga internasional, dan proyek CGIAR; anggaran riset kampus terbatas.</td><td>Ya</td></tr>
+    <tr><td>Topik</td><td>Pertanian dan ketahanan pangan, kemiskinan, kesehatan, pendidikan; banyak uji acak lapangan.</td><td>Penekanan</td></tr>
+    <tr><td>Kampus aktif</td><td>University of Ghana, Makerere, Addis Ababa, Nairobi, Dar es Salaam, Zambia, Ibadan, UM6P (Maroko), kampus-kampus Tunisia.</td><td>-</td></tr>
+    <tr><td>Bahasa</td><td>Inggris di Afrika Timur dan Barat anglofon; Prancis di Afrika Barat dan Utara frankofon.</td><td>Ya</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Afrika punya contoh sistem kereta–laut komoditas yang sangat dekat dengan Area 1: Koridor Lobito (kereta tembaga dan kobalt dari Zambia dan RD Kongo ke pelabuhan Angola), Koridor Utara Mombasa–Kampala, dan kawasan perdagangan bebas AfCFTA (2021)<sup class="u">*</sup>.</p>
+    <p><strong>Area 2.</strong> Asuransi kesehatan nasional di Ghana, Rwanda, dan Kenya sering diteliti<sup class="u">*</sup>; Mwabu (Nairobi) untuk sistem kesehatan.</p>
+    <p><strong>Area 3.</strong> Energi dan lingkungan di Ghana (Adom) dan Etiopia (Mekonnen, Hassen); adaptasi iklim di pertanian (CGIAR).</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> Afrika lebih berguna sebagai kasus pembanding untuk Area 1 (koridor komoditas) dan sumber kolaborator lapangan daripada tempat S3. Program AERC menarik untuk memahami pelatihan ekonom di kawasan berkembang.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Afrika (tanpa Afrika Selatan) paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) dengan minimal satu penulis berafiliasi di Afrika (tanpa Afrika Selatan). Jumlahnya: Aljazair 6 artikel (1 di Top 5); Benin 13 artikel (0 di Top 5); Botswana 1 artikel (0 di Top 5); Burkina Faso 18 artikel (0 di Top 5); Burundi 5 artikel (0 di Top 5); Tanjung Verde 1 artikel (0 di Top 5); Kamerun 25 artikel (0 di Top 5); Chad 1 artikel (0 di Top 5); Kongo 5 artikel (0 di Top 5); RD Kongo 11 artikel (1 di Top 5); Pantai Gading 35 artikel (1 di Top 5); Mesir 61 artikel (0 di Top 5); Etiopia 128 artikel (1 di Top 5); Gambia 2 artikel (0 di Top 5); Ghana 121 artikel (2 di Top 5); Kenya 253 artikel (3 di Top 5); Lesotho 1 artikel (0 di Top 5); Liberia 1 artikel (0 di Top 5); Libya 3 artikel (0 di Top 5); Madagaskar 3 artikel (0 di Top 5); Malawi 28 artikel (0 di Top 5); Mali 21 artikel (1 di Top 5); Mauritius 1 artikel (0 di Top 5); Maroko 30 artikel (0 di Top 5); Mozambik 15 artikel (0 di Top 5); Namibia 5 artikel (0 di Top 5); Niger 5 artikel (0 di Top 5); Nigeria 69 artikel (2 di Top 5); Rwanda 18 artikel (0 di Top 5); Senegal 19 artikel (0 di Top 5); Seychelles 2 artikel (0 di Top 5); Tanzania 62 artikel (1 di Top 5); Togo 2 artikel (0 di Top 5); Tunisia 63 artikel (0 di Top 5); Uganda 55 artikel (4 di Top 5); Zambia 19 artikel (2 di Top 5); Zimbabwe 13 artikel (0 di Top 5); Réunion 4 artikel (0 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kenya %</th><th class="num">Etiopia %</th><th class="num">Ghana %</th><th class="num">Nigeria %</th><th class="num">Tunisia %</th><th class="num">Tanzania %</th><th class="num">Mesir %</th><th class="num">Uganda %</th></tr></thead><tbody>
+<tr><td>20 jurnal top<div class="sm">AER, Econometrica, JPE, QJE, REStud, AEJ, JDE, JIE, dst.</div></td><td class="num"><span class="bar" style="--w:31.6;--c:var(--ke)"></span>12.6</td><td class="num"><span class="bar" style="--w:21.5;--c:var(--et)"></span>8.6</td><td class="num"><span class="bar" style="--w:20.7;--c:var(--gh)"></span>8.3</td><td class="num"><span class="bar" style="--w:29.0;--c:var(--ng)"></span>11.6</td><td class="num"><span class="bar" style="--w:15.9;--c:var(--tn)"></span>6.3</td><td class="num"><span class="bar" style="--w:40.3;--c:var(--tz)"></span>16.1</td><td class="num"><span class="bar" style="--w:49.2;--c:var(--eg)"></span>19.7</td><td class="num"><span class="bar" style="--w:59.1;--c:var(--ug)"></span>23.6</td></tr>
+<tr><td>Pembangunan<div class="sm">World Dev., JDS, EDCC, WBER, JDE</div></td><td class="num"><span class="bar" style="--w:132.4;--c:var(--ke)"></span>53.0</td><td class="num"><span class="bar" style="--w:154.3;--c:var(--et)"></span>61.7</td><td class="num"><span class="bar" style="--w:132.2;--c:var(--gh)"></span>52.9</td><td class="num"><span class="bar" style="--w:119.6;--c:var(--ng)"></span>47.8</td><td class="num"><span class="bar" style="--w:39.7;--c:var(--tn)"></span>15.9</td><td class="num"><span class="bar" style="--w:165.3;--c:var(--tz)"></span>66.1</td><td class="num"><span class="bar" style="--w:123.0;--c:var(--eg)"></span>49.2</td><td class="num"><span class="bar" style="--w:140.9;--c:var(--ug)"></span>56.4</td></tr>
+<tr><td>Kawasan Asia &amp; ASEAN<div class="sm">BIES, J. Asian Econ., ADR, AEJ (Asia), SE Asian Econ., APEL</div></td><td class="num"><span class="bar" style="--w:8.9;--c:var(--ke)"></span>3.6</td><td class="num"><span class="bar" style="--w:5.9;--c:var(--et)"></span>2.3</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gh)"></span>0.0</td><td class="num"><span class="bar" style="--w:7.2;--c:var(--ng)"></span>2.9</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tn)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tz)"></span>0.0</td><td class="num"><span class="bar" style="--w:4.1;--c:var(--eg)"></span>1.6</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--ug)"></span>0.0</td></tr>
+<tr><td>Energi &amp; lingkungan<div class="sm">Energy Econ., JEEM</div></td><td class="num"><span class="bar" style="--w:5.9;--c:var(--ke)"></span>2.4</td><td class="num"><span class="bar" style="--w:19.5;--c:var(--et)"></span>7.8</td><td class="num"><span class="bar" style="--w:74.4;--c:var(--gh)"></span>29.8</td><td class="num"><span class="bar" style="--w:58.0;--c:var(--ng)"></span>23.2</td><td class="num"><span class="bar" style="--w:178.6;--c:var(--tn)"></span>71.4</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tz)"></span>0.0</td><td class="num"><span class="bar" style="--w:65.6;--c:var(--eg)"></span>26.2</td><td class="num"><span class="bar" style="--w:4.5;--c:var(--ug)"></span>1.8</td></tr>
+<tr><td>Kesehatan<div class="sm">J. Health Econ., Health Econ.</div></td><td class="num"><span class="bar" style="--w:5.9;--c:var(--ke)"></span>2.4</td><td class="num"><span class="bar" style="--w:5.9;--c:var(--et)"></span>2.3</td><td class="num"><span class="bar" style="--w:6.2;--c:var(--gh)"></span>2.5</td><td class="num"><span class="bar" style="--w:7.2;--c:var(--ng)"></span>2.9</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tn)"></span>0.0</td><td class="num"><span class="bar" style="--w:12.1;--c:var(--tz)"></span>4.8</td><td class="num"><span class="bar" style="--w:4.1;--c:var(--eg)"></span>1.6</td><td class="num"><span class="bar" style="--w:18.2;--c:var(--ug)"></span>7.3</td></tr>
+<tr><td>Pertanian &amp; pangan<div class="sm">AJAE, Food Policy</div></td><td class="num"><span class="bar" style="--w:82.0;--c:var(--ke)"></span>32.8</td><td class="num"><span class="bar" style="--w:50.8;--c:var(--et)"></span>20.3</td><td class="num"><span class="bar" style="--w:28.9;--c:var(--gh)"></span>11.6</td><td class="num"><span class="bar" style="--w:39.9;--c:var(--ng)"></span>15.9</td><td class="num"><span class="bar" style="--w:4.0;--c:var(--tn)"></span>1.6</td><td class="num"><span class="bar" style="--w:52.4;--c:var(--tz)"></span>21.0</td><td class="num"><span class="bar" style="--w:16.4;--c:var(--eg)"></span>6.6</td><td class="num"><span class="bar" style="--w:50.0;--c:var(--ug)"></span>20.0</td></tr>
+<tr><td>Perkotaan &amp; transportasi<div class="sm">JUE, TR-A, JTEP, Maritime Econ. &amp; Logistics</div></td><td class="num"><span class="bar" style="--w:1.0;--c:var(--ke)"></span>0.4</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--et)"></span>0.0</td><td class="num"><span class="bar" style="--w:2.1;--c:var(--gh)"></span>0.8</td><td class="num"><span class="bar" style="--w:7.2;--c:var(--ng)"></span>2.9</td><td class="num"><span class="bar" style="--w:15.9;--c:var(--tn)"></span>6.3</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tz)"></span>0.0</td><td class="num"><span class="bar" style="--w:12.3;--c:var(--eg)"></span>4.9</td><td class="num"><span class="bar" style="--w:4.5;--c:var(--ug)"></span>1.8</td></tr>
+<tr><td>Ekonomi komparatif<div class="sm">J. Comparative Econ.</div></td><td class="num"><span class="bar" style="--w:3.0;--c:var(--ke)"></span>1.2</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--et)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gh)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--ng)"></span>0.0</td><td class="num"><span class="bar" style="--w:4.0;--c:var(--tn)"></span>1.6</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--tz)"></span>0.0</td><td class="num"><span class="bar" style="--w:12.3;--c:var(--eg)"></span>4.9</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--ug)"></span>0.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 41 jurnal. Satu jurnal bisa masuk dua baris (mis. JDE masuk "20 jurnal top" dan "Pembangunan"), jadi jumlah persentase bisa lebih dari 100.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> pertanian dan pangan paling besar (berkat pusat riset CGIAR), disusul pembangunan. Energi dan lingkungan tumbuh, terutama di Ghana, Etiopia, dan Tunisia. Porsi 20 jurnal top sangat kecil.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>University of Ghana</td><td><span class="tag gh">Ghana</span></td><td class="num">57</td><td class="num">1</td><td class="num">4</td></tr>
+<tr><td>International Maize and Wheat Improvement Center</td><td><span class="tag ke">Kenya</span></td><td class="num">47</td><td class="num">0</td><td class="num">3</td></tr>
+<tr><td>International Livestock Research Institute</td><td><span class="tag ke">Kenya</span></td><td class="num">46</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Makerere University</td><td><span class="tag ug">Uganda</span></td><td class="num">31</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>International Institute of Tropical Agriculture</td><td><span class="tag tz">Tanzania</span></td><td class="num">29</td><td class="num">0</td><td class="num">5</td></tr>
+<tr><td>African Development Bank Group</td><td><span class="tag ci">Pantai Gading</span></td><td class="num">28</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Ethiopian Development Research Institute</td><td><span class="tag et">Etiopia</span></td><td class="num">26</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Addis Ababa University</td><td><span class="tag et">Etiopia</span></td><td class="num">24</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>International Center for Tropical Agriculture</td><td><span class="tag ke">Kenya</span></td><td class="num">23</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Economic Research Forum</td><td><span class="tag eg">Mesir</span></td><td class="num">20</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Partnership for Economic Policy</td><td><span class="tag ke">Kenya</span></td><td class="num">19</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>University of Nairobi</td><td><span class="tag ke">Kenya</span></td><td class="num">18</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>University of Dar es Salaam</td><td><span class="tag tz">Tanzania</span></td><td class="num">17</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>University of Zambia</td><td><span class="tag zm">Zambia</span></td><td class="num">17</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>International Crops Research Institute for the Semi-Arid Tropics</td><td><span class="tag ml">Mali</span></td><td class="num">16</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>World Agroforestry Centre</td><td><span class="tag ke">Kenya</span></td><td class="num">15</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Mekelle University</td><td><span class="tag et">Etiopia</span></td><td class="num">15</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Université Mohammed VI Polytechnique</td><td><span class="tag ma">Maroko</span></td><td class="num">14</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Kwame Nkrumah University of Science and Technology</td><td><span class="tag gh">Ghana</span></td><td class="num">13</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Lilongwe University of Agriculture and Natural Resources</td><td><span class="tag mw">Malawi</span></td><td class="num">13</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Tunis University</td><td><span class="tag tn">Tunisia</span></td><td class="num">13</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Sfax</td><td><span class="tag tn">Tunisia</span></td><td class="num">12</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Ibadan</td><td><span class="tag ng">Nigeria</span></td><td class="num">12</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Sokoine University of Agriculture</td><td><span class="tag tz">Tanzania</span></td><td class="num">12</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>International Centre of Insect Physiology and Ecology</td><td><span class="tag ke">Kenya</span></td><td class="num">12</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>University of Malawi</td><td><span class="tag mw">Malawi</span></td><td class="num">12</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Tunis El Manar University</td><td><span class="tag tn">Tunisia</span></td><td class="num">11</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Manouba University</td><td><span class="tag tn">Tunisia</span></td><td class="num">11</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>University of Cape Coast</td><td><span class="tag gh">Ghana</span></td><td class="num">11</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Cairo University</td><td><span class="tag eg">Mesir</span></td><td class="num">11</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> University of Ghana paling aktif, disusul pusat riset pertanian internasional (CIMMYT, ILRI, IITA), Makerere, African Development Bank, dan lembaga riset kebijakan Etiopia.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Luca Tiberti</td><td>Globalization and Health: Pathways, Evidence and Policy</td><td class="sm">Routledge, 2009</td><td>Bahasa Inggris</td><td class="sm">203 sitasi (OpenAlex)</td></tr>
+<tr><td>Ahmed H. Elsayed</td><td>Artificial Intelligence and Islamic Finance: Practical Applications for Financial Risk Management</td><td class="sm">Routledge, 2021</td><td>Bahasa Inggris</td><td class="sm">37 sitasi (OpenAlex)</td></tr>
+<tr><td>Youdi Schipper</td><td>Environmental Costs and Liberalization in European Air Transport: A Welfare Economic Analysis</td><td class="sm">Edward Elgar Publishing, 2001</td><td>Bahasa Inggris</td><td class="sm">18 sitasi (OpenAlex)</td></tr>
+<tr><td>Germano Mwabu</td><td>Social Provision in Low-Income Countries</td><td class="sm">Oxford University Press, 2001</td><td>Bahasa Inggris</td><td class="sm">16 sitasi (OpenAlex)</td></tr>
+<tr><td>Isaac Koomson</td><td>State Fragility and Resilience in sub-Saharan Africa: Indicators and Interventions</td><td class="sm">Routledge, 2020</td><td>Bahasa Inggris</td><td class="sm">15 sitasi (OpenAlex)</td></tr>
+<tr><td>Moti Jaleta</td><td>Land Ownership and Technology Adoption Revisited: Improved Maize Varieties in Ethiopia</td><td class="sm">Elsevier, 2018</td><td>Bahasa Inggris</td><td class="sm">0 sitasi (OpenAlex)</td></tr>
+<tr><td>Julius Juma Okello</td><td>Behavioural Interventions and Agricultural Innovation: Evidence-Based Strategies to Drive Technology Adoption</td><td class="sm">Springer, 2026</td><td>Bahasa Inggris</td><td class="sm">0 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas, penerbit besar, ISEAS, ADB, ANU Press), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Peneliti yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Afrika selain Afrika Selatan, dengan minimal 4 artikel atau 1 artikel Top 5 di 41 jurnal selama 2014–2026. Banyak di antaranya peneliti lembaga internasional (CGIAR, AfDB).</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="eg" aria-pressed="false">Mesir</button><button type="button" data-f="et" aria-pressed="false">Etiopia</button><button type="button" data-f="gh" aria-pressed="false">Ghana</button><button type="button" data-f="ke" aria-pressed="false">Kenya</button><button type="button" data-f="ml" aria-pressed="false">Mali</button><button type="button" data-f="ng" aria-pressed="false">Nigeria</button><button type="button" data-f="tz" aria-pressed="false">Tanzania</button><button type="button" data-f="tn" aria-pressed="false">Tunisia</button><button type="button" data-f="ug" aria-pressed="false">Uganda</button><button type="button" data-f="zm" aria-pressed="false">Zambia</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5052797767" target="_blank" rel="noopener">Jordan Chamberlin</a></td><td><span class="tag ke">Kenya</span></td><td>International Maize and Wheat Improvement Center</td><td>Inovasi pertanian</td><td class="num">17</td><td class="num">0</td><td class="sm">Food Policy (9), American J. Agricultural Economics (4), J. Development Studies (3)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5032111306" target="_blank" rel="noopener">Johannes Haushofer</a><sup class="u">*</sup></td><td><span class="tag ke">Kenya</span></td><td>Busara Center (juga Stockholm University)</td><td>Pembangunan, pendidikan</td><td class="num">6</td><td class="num">3</td><td class="sm">J. Development Economics (2), Quarterly J. Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5031013195" target="_blank" rel="noopener">Victor M. Manyong</a></td><td><span class="tag tz">Tanzania</span></td><td>International Institute of Tropical Agriculture</td><td>Inovasi pertanian</td><td class="num">11</td><td class="num">0</td><td class="sm">World Development (5), American J. Agricultural Economics (3), Food Policy (2)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a="3"><td><a href="https://openalex.org/authors/A5045581563" target="_blank" rel="noopener">Emmanuel Joel Aikins Abakah</a></td><td><span class="tag gh">Ghana</span></td><td>University of Ghana</td><td>Pasar keuangan, volatilitas</td><td class="num">10</td><td class="num">0</td><td class="sm">Energy Economics (10)</td><td class="num">Area 3</td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5006229852" target="_blank" rel="noopener">Menale B. Kassie</a></td><td><span class="tag ke">Kenya</span></td><td>International Centre of Insect Physiology and Ecology</td><td>Inovasi pertanian</td><td class="num">10</td><td class="num">0</td><td class="sm">Food Policy (3), World Development (2), American J. Agricultural Economics (2)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5029792057" target="_blank" rel="noopener">Tesfamicheal Wossen</a></td><td><span class="tag ke">Kenya</span></td><td>International Institute of Tropical Agriculture</td><td>Inovasi pertanian</td><td class="num">9</td><td class="num">0</td><td class="sm">World Development (3), Food Policy (2), American J. Agricultural Economics (2)</td><td class="num"></td></tr>
+<tr data-r="ng" data-a=""><td><a href="https://openalex.org/authors/A5084039650" target="_blank" rel="noopener">Tahirou Abdoulaye</a></td><td><span class="tag ng">Nigeria</span></td><td>International Institute of Tropical Agriculture</td><td>Inovasi pertanian</td><td class="num">9</td><td class="num">0</td><td class="sm">World Development (4), Food Policy (2), American J. Agricultural Economics (2)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5066026659" target="_blank" rel="noopener">Arega D. Alene</a></td><td><span class="tag tz">Tanzania</span></td><td>International Institute of Tropical Agriculture</td><td>Inovasi pertanian</td><td class="num">8</td><td class="num">0</td><td class="sm">World Development (4), American J. Agricultural Economics (2), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5030531205" target="_blank" rel="noopener">Shiferaw Feleke</a></td><td><span class="tag tz">Tanzania</span></td><td>International Institute of Tropical Agriculture</td><td>Inovasi pertanian</td><td class="num">8</td><td class="num">0</td><td class="sm">World Development (4), American J. Agricultural Economics (2), Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="et" data-a=""><td><a href="https://openalex.org/authors/A5113507552" target="_blank" rel="noopener">Getnet Alemu</a></td><td><span class="tag et">Etiopia</span></td><td>Addis Ababa University</td><td>Risiko pertanian</td><td class="num">7</td><td class="num">0</td><td class="sm">J. Development Studies (4), World Development (1), World Bank Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a=""><td><a href="https://openalex.org/authors/A5074888785" target="_blank" rel="noopener">Robert Osei</a></td><td><span class="tag gh">Ghana</span></td><td>University of Ghana</td><td>Ekonomi pembangunan</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Development Economics (3), Quarterly J. Economics (1), J. Development Studies (1)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a="3"><td><a href="https://openalex.org/authors/A5011034168" target="_blank" rel="noopener">Philip Kofi Adom</a></td><td><span class="tag gh">Ghana</span></td><td>Ghana Institute of Management and Public Administration</td><td>Energi, lingkungan</td><td class="num">7</td><td class="num">0</td><td class="sm">Energy Economics (6), World Development (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="zm" data-a=""><td><a href="https://openalex.org/authors/A5049301202" target="_blank" rel="noopener">Felix Masiye</a></td><td><span class="tag zm">Zambia</span></td><td>University of Zambia</td><td>Keuangan mikro, pembangunan</td><td class="num">3</td><td class="num">2</td><td class="sm">American Economic Review (1), J. Health Economics (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="et" data-a="3"><td><a href="https://openalex.org/authors/A5063594515" target="_blank" rel="noopener">Alemu Mekonnen</a></td><td><span class="tag et">Etiopia</span></td><td>Addis Ababa University</td><td>Energy and Environment Impacts</td><td class="num">6</td><td class="num">0</td><td class="sm">Energy Economics (3), World Development (2), Economic Development and Cultural Change (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="et" data-a="3"><td><a href="https://openalex.org/authors/A5108354143" target="_blank" rel="noopener">Zenebe Gebreegziabher</a></td><td><span class="tag et">Etiopia</span></td><td>Mekelle University</td><td>Ekonomi perilaku, keputusan</td><td class="num">6</td><td class="num">0</td><td class="sm">World Development (3), Economic Development and Cultural Change (1), Energy Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="gh" data-a="3"><td><a href="https://openalex.org/authors/A5085989565" target="_blank" rel="noopener">Isaac Koomson</a></td><td><span class="tag gh">Ghana</span></td><td>Network for Socioeconomic Research and Advancement</td><td>Energy and Environment Impacts</td><td class="num">6</td><td class="num">0</td><td class="sm">Energy Economics (5), J. Development Studies (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5057643699" target="_blank" rel="noopener">Jeremy Shapiro</a></td><td><span class="tag ke">Kenya</span></td><td>Busara Center for Behavioral Economics</td><td>Pembangunan, pendidikan</td><td class="num">4</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), J. Development Economics (1), World Development (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5025652336" target="_blank" rel="noopener">Kelvin Mashisia Shikuku</a><sup class="u">*</sup></td><td><span class="tag ke">Kenya</span></td><td>International Livestock Research Institute</td><td>Inovasi pertanian</td><td class="num">6</td><td class="num">0</td><td class="sm">Food Policy (3), World Development (1), American J. Agricultural Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5062324337" target="_blank" rel="noopener">Luca Tiberti</a></td><td><span class="tag ke">Kenya</span></td><td>Partnership for Economic Policy</td><td>Ketimpangan pendapatan</td><td class="num">6</td><td class="num">0</td><td class="sm">J. Comparative Economics (1), Economic Journal (1), Economic Development and Cultural Change (1)</td><td class="num"></td></tr>
+<tr data-r="tn" data-a=""><td><a href="https://openalex.org/authors/A5021863807" target="_blank" rel="noopener">Walid Mensi</a></td><td><span class="tag tn">Tunisia</span></td><td>Tunis El Manar University</td><td>Pasar keuangan, volatilitas</td><td class="num">6</td><td class="num">0</td><td class="sm">Energy Economics (6)</td><td class="num"></td></tr>
+<tr data-r="ug" data-a=""><td><a href="https://openalex.org/authors/A5070003731" target="_blank" rel="noopener">Julius Juma Okello</a></td><td><span class="tag ug">Uganda</span></td><td>International Potato Center</td><td>Inovasi pertanian</td><td class="num">6</td><td class="num">0</td><td class="sm">Food Policy (3), World Development (2), J. Development Studies (1)</td><td class="num"></td></tr>
+<tr data-r="eg" data-a=""><td><a href="https://openalex.org/authors/A5052435909" target="_blank" rel="noopener">Ahmed H. Elsayed</a></td><td><span class="tag eg">Mesir</span></td><td>Zagazig University</td><td>Pasar keuangan, volatilitas</td><td class="num">5</td><td class="num">0</td><td class="sm">Energy Economics (5)</td><td class="num"></td></tr>
+<tr data-r="et" data-a=""><td><a href="https://openalex.org/authors/A5064168181" target="_blank" rel="noopener">Tadesse Kuma</a><sup class="u">*</sup></td><td><span class="tag et">Etiopia</span></td><td>Ethiopian Policy Studies Institute</td><td>Pasar pangan, preferensi</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Development Studies (2), Food Policy (1), Economic Development and Cultural Change (1)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a=""><td><a href="https://openalex.org/authors/A5083014757" target="_blank" rel="noopener">Fred Mawunyo Dzanku</a></td><td><span class="tag gh">Ghana</span></td><td>University of Ghana</td><td>Inovasi pertanian</td><td class="num">5</td><td class="num">0</td><td class="sm">World Development (2), Food Policy (2), J. Development Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5064756808" target="_blank" rel="noopener">Paswel Marenya</a></td><td><span class="tag ke">Kenya</span></td><td>International Maize and Wheat Improvement Center</td><td>Risiko pertanian</td><td class="num">5</td><td class="num">0</td><td class="sm">Energy Economics (1), American J. Agricultural Economics (1), Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="ng" data-a=""><td><a href="https://openalex.org/authors/A5019539580" target="_blank" rel="noopener">Afees Adebare Salisu</a></td><td><span class="tag ng">Nigeria</span></td><td>University of Ibadan</td><td>Pasar keuangan, volatilitas</td><td class="num">5</td><td class="num">0</td><td class="sm">Energy Economics (5)</td><td class="num"></td></tr>
+<tr data-r="et" data-a=""><td><a href="https://openalex.org/authors/A5002668478" target="_blank" rel="noopener">Moti Jaleta</a></td><td><span class="tag et">Etiopia</span></td><td>International Maize and Wheat Improvement Center</td><td>Inovasi pertanian</td><td class="num">4</td><td class="num">0</td><td class="sm">Food Policy (2), J. Development Studies (1), World Development (1)</td><td class="num"></td></tr>
+<tr data-r="et" data-a="3"><td><a href="https://openalex.org/authors/A5068262781" target="_blank" rel="noopener">Sied Hassen</a></td><td><span class="tag et">Etiopia</span></td><td>Ethiopian Policy Studies Institute</td><td>Energy and Environment Impacts</td><td class="num">4</td><td class="num">0</td><td class="sm">Energy Economics (4)</td><td class="num">Area 3</td></tr>
+<tr data-r="et" data-a="3"><td><a href="https://openalex.org/authors/A5018058932" target="_blank" rel="noopener">Solomon Zena Walelign</a></td><td><span class="tag et">Etiopia</span></td><td>University of Gondar</td><td>Konservasi, sumber daya alam</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Studies (2), World Development (1), J. Development Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="gh" data-a=""><td><a href="https://openalex.org/authors/A5035717383" target="_blank" rel="noopener">Isaac Osei‐Akoto</a></td><td><span class="tag gh">Ghana</span></td><td>University of Ghana</td><td>Risiko pertanian</td><td class="num">2</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a=""><td><a href="https://openalex.org/authors/A5084038784" target="_blank" rel="noopener">Edward Martey</a></td><td><span class="tag gh">Ghana</span></td><td>Council for Scientific and Industrial Research</td><td>Pasar pangan, preferensi</td><td class="num">4</td><td class="num">0</td><td class="sm">Food Policy (2), Energy Economics (1), J. Development Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5024459612" target="_blank" rel="noopener">Makaiko Gonapanyanja Khonje</a></td><td><span class="tag ke">Kenya</span></td><td>CABI Kenya</td><td>Inovasi pertanian</td><td class="num">4</td><td class="num">0</td><td class="sm">Food Policy (3), World Development (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a="2"><td><a href="https://openalex.org/authors/A5036391125" target="_blank" rel="noopener">Germano Mwabu</a></td><td><span class="tag ke">Kenya</span></td><td>University of Nairobi</td><td>Ekonomi kesehatan</td><td class="num">4</td><td class="num">0</td><td class="sm">Health Economics (2), J. Public Economics (1), J. Development Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5048761109" target="_blank" rel="noopener">Kai Mausch</a><sup class="u">*</sup></td><td><span class="tag ke">Kenya</span></td><td>World Agroforestry Centre</td><td>Inovasi pertanian</td><td class="num">4</td><td class="num">0</td><td class="sm">Food Policy (1), American J. Agricultural Economics (1), J. Development Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ke" data-a=""><td><a href="https://openalex.org/authors/A5042390086" target="_blank" rel="noopener">Zewdu Abro</a></td><td><span class="tag ke">Kenya</span></td><td>International Centre of Insect Physiology and Ecology</td><td>Inovasi pertanian</td><td class="num">4</td><td class="num">0</td><td class="sm">World Development (2), American J. Agricultural Economics (1), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5074678486" target="_blank" rel="noopener">Youdi Schipper</a></td><td><span class="tag tz">Tanzania</span></td><td>Twaweza</td><td>Ekonomi pendidikan</td><td class="num">2</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5019929687" target="_blank" rel="noopener">Martin Chegere</a></td><td><span class="tag tz">Tanzania</span></td><td>University of Dar es Salaam</td><td>Gizi anak, air bersih</td><td class="num">4</td><td class="num">0</td><td class="sm">World Development (1), Food Policy (1), Economic Development and Cultural Change (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5080076296" target="_blank" rel="noopener">Christopher Magomba</a></td><td><span class="tag tz">Tanzania</span></td><td>Sokoine University of Agriculture</td><td>Ekonomi pembangunan</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Economics (2), Economic Development and Cultural Change (1), American J. Agricultural Economics (1)</td><td class="num"></td></tr>
+<tr data-r="tn" data-a="3"><td><a href="https://openalex.org/authors/A5007250962" target="_blank" rel="noopener">Ahdi Noomen Ajmi</a></td><td><span class="tag tn">Tunisia</span></td><td>Manouba University</td><td>Pasar keuangan, volatilitas</td><td class="num">4</td><td class="num">0</td><td class="sm">Energy Economics (4)</td><td class="num">Area 3</td></tr>
+<tr data-r="zm" data-a=""><td><a href="https://openalex.org/authors/A5059173898" target="_blank" rel="noopener">Gelson Tembo</a></td><td><span class="tag zm">Zambia</span></td><td>University of Zambia</td><td>Pembangunan, pendidikan</td><td class="num">4</td><td class="num">0</td><td class="sm">Food Policy (1), Health Economics (1), Economic Development and Cultural Change (1)</td><td class="num"></td></tr>
+<tr data-r="gh" data-a=""><td><a href="https://openalex.org/authors/A5047502724" target="_blank" rel="noopener">Philip Osafo-Kwaako</a></td><td><span class="tag gh">Ghana</span></td><td>African Center for Economic Transformation</td><td>Konflik politik, tata kelola</td><td class="num">1</td><td class="num">1</td><td class="sm">Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ml" data-a=""><td><a href="https://openalex.org/authors/A5093534891" target="_blank" rel="noopener">Ali Almelhem</a></td><td><span class="tag ml">Mali</span></td><td>Ministry of Economy and Finance</td><td>Sejarah ekonomi</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="tz" data-a=""><td><a href="https://openalex.org/authors/A5035767153" target="_blank" rel="noopener">Rakesh Rajani</a></td><td><span class="tag tz">Tanzania</span></td><td>Twaweza</td><td>Ekonomi pendidikan</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ug" data-a=""><td><a href="https://openalex.org/authors/A5064294581" target="_blank" rel="noopener">Frances Nsonzi</a></td><td><span class="tag ug">Uganda</span></td><td>Makerere University</td><td>Inovasi pertanian</td><td class="num">1</td><td class="num">1</td><td class="sm">American Economic Review (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Afrika (tanpa Afrika Selatan).</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 2: Mwabu (Nairobi). Area 3: Adom (GIMPA, Ghana), Mekonnen (Addis Ababa), Hassen (Ethiopian Policy Studies Institute). Untuk Area 1, ekonom koridor transportasi Afrika lebih banyak berbasis di Bank Dunia dan kampus luar negeri.</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. Untuk halaman ini daftar jurnal diperluas karena di 20 jurnal top saja jumlah artikelnya terlalu sedikit. Tambahan 21 jurnal: World Development, J. Development Studies, EDCC, World Bank Economic Review, Bulletin of Indonesian Economic Studies, J. Asian Economics, Asian Development Review, Asian Economic Journal, Southeast Asian Economies, Asian-Pacific Economic Literature, Energy Economics, JEEM, J. Health Economics, Health Economics, AJAE, Food Policy, J. Urban Economics, Transportation Research Part A, J. Transport Economics and Policy, Maritime Economics &amp; Logistics, J. Comparative Economics. Ditambah 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: program S3 AERC, Koridor Lobito dan Koridor Utara, AfCFTA, asuransi kesehatan nasional.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
