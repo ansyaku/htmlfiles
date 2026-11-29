@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Amerika Latin (1)</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.br{color:var(--br)}.tag.mx{color:var(--mx)}.tag.ar{color:var(--ar)}:root{--br:#2f5d9c;--mx:#b0413e;--ar:#1f7a5a;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--br:#7fa8e6;--mx:#e5847c;--ar:#6cd1aa;}}:root[data-theme="dark"]{--br:#7fa8e6;--mx:#e5847c;--ar:#6cd1aa;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Amerika Latin (1)</h1>
+  <p class="lede prose">Brasil, Meksiko, dan Argentina: apa yang berbeda dari dept Ilmu Ekonomi di sana, bidang fokusnya, kampus yang kuat, ekonomnya, dan buku mereka.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Tiga ekonomi terbesar Amerika Latin punya pusat ekonomi arus utama yang kuat</strong>, terutama di kampus swasta atau yayasan: FGV (EPGE Rio dan EESP São Paulo), PUC-Rio, dan Insper di Brasil; ITAM, CIDE, dan El Colegio de México di Meksiko; Di Tella, San Andrés, dan La Plata di Argentina. Brasil paling besar (280 artikel di 20 jurnal top, 40 di Top 5).</p>
+    <ul class="clean">
+      <li><strong>Brasil</strong>: ujian nasional ANPEC untuk masuk magister ekonomi<sup class="u">*</sup>; data pekerja–pemberi kerja RAIS dan data kesehatan DATASUS yang sangat kaya; IPEA dan Banco Central do Brasil.</li>
+      <li><strong>Meksiko</strong>: ITAM sangat terhubung dengan Banxico dan pemerintah; banyak dosen lulusan AS; topik perdagangan dengan AS dan "nearshoring".</li>
+      <li><strong>Argentina</strong>: tradisi makro dan ketidakstabilan ekonomi; peneliti CONICET bekerja di kampus; CEDLAS (La Plata) mengelola data ketimpangan Amerika Latin<sup class="u">*</sup>.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Brasil sangat relevan: ekspor bijih besi dan kedelai lewat kereta ke pelabuhan (mis. jalur Carajás ke São Luís)<sup class="u">*</sup>. Di jurnal top: Ornelas dan Pessoa (FGV EESP), Costa (FGV EPGE) untuk perdagangan; Porto (La Plata) untuk perdagangan Argentina.</p>
+    <p><strong>Area 2.</strong> Sistem kesehatan publik SUS dan data DATASUS; Soares (Insper) dan Rocha (FGV) untuk kesehatan.</p>
+    <p><strong>Area 3.</strong> Riset deforestasi Amazon dan kebijakan iklim: Assunção (PUC-Rio, Climate Policy Initiative)<sup class="u">*</sup>, Costa (FGV EPGE).</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> FGV EPGE, PUC-Rio, dan Insper punya S3 berkualitas tinggi, tetapi banyak kuliah dalam bahasa Portugis. Kasus Brasil sangat berguna sebagai pembanding Indonesia untuk Area 1 dan 3 (komoditas, hutan tropis).</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Brasil, Meksiko, dan Argentina paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Brasil, Meksiko, dan Argentina. Jumlahnya: Brasil 280 artikel (40 di Top 5); Meksiko 104 artikel (16 di Top 5); Argentina 72 artikel (9 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Brasil %</th><th class="num">Meksiko %</th><th class="num">Argentina %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:22.3;--c:var(--br)"></span>8.9</td><td class="num"><span class="bar" style="--w:12.0;--c:var(--mx)"></span>4.8</td><td class="num"><span class="bar" style="--w:6.9;--c:var(--ar)"></span>2.8</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:33.0;--c:var(--br)"></span>13.2</td><td class="num"><span class="bar" style="--w:43.3;--c:var(--mx)"></span>17.3</td><td class="num"><span class="bar" style="--w:69.4;--c:var(--ar)"></span>27.8</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:25.9;--c:var(--br)"></span>10.4</td><td class="num"><span class="bar" style="--w:21.6;--c:var(--mx)"></span>8.7</td><td class="num"><span class="bar" style="--w:17.4;--c:var(--ar)"></span>6.9</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:20.5;--c:var(--br)"></span>8.2</td><td class="num"><span class="bar" style="--w:19.2;--c:var(--mx)"></span>7.7</td><td class="num"><span class="bar" style="--w:38.2;--c:var(--ar)"></span>15.3</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:35.7;--c:var(--br)"></span>14.3</td><td class="num"><span class="bar" style="--w:38.5;--c:var(--mx)"></span>15.4</td><td class="num"><span class="bar" style="--w:31.2;--c:var(--ar)"></span>12.5</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.0;--c:var(--br)"></span>6.8</td><td class="num"><span class="bar" style="--w:14.4;--c:var(--mx)"></span>5.8</td><td class="num"><span class="bar" style="--w:20.8;--c:var(--ar)"></span>8.3</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:7.1;--c:var(--br)"></span>2.9</td><td class="num"><span class="bar" style="--w:2.4;--c:var(--mx)"></span>1.0</td><td class="num"><span class="bar" style="--w:10.4;--c:var(--ar)"></span>4.2</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:5.4;--c:var(--br)"></span>2.1</td><td class="num"><span class="bar" style="--w:4.8;--c:var(--mx)"></span>1.9</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--ar)"></span>0.0</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:5.4;--c:var(--br)"></span>2.1</td><td class="num"><span class="bar" style="--w:4.8;--c:var(--mx)"></span>1.9</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--ar)"></span>0.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> Brasil kuat di teori (EPGE, IMPA), makro, dan mikro terapan (kesehatan, kriminal, pembangunan). Meksiko menonjol di pembangunan dan ekonomi politik; Argentina di makro dan ketimpangan.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>Escola de Economia de São Paulo</td><td><span class="tag br">Brasil</span></td><td class="num">93</td><td class="num">7</td><td class="num">7</td></tr>
+<tr><td>Escola Brasileira de Economia e Finanças</td><td><span class="tag br">Brasil</span></td><td class="num">62</td><td class="num">11</td><td class="num">4</td></tr>
+<tr><td>Pontifícia Universidade Católica do Rio de Janeiro</td><td><span class="tag br">Brasil</span></td><td class="num">57</td><td class="num">5</td><td class="num">3</td></tr>
+<tr><td>Instituto Tecnológico Autónomo de México</td><td><span class="tag mx">Meksiko</span></td><td class="num">56</td><td class="num">10</td><td class="num">6</td></tr>
+<tr><td>Insper</td><td><span class="tag br">Brasil</span></td><td class="num">47</td><td class="num">5</td><td class="num">1</td></tr>
+<tr><td>Fundação Getulio Vargas</td><td><span class="tag br">Brasil</span></td><td class="num">36</td><td class="num">6</td><td class="num">2</td></tr>
+<tr><td>Universidade de São Paulo</td><td><span class="tag br">Brasil</span></td><td class="num">29</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>Universidad Torcuato Di Tella</td><td><span class="tag ar">Argentina</span></td><td class="num">23</td><td class="num">5</td><td class="num">3</td></tr>
+<tr><td>Bank of Mexico</td><td><span class="tag mx">Meksiko</span></td><td class="num">22</td><td class="num">3</td><td class="num">2</td></tr>
+<tr><td>Universidad Nacional de La Plata</td><td><span class="tag ar">Argentina</span></td><td class="num">20</td><td class="num">1</td><td class="num">4</td></tr>
+<tr><td>Central Bank of Brazil</td><td><span class="tag br">Brasil</span></td><td class="num">14</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>University of San Andrés</td><td><span class="tag ar">Argentina</span></td><td class="num">13</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>Centro de Investigación y Docencia Económicas</td><td><span class="tag mx">Meksiko</span></td><td class="num">10</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>Universidade Federal de Pernambuco</td><td><span class="tag br">Brasil</span></td><td class="num">10</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>Escola de Administração de Empresas de São Paulo</td><td><span class="tag br">Brasil</span></td><td class="num">8</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>Universidade Federal do Rio de Janeiro</td><td><span class="tag br">Brasil</span></td><td class="num">7</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universidad de Buenos Aires</td><td><span class="tag ar">Argentina</span></td><td class="num">7</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Instituto Nacional de Matemática Pura e Aplicada</td><td><span class="tag br">Brasil</span></td><td class="num">7</td><td class="num">2</td><td class="num">1</td></tr>
+<tr><td>Institute of Applied Economic Research</td><td><span class="tag br">Brasil</span></td><td class="num">7</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>El Colegio de México</td><td><span class="tag mx">Meksiko</span></td><td class="num">6</td><td class="num">1</td><td class="num">2</td></tr>
+<tr><td>Universidade de Brasília</td><td><span class="tag br">Brasil</span></td><td class="num">4</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Universidad Iberoamericana</td><td><span class="tag mx">Meksiko</span></td><td class="num">4</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> FGV EESP, FGV EPGE, PUC-Rio, ITAM, dan Insper memimpin. CONICET tidak dihitung karena merupakan lembaga yang mempekerjakan peneliti di kampus-kampus Argentina.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Leonardo Gasparini</td><td>The Rise and Fall of Income Inequality in Latin America</td><td class="sm">Oxford University Press, 2011</td><td>Bahasa Inggris</td><td class="sm">295 sitasi (OpenAlex)</td></tr>
+<tr><td>Thierry Verdier</td><td>The Organization of Firms in a Global Economy</td><td class="sm">Harvard University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">85 sitasi (OpenAlex)</td></tr>
+<tr><td>Thierry Verdier</td><td>The Role of Elites in Economic Development</td><td class="sm">Oxford University Press, 2012</td><td>Bahasa Inggris</td><td class="sm">44 sitasi (OpenAlex)</td></tr>
+<tr><td>Cláudio Benito Oliveira Ferraz</td><td>Macroeconomic Policies for Sustainable Growth: Analytical Framework and Policy Studies of Brazil and Chile</td><td class="sm">Edward Elgar Publishing, 2006</td><td>Bahasa Inggris</td><td class="sm">26 sitasi (OpenAlex)</td></tr>
+<tr><td>Guillermo Cruces</td><td>Income and Beyond: Multidimensional Poverty in Six Latin American Countries</td><td class="sm">Springer, 2013</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>Julio Jorge Elias</td><td>The Economic Approach: Unpublished Writings of Gary S. Becker</td><td class="sm">University of Chicago Press, 2023</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>Horacio Larreguy</td><td>Deliberate Disengagement: How Education Can Decrease Political Participation in Electoral Authoritarian Regimes</td><td class="sm">Cambridge University Press, 2016</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>Guido Gustavo Porto</td><td>A Mapping of Labor Mobility Costs in the Developing World</td><td class="sm">Elsevier, 2014</td><td>Bahasa Inggris</td><td class="sm">2 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Brasil, Meksiko, atau Argentina, dengan minimal 3 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026.</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="br" aria-pressed="false">Brasil</button><button type="button" data-f="mx" aria-pressed="false">Meksiko</button><button type="button" data-f="ar" aria-pressed="false">Argentina</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="br" data-a="1"><td><a href="https://openalex.org/authors/A5055236691" target="_blank" rel="noopener">Thierry Verdier</a><sup class="u">*</sup></td><td><span class="tag br">Brasil</span></td><td>PUC-Rio (juga Paris School of Economics)</td><td>Ekonomi politik, budaya</td><td class="num">13</td><td class="num">2</td><td class="sm">Economic Journal (3), J. Political Economy (2), J. the European Economic Association (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5084010053" target="_blank" rel="noopener">Lucas J. Maestri</a></td><td><span class="tag br">Brasil</span></td><td>Escola Brasileira de Economia e Finanças</td><td>Teori permainan</td><td class="num">9</td><td class="num">3</td><td class="sm">J. Economic Theory (4), American Economic Review (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a="2"><td><a href="https://openalex.org/authors/A5035273575" target="_blank" rel="noopener">Rodrigo R. Soares</a></td><td><span class="tag br">Brasil</span></td><td>Insper</td><td>Kesehatan, pembangunan</td><td class="num">10</td><td class="num">2</td><td class="sm">J. Development Economics (3), AEJ Applied Economics (3), Review of Economic Studies (2)</td><td class="num">Area 2</td></tr>
+<tr data-r="br" data-a="2"><td><a href="https://openalex.org/authors/A5034720959" target="_blank" rel="noopener">Rudi Rocha</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Administração de Empresas de São Paulo</td><td>Ekonomi kesehatan</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Development Economics (2), Economic Journal (1), Review of Economics and Statistics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5081882952" target="_blank" rel="noopener">Carlos Carvalho</a></td><td><span class="tag br">Brasil</span></td><td>Pontifícia Universidade Católica do Rio de Janeiro</td><td>Kebijakan moneter</td><td class="num">12</td><td class="num">0</td><td class="sm">J. Monetary Economics (5), AEJ Macroeconomics (2), J. International Economics (2)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5082005308" target="_blank" rel="noopener">Bernardo Guimarães</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Konflik politik, tata kelola</td><td class="num">12</td><td class="num">0</td><td class="sm">J. International Economics (3), J. Economic Theory (3), Economic Journal (3)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5045819334" target="_blank" rel="noopener">Mauricio Romero</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Ekonomi pendidikan</td><td class="num">7</td><td class="num">2</td><td class="sm">Economic Journal (3), Quarterly J. Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5011080073" target="_blank" rel="noopener">Bruno Ferman</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Ekonometrika kausal</td><td class="num">6</td><td class="num">2</td><td class="sm">Econometrica (1), Review of Economics and Statistics (1), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a="1,3"><td><a href="https://openalex.org/authors/A5039611928" target="_blank" rel="noopener">Francisco Costa</a></td><td><span class="tag br">Brasil</span></td><td>Escola Brasileira de Economia e Finanças</td><td>Perdagangan, deforestasi</td><td class="num">6</td><td class="num">2</td><td class="sm">J. International Economics (1), J. Development Economics (1), J. Political Economy (1)</td><td class="num">Area 1 Area 3</td></tr>
+<tr data-r="br" data-a="1"><td><a href="https://openalex.org/authors/A5082150596" target="_blank" rel="noopener">Emanuel Ornelas</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Perdagangan internasional</td><td class="num">9</td><td class="num">0</td><td class="sm">J. International Economics (6), J. the European Economic Association (2), Economic Journal (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5044464559" target="_blank" rel="noopener">Breno Ramos Sampaio</a></td><td><span class="tag br">Brasil</span></td><td>Universidade Federal de Pernambuco</td><td>Ekonomi kriminal</td><td class="num">5</td><td class="num">2</td><td class="sm">Review of Economics and Statistics (2), Econometrica (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5064304319" target="_blank" rel="noopener">Gil Riella</a><sup class="u">*</sup></td><td><span class="tag br">Brasil</span></td><td>Fundação Getulio Vargas</td><td>Ekonomi perilaku, keputusan</td><td class="num">3</td><td class="num">3</td><td class="sm">American Economic Review (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5004025028" target="_blank" rel="noopener">Guillermo Cruces</a><sup class="u">*</sup></td><td><span class="tag ar">Argentina</span></td><td>University of San Andrés</td><td>Pajak, kepatuhan</td><td class="num">7</td><td class="num">1</td><td class="sm">J. Public Economics (2), AEJ Macroeconomics (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a="2"><td><a href="https://openalex.org/authors/A5062901476" target="_blank" rel="noopener">Julio Jorge Elias</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad del Centro de Estudios Macroeconómicos de Argentina</td><td>Desain pasar, donor organ</td><td class="num">3</td><td class="num">3</td><td class="sm">American Economic Review (3)</td><td class="num">Area 2</td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5025054160" target="_blank" rel="noopener">David Jaume</a></td><td><span class="tag mx">Meksiko</span></td><td>Bank of Mexico</td><td>Ekonomi pembangunan</td><td class="num">6</td><td class="num">1</td><td class="sm">J. Development Economics (3), J. Labor Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5014700211" target="_blank" rel="noopener">Marcelo J. Moreira</a><sup class="u">*</sup></td><td><span class="tag br">Brasil</span></td><td>Fundação Getulio Vargas</td><td>Ekonometrika</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Econometrics (4), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a="3"><td><a href="https://openalex.org/authors/A5030631950" target="_blank" rel="noopener">Juliano Assunção</a></td><td><span class="tag br">Brasil</span></td><td>Pontifícia Universidade Católica do Rio de Janeiro</td><td>Deforestasi, kebijakan iklim</td><td class="num">5</td><td class="num">1</td><td class="sm">Economic Journal (1), AEJ Applied Economics (1), Review of Economic Studies (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="br" data-a="1"><td><a href="https://openalex.org/authors/A5079805620" target="_blank" rel="noopener">Tiago V. de V. Cavalcanti</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Pembangunan kota dan desa</td><td class="num">7</td><td class="num">0</td><td class="sm">Economic Journal (4), AEJ Economic Policy (1), J. Development Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5008115453" target="_blank" rel="noopener">Humberto Moreira</a></td><td><span class="tag br">Brasil</span></td><td>Escola Brasileira de Economia e Finanças</td><td>Teori lelang</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Economic Theory (1), J. Econometrics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5076156529" target="_blank" rel="noopener">Daniel Da Mata</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Ekonomi pembangunan</td><td class="num">7</td><td class="num">0</td><td class="sm">J. Development Economics (4), AEJ Economic Policy (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5108371592" target="_blank" rel="noopener">Aloisio Pessoa de Araujo</a></td><td><span class="tag br">Brasil</span></td><td>Instituto Nacional de Matemática Pura e Aplicada</td><td>Teori ekonomi</td><td class="num">5</td><td class="num">1</td><td class="sm">J. Economic Theory (3), AEJ Macroeconomics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a="3"><td><a href="https://openalex.org/authors/A5085395737" target="_blank" rel="noopener">Marcelo Castello Branco Sant&#x27;Anna</a></td><td><span class="tag br">Brasil</span></td><td>Escola Brasileira de Economia e Finanças</td><td>Teori lelang</td><td class="num">3</td><td class="num">2</td><td class="sm">J. Political Economy (1), Review of Economic Studies (1), Review of Economics and Statistics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5088867825" target="_blank" rel="noopener">Horacio Larreguy</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Ekonomi politik Amerika Latin</td><td class="num">5</td><td class="num">1</td><td class="sm">J. the European Economic Association (2), Economic Journal (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5112382034" target="_blank" rel="noopener">Cláudio Benito Oliveira Ferraz</a></td><td><span class="tag br">Brasil</span></td><td>Pontifícia Universidade Católica do Rio de Janeiro</td><td>Budaya dan ekonomi</td><td class="num">4</td><td class="num">1</td><td class="sm">AEJ Applied Economics (2), J. Political Economy (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a="1"><td><a href="https://openalex.org/authors/A5043571987" target="_blank" rel="noopener">João Paulo Pessoa</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">1</td><td class="sm">J. International Economics (1), J. Development Economics (1), Quarterly J. Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5045551212" target="_blank" rel="noopener">Luís Alberto Da Costa Araujo</a></td><td><span class="tag br">Brasil</span></td><td>Escola de Economia de São Paulo</td><td>Teori ekonomi</td><td class="num">6</td><td class="num">0</td><td class="sm">J. Economic Theory (4), J. International Economics (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="br" data-a=""><td><a href="https://openalex.org/authors/A5022069222" target="_blank" rel="noopener">Raphael Corbi</a></td><td><span class="tag br">Brasil</span></td><td>Universidade de São Paulo</td><td>Ekonomi pembangunan</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Development Economics (2), Review of Economic Studies (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5016336146" target="_blank" rel="noopener">Levent Ülkü</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Teori ekonomi</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Economic Theory (2), Economic Journal (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a="2"><td><a href="https://openalex.org/authors/A5078730824" target="_blank" rel="noopener">Eva O. Arceo-Gómez</a></td><td><span class="tag mx">Meksiko</span></td><td>Centro de Investigación y Docencia Económicas</td><td>Polusi udara, kesehatan</td><td class="num">3</td><td class="num">1</td><td class="sm">Economic Journal (1), American Economic Review (1), J. Development Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="mx" data-a="1"><td><a href="https://openalex.org/authors/A5097368214" target="_blank" rel="noopener">Felipe Brugués</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Pengaruh politik, perusahaan</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Development Economics (1), American Economic Review (1), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ar" data-a="1"><td><a href="https://openalex.org/authors/A5087972213" target="_blank" rel="noopener">Guido Gustavo Porto</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Nacional de La Plata</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">0</td><td class="sm">J. International Economics (3), Economic Journal (1), J. Public Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5011009654" target="_blank" rel="noopener">Raymundo M. Campos-Vázquez</a></td><td><span class="tag mx">Meksiko</span></td><td>El Colegio de México</td><td>Diskriminasi</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5101588670" target="_blank" rel="noopener">Emilio Gutiérrez</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Ekonomi pembangunan</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Economics (3), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a="3"><td><a href="https://openalex.org/authors/A5091579037" target="_blank" rel="noopener">Francisco Estrada</a></td><td><span class="tag mx">Meksiko</span></td><td>Universidad Nacional Autónoma de México</td><td>Variabilitas iklim</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Econometrics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5076334272" target="_blank" rel="noopener">René Leal-Vizcaíno</a><sup class="u">*</sup></td><td><span class="tag mx">Meksiko</span></td><td>El Colegio de México</td><td>Ekonomi fiskal</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5102130387" target="_blank" rel="noopener">Martín A. Rossi</a></td><td><span class="tag ar">Argentina</span></td><td>University of San Andrés</td><td>Ekonomi politik</td><td class="num">4</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (1), J. Development Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5058716801" target="_blank" rel="noopener">Emilio Espino</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Torcuato Di Tella</td><td>Makro internasional, keuangan</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Economics (1), AEJ Macroeconomics (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5046004530" target="_blank" rel="noopener">Jose Maria Barrero</a></td><td><span class="tag mx">Meksiko</span></td><td>Instituto Tecnológico Autónomo de México</td><td>Dampak pandemi</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Public Economics (1), J. Econometrics (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="mx" data-a=""><td><a href="https://openalex.org/authors/A5012388085" target="_blank" rel="noopener">Martín Tobal</a></td><td><span class="tag mx">Meksiko</span></td><td>Bank of Mexico</td><td>Perbankan</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (1), AEJ Economic Policy (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5076975377" target="_blank" rel="noopener">Juan Pablo Nicolini</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Torcuato Di Tella</td><td>Kebijakan moneter</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Monetary Economics (1), J. Economic Theory (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5076049308" target="_blank" rel="noopener">Leonardo Gasparini</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Nacional de La Plata</td><td>Ekonomi pembangunan</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (3)</td><td class="num"></td></tr>
+<tr data-r="ar" data-a="3"><td><a href="https://openalex.org/authors/A5046923788" target="_blank" rel="noopener">Inés Berniell</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Nacional de La Plata</td><td>Ekonomi pembangunan</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (3)</td><td class="num">Area 3</td></tr>
+<tr data-r="ar" data-a="3"><td><a href="https://openalex.org/authors/A5028125124" target="_blank" rel="noopener">Mariana Marchionni</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Nacional de La Plata</td><td>Ekonomi pembangunan</td><td class="num">3</td><td class="num">0</td><td class="sm">J. Development Economics (3)</td><td class="num">Area 3</td></tr>
+<tr data-r="ar" data-a=""><td><a href="https://openalex.org/authors/A5050883653" target="_blank" rel="noopener">Martín González‐Rozada</a></td><td><span class="tag ar">Argentina</span></td><td>Universidad Torcuato Di Tella</td><td>Kebijakan moneter</td><td class="num">1</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Brasil, Meksiko, dan Argentina.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Ornelas, Pessoa, Costa (FGV), Porto (La Plata). Area 2: Soares (Insper), Rocha (FGV EAESP). Area 3: Assunção (PUC-Rio), Costa (FGV EPGE).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: ujian ANPEC, CEDLAS, rute kereta komoditas Brasil, Climate Policy Initiative.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Kanada</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.ca{color:var(--ca)}:root{--ca:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ca:#7fa8e6;}}:root[data-theme="dark"]{--ca:#7fa8e6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Kanada</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Kanada dibanding departemen IE konvensional, apa bidang fokusnya, kampus yang kuat, siapa ekonomnya, dan buku mereka?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Dept IE di Kanada sangat mirip AS</strong>: bahasa Inggris (dan Prancis di Québec), program S3 5 tahun dengan kuliah inti, rekrutmen di pasar kerja Amerika Utara. Toronto dan UBC termasuk dept terkuat di luar AS (1.539 artikel Kanada di 20 jurnal top, 357 di Top 5).</p>
+    <ul class="clean">
+      <li><strong>Dua komunitas bahasa</strong>: kampus berbahasa Inggris (Toronto, UBC, McGill, Western, Queen's, SFU, Calgary) dan berbahasa Prancis (Université de Montréal, HEC Montréal, UQAM, Laval) dengan jaringan riset CIREQ dan CIRANO.</li>
+      <li><strong>Data administratif</strong>: data terhubung Statistics Canada lewat pusat data riset di kampus, dan data klaim kesehatan provinsi (asuransi kesehatan publik per provinsi)<sup class="u">*</sup>.</li>
+      <li><strong>Ekonomi sumber daya</strong>: ekspor biji-bijian, batu bara, kalium, dan minyak lewat kereta ke pelabuhan Vancouver dan Prince Rupert<sup class="u">*</sup>.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi</th><th>Beda?</th></tr></thead><tbody><tr><td>Kurikulum</td><td>Model AS; banyak mahasiswa S3 didanai penuh, termasuk mahasiswa internasional di dept utama{U}.</td><td>Tidak</td></tr><tr><td>Lembaga kebijakan</td><td>Bank of Canada (dept riset besar), Statistics Canada, Canadian Institute for Advanced Research (jaringan peneliti).</td><td>Penekanan</td></tr><tr><td>Topik khas</td><td>Perdagangan dengan AS, sumber daya alam, imigrasi, sistem kesehatan publik, harga karbon.</td><td>Topik</td></tr></tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Kanada sangat relevan: ekspor komoditas curah lewat kereta ke pelabuhan adalah inti ekonominya. Di jurnal top: Head (UBC, model gravitasi perdagangan), Trefler dan Heblich (Toronto), Behrens (UQAM, ekonomi spasial), Kikkawa (UBC, jaringan produksi).</p>
+    <p><strong>Area 2.</strong> Data kesehatan provinsi; Gowrisankaran (HEC Montréal), Michaud (HEC Montréal, penuaan), Shigeoka (SFU).</p>
+    <p><strong>Area 3.</strong> Souza-Rodrigues (Toronto) membangun model struktural deforestasi Amazon, sangat dekat dengan selera Anda; Kanada juga punya pengalaman harga karbon nasional.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> Toronto dan UBC setara dept AS yang kuat; Queen's, McGill, Western, SFU, dan HEC Montréal lebih realistis. Untuk Area 1 dengan model struktural, UBC dan Toronto paling cocok.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Kanada paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Kanada. Jumlahnya: Kanada 1.539 artikel (357 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kanada %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:31.0;--c:var(--ca)"></span>12.4</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:12.2;--c:var(--ca)"></span>4.9</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:18.2;--c:var(--ca)"></span>7.3</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:19.0;--c:var(--ca)"></span>7.6</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:58.0;--c:var(--ca)"></span>23.2</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:14.5;--c:var(--ca)"></span>5.8</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:15.8;--c:var(--ca)"></span>6.3</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:9.4;--c:var(--ca)"></span>3.8</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.9;--c:var(--ca)"></span>1.9</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> perdagangan internasional, tenaga kerja, dan makro-moneter (Bank of Canada) paling menonjol; teori kuat di Toronto. Porsi Top 5 sekitar 23%, setara Prancis.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>University of Toronto</td><td class="num">354</td><td class="num">117</td><td class="num">19</td></tr>
+<tr><td>University of British Columbia</td><td class="num">246</td><td class="num">79</td><td class="num">12</td></tr>
+<tr><td>Bank of Canada</td><td class="num">123</td><td class="num">23</td><td class="num">2</td></tr>
+<tr><td>Simon Fraser University</td><td class="num">93</td><td class="num">18</td><td class="num">3</td></tr>
+<tr><td>McGill University</td><td class="num">89</td><td class="num">14</td><td class="num">2</td></tr>
+<tr><td>HEC Montréal</td><td class="num">78</td><td class="num">18</td><td class="num">5</td></tr>
+<tr><td>Western University</td><td class="num">77</td><td class="num">17</td><td class="num">2</td></tr>
+<tr><td>Université de Montréal</td><td class="num">75</td><td class="num">12</td><td class="num">1</td></tr>
+<tr><td>Queen&#x27;s University</td><td class="num">56</td><td class="num">10</td><td class="num">1</td></tr>
+<tr><td>York University</td><td class="num">53</td><td class="num">11</td><td class="num">2</td></tr>
+<tr><td>University of Calgary</td><td class="num">48</td><td class="num">11</td><td class="num">2</td></tr>
+<tr><td>Université du Québec à Montréal</td><td class="num">47</td><td class="num">7</td><td class="num">2</td></tr>
+<tr><td>University of Ottawa</td><td class="num">46</td><td class="num">7</td><td class="num">1</td></tr>
+<tr><td>McMaster University</td><td class="num">39</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Carleton University</td><td class="num">31</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Université Laval</td><td class="num">28</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>University of Alberta</td><td class="num">28</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>University of Waterloo</td><td class="num">26</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Wilfrid Laurier University</td><td class="num">21</td><td class="num">5</td><td class="num">1</td></tr>
+<tr><td>Concordia University</td><td class="num">21</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Toronto Metropolitan University</td><td class="num">21</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Guelph</td><td class="num">15</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Victoria</td><td class="num">14</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>Statistics Canada</td><td class="num">13</td><td class="num">2</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Toronto dan UBC jauh di depan, disusul Bank of Canada, Simon Fraser, McGill, HEC Montréal, Western, dan Université de Montréal. CIFAR, CIREQ, dan CIRANO tidak dihitung karena berupa jaringan.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Christian Gouriéroux</td><td>ARCH Models and Financial Applications</td><td class="sm">Springer series in statistics, 1997</td><td>Bahasa Inggris</td><td class="sm">604 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Statistics and Econometric Models</td><td class="sm">Cambridge University Press, 1995</td><td>Bahasa Inggris</td><td class="sm">365 sitasi (OpenAlex)</td></tr>
+<tr><td>Loren Brandt</td><td>China&#x27;s Great Economic Transformation</td><td class="sm">Cambridge University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">352 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Econometrics of Qualitative Dependent Variables</td><td class="sm">Cambridge University Press, 2000</td><td>Bahasa Inggris</td><td class="sm">255 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Time Series and Dynamic Models</td><td class="sm">Cambridge University Press, 1996</td><td>Bahasa Inggris</td><td class="sm">213 sitasi (OpenAlex)</td></tr>
+<tr><td>Patrick François</td><td>Social Capital and Economic Development</td><td class="sm">Routledge, 2002</td><td>Bahasa Inggris</td><td class="sm">196 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Financial Econometrics: Problems, Models, and Methods</td><td class="sm">Princeton University Press, 2002</td><td>Bahasa Inggris</td><td class="sm">139 sitasi (OpenAlex)</td></tr>
+<tr><td>Nathan Nunn</td><td>Africa&#x27;s Development in Historical Perspective</td><td class="sm">Cambridge University Press, 2014</td><td>Bahasa Inggris</td><td class="sm">80 sitasi (OpenAlex)</td></tr>
+<tr><td>Nathan Nunn</td><td>Institutions and Economic Performance</td><td class="sm">Harvard University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">76 sitasi (OpenAlex)</td></tr>
+<tr><td>Loren Brandt</td><td>Policy, Regulation and Innovation in China&#x27;s Electricity and Telecom Industries</td><td class="sm">Cambridge University Press, 2019</td><td>Bahasa Inggris</td><td class="sm">59 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>The Econometrics of Individual Risk: Credit, Insurance, and Marketing</td><td class="sm">Princeton University Press, 2007</td><td>Bahasa Inggris</td><td class="sm">46 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Granularity Theory with Applications to Finance and Insurance</td><td class="sm">Cambridge University Press, 2014</td><td>Bahasa Inggris</td><td class="sm">15 sitasi (OpenAlex)</td></tr>
+<tr><td>Jiaying Gu</td><td>Empirical Bayes: Some Tools, Rules, and Duals</td><td class="sm">Cambridge University Press, 2026</td><td>Bahasa Inggris</td><td class="sm">12 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Contagion Phenomena with Applications in Finance</td><td class="sm">Elsevier, 2015</td><td>Bahasa Inggris</td><td class="sm">12 sitasi (OpenAlex)</td></tr>
+<tr><td>Nathan Nunn</td><td>Shackled to the Past: The Causes and Consequences of Africa&#x27;s Slave Trade</td><td class="sm">Digital Access to Scholarship at Harvard (DASH) (Harvard University), 2010</td><td>Bahasa Inggris</td><td class="sm">11 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Statistics and econometric models. 2 : Testing, confidence regions, model selection, and asymptotic theory</td><td class="sm">Cambridge University Press, 1995</td><td>Bahasa Inggris</td><td class="sm">10 sitasi (OpenAlex)</td></tr>
+<tr><td>Stephan Heblich</td><td>Innovation and Entrepreneurship: Successful Start-ups and Businesses in Emerging Economies</td><td class="sm">Edward Elgar Publishing, 2008</td><td>Bahasa Inggris</td><td class="sm">9 sitasi (OpenAlex)</td></tr>
+<tr><td>Keith Head</td><td>Elements of Multinational Strategy</td><td class="sm">Springer, 2007</td><td>Bahasa Inggris</td><td class="sm">7 sitasi (OpenAlex)</td></tr>
+<tr><td>Christian Gouriéroux</td><td>Reduced Forms of Rational Expectations Models</td><td class="sm">Routledge, 2013</td><td>Bahasa Inggris</td><td class="sm">6 sitasi (OpenAlex)</td></tr>
+<tr><td>Stephan Heblich</td><td>Innovation and Entrepreneurship</td><td class="sm">Edward Elgar Publishing, 2009</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Kanada, dengan minimal 5 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026 saat berafiliasi di Kanada.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5103950976" target="_blank" rel="noopener">Michael B. Devereux</a></td><td>University of British Columbia</td><td>Makro internasional, keuangan</td><td class="num">15</td><td class="num">3</td><td class="sm">J. International Economics (6), J. Monetary Economics (4), Review of Economic Studies (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5071189324" target="_blank" rel="noopener">Abel Brodeur</a></td><td>University of Ottawa</td><td>Metascience, tenaga kerja</td><td class="num">14</td><td class="num">3</td><td class="sm">American Economic Review (3), Economic Journal (3), Review of Economics and Statistics (3)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5081621756" target="_blank" rel="noopener">Diego Restuccia</a></td><td>University of Toronto</td><td>Makro pembangunan, produktivitas pertanian</td><td class="num">12</td><td class="num">4</td><td class="sm">AEJ Macroeconomics (5), American Economic Review (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5110016649" target="_blank" rel="noopener">Loren Brandt</a></td><td>University of Toronto</td><td>Ekonomi China, perdagangan</td><td class="num">11</td><td class="num">4</td><td class="sm">J. International Economics (3), Review of Economics and Statistics (2), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a="2"><td><a href="https://openalex.org/authors/A5014426024" target="_blank" rel="noopener">Gautam Gowrisankaran</a><sup class="u">*</sup></td><td>HEC Montréal (juga Columbia)</td><td>IO pasar rumah sakit</td><td class="num">6</td><td class="num">6</td><td class="sm">American Economic Review (2), J. Political Economy (2), Econometrica (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5091125213" target="_blank" rel="noopener">Raffaele Saggio</a></td><td>University of British Columbia</td><td>Pasar tenaga kerja</td><td class="num">8</td><td class="num">5</td><td class="sm">Econometrica (2), J. Econometrics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5113495291" target="_blank" rel="noopener">Paul Beaudry</a></td><td>University of British Columbia</td><td>Pasar tenaga kerja</td><td class="num">9</td><td class="num">4</td><td class="sm">American Economic Review (3), AEJ Macroeconomics (2), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5026436988" target="_blank" rel="noopener">Robert Clark</a></td><td>Queen&#x27;s University</td><td>Organisasi industri, persaingan</td><td class="num">7</td><td class="num">5</td><td class="sm">J. Political Economy (2), American Economic Review (2), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5103262546" target="_blank" rel="noopener">Lars Holger Ehlers</a></td><td>Université de Montréal</td><td>Desain pasar, voting</td><td class="num">11</td><td class="num">3</td><td class="sm">J. Economic Theory (5), AEJ Microeconomics (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5040910498" target="_blank" rel="noopener">Yao Luo</a></td><td>University of Toronto</td><td>Ekonometrika</td><td class="num">13</td><td class="num">2</td><td class="sm">J. Econometrics (7), RAND J. Economics (3), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5009519748" target="_blank" rel="noopener">Jason J. Allen</a></td><td>Bank of Canada</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">5</td><td class="sm">J. Political Economy (2), American Economic Review (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5039946949" target="_blank" rel="noopener">Christian Gouriéroux</a><sup class="u">*</sup></td><td>University of Toronto (juga CREST)</td><td>Ekonometrika</td><td class="num">12</td><td class="num">2</td><td class="sm">J. Econometrics (10), Review of Economic Studies (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5062657860" target="_blank" rel="noopener">Tasso Adamopoulos</a></td><td>York University</td><td>Makro pembangunan, produktivitas pertanian</td><td class="num">6</td><td class="num">4</td><td class="sm">AEJ Macroeconomics (2), American Economic Review (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5075655423" target="_blank" rel="noopener">Yoram Halevy</a></td><td>University of Toronto</td><td>Ekonomi perilaku, keputusan</td><td class="num">6</td><td class="num">4</td><td class="sm">Econometrica (2), J. Political Economy (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5076620159" target="_blank" rel="noopener">Nathan Nunn</a></td><td>University of British Columbia</td><td>Budaya dan ekonomi</td><td class="num">5</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), J. Political Economy (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5005983059" target="_blank" rel="noopener">Stephan Heblich</a></td><td>University of Toronto</td><td>Ekonomi spasial, perkotaan</td><td class="num">5</td><td class="num">4</td><td class="sm">Quarterly J. Economics (1), Economic Journal (1), J. Political Economy (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5033775028" target="_blank" rel="noopener">Nicolas Vincent</a></td><td>HEC Montréal</td><td>Kebijakan moneter</td><td class="num">5</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), Quarterly J. Economics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5038201139" target="_blank" rel="noopener">Lance Lochner</a></td><td>Western University</td><td>Mobilitas antargenerasi</td><td class="num">7</td><td class="num">3</td><td class="sm">J. Political Economy (2), J. Labor Economics (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5108700935" target="_blank" rel="noopener">Colin Stewart</a></td><td>University of Toronto</td><td>Ekonomi perilaku, keputusan</td><td class="num">7</td><td class="num">3</td><td class="sm">Econometrica (2), Economic Journal (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5032114320" target="_blank" rel="noopener">Arthur John Robson</a></td><td>Simon Fraser University</td><td>Ekonomi perilaku, keputusan</td><td class="num">7</td><td class="num">3</td><td class="sm">American Economic Review (3), J. Economic Theory (2), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5102004026" target="_blank" rel="noopener">Fabian Lange</a></td><td>McGill University</td><td>Pasar tenaga kerja</td><td class="num">6</td><td class="num">3</td><td class="sm">J. Labor Economics (2), American Economic Review (2), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5047506701" target="_blank" rel="noopener">Kory Kroft</a></td><td>University of Toronto</td><td>Pasar tenaga kerja</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Labor Economics (3), AEJ Economic Policy (2), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5068161952" target="_blank" rel="noopener">Ronald Wolthoff</a></td><td>University of Toronto</td><td>Teori ekonomi</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Economic Theory (4), Review of Economic Studies (2), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5008589271" target="_blank" rel="noopener">Decio Coviello</a></td><td>HEC Montréal</td><td>Teori lelang</td><td class="num">8</td><td class="num">2</td><td class="sm">J. the European Economic Association (2), AEJ Economic Policy (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5103019965" target="_blank" rel="noopener">Joseph B. Steinberg</a></td><td>University of Toronto</td><td>Perdagangan internasional</td><td class="num">8</td><td class="num">2</td><td class="sm">J. International Economics (4), J. Political Economy (2), J. Monetary Economics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5023556540" target="_blank" rel="noopener">Keith Head</a></td><td>University of British Columbia</td><td>Perdagangan, model gravitasi</td><td class="num">8</td><td class="num">2</td><td class="sm">American Economic Review (2), Review of Economics and Statistics (2), J. International Economics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5113704567" target="_blank" rel="noopener">Jiaying Gu</a></td><td>University of Toronto</td><td>Ekonometrika</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Econometrics (6), Econometrica (1), Review of Economic Studies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5063742954" target="_blank" rel="noopener">Kristian Behrens</a></td><td>Université du Québec à Montréal</td><td>Ekonomi spasial, perkotaan</td><td class="num">7</td><td class="num">2</td><td class="sm">Review of Economics and Statistics (3), J. Political Economy (1), Economic Journal (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5022557271" target="_blank" rel="noopener">Benjamin Sand</a></td><td>York University</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">3</td><td class="sm">J. Labor Economics (2), American Economic Review (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5040258786" target="_blank" rel="noopener">Nikolai Cook</a></td><td>Wilfrid Laurier University</td><td>Ekonometrika kausal</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), Economic Journal (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5064180407" target="_blank" rel="noopener">Serdar Ozkan</a></td><td>University of Toronto</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">3</td><td class="sm">Econometrica (2), American Economic Review (1), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5007068242" target="_blank" rel="noopener">Giovanni Gallipoli</a></td><td>University of British Columbia</td><td>Pasar tenaga kerja</td><td class="num">7</td><td class="num">2</td><td class="sm">J. Monetary Economics (2), J. Labor Economics (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5080462259" target="_blank" rel="noopener">Xianwen Shi</a></td><td>University of Toronto</td><td>Teori lelang</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), Review of Economic Studies (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5034886558" target="_blank" rel="noopener">Gueorgui Kambourov</a></td><td>University of Toronto</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Quarterly J. Economics (1), AEJ Macroeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="3"><td><a href="https://openalex.org/authors/A5056031793" target="_blank" rel="noopener">Eduardo Souza-Rodrigues</a></td><td>University of Toronto</td><td>Model struktural deforestasi</td><td class="num">5</td><td class="num">3</td><td class="sm">Review of Economic Studies (3), J. Econometrics (1), Review of Economics and Statistics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5078787912" target="_blank" rel="noopener">Francesco Amodio</a></td><td>McGill University</td><td>Perdagangan internasional</td><td class="num">7</td><td class="num">2</td><td class="sm">J. the European Economic Association (2), American Economic Review (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5078987590" target="_blank" rel="noopener">Ignatius J. Horstmann</a></td><td>University of Toronto</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (2), AEJ Macroeconomics (1), J. Political Economy (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5008243238" target="_blank" rel="noopener">Samuel Norris</a></td><td>University of British Columbia</td><td>Ekonomi kriminal</td><td class="num">5</td><td class="num">3</td><td class="sm">American Economic Review (1), Review of Economics and Statistics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5063518889" target="_blank" rel="noopener">Marcin Pęski</a></td><td>University of Toronto</td><td>Desain pasar, voting</td><td class="num">5</td><td class="num">3</td><td class="sm">Econometrica (2), J. Economic Theory (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="2"><td><a href="https://openalex.org/authors/A5085886375" target="_blank" rel="noopener">Pierre‐Carl Michaud</a></td><td>HEC Montréal</td><td>Penuaan, kesehatan, pensiun</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Political Economy (2), AEJ Economic Policy (1), J. the European Economic Association (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5003411742" target="_blank" rel="noopener">Jack Favilukis</a></td><td>University of British Columbia</td><td>Pasar perumahan</td><td class="num">4</td><td class="num">3</td><td class="sm">J. Political Economy (1), American Economic Review (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5023301737" target="_blank" rel="noopener">Julien Martin</a></td><td>Université du Québec à Montréal</td><td>Perdagangan internasional</td><td class="num">10</td><td class="num">0</td><td class="sm">J. International Economics (5), Review of Economics and Statistics (3), J. the European Economic Association (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5002274144" target="_blank" rel="noopener">Patrick François</a></td><td>University of British Columbia</td><td>Ekonomi politik</td><td class="num">4</td><td class="num">3</td><td class="sm">Econometrica (2), American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5101581008" target="_blank" rel="noopener">Murat Alp Celik</a></td><td>University of Toronto</td><td>Makro-moneter</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Monetary Economics (3), AEJ Macroeconomics (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5012613215" target="_blank" rel="noopener">Todd R. Stinebrickner</a></td><td>Western University</td><td>Pendidikan tinggi</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Labor Economics (2), Review of Economics and Statistics (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5086085902" target="_blank" rel="noopener">Ayumu Ken Kikkawa</a></td><td>University of British Columbia</td><td>Jaringan produksi, perdagangan</td><td class="num">6</td><td class="num">2</td><td class="sm">J. International Economics (3), Review of Economic Studies (1), J. the European Economic Association (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5089060443" target="_blank" rel="noopener">Oleksiy Kryvtsov</a></td><td>Bank of Canada</td><td>Makro-moneter</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Monetary Economics (5), Review of Economic Studies (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5070390900" target="_blank" rel="noopener">Stefan Staubli</a></td><td>University of Calgary</td><td>Pensiun, disabilitas</td><td class="num">8</td><td class="num">1</td><td class="sm">AEJ Economic Policy (3), J. Public Economics (3), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5055285782" target="_blank" rel="noopener">Krishna Pendakur</a></td><td>Simon Fraser University</td><td>Ketimpangan pendapatan</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Political Economy (2), Economic Journal (2), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="2"><td><a href="https://openalex.org/authors/A5004905714" target="_blank" rel="noopener">Hitoshi Shigeoka</a><sup class="u">*</sup></td><td>Simon Fraser University (juga Univ. Tokyo)</td><td>Ekonomi kesehatan</td><td class="num">7</td><td class="num">1</td><td class="sm">AEJ Applied Economics (3), American Economic Review (1), Economic Journal (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5068546680" target="_blank" rel="noopener">Siwan Anderson</a></td><td>University of British Columbia</td><td>Pembangunan, gender</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (2), J. Development Economics (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5010606141" target="_blank" rel="noopener">Daniel Trefler</a></td><td>University of Toronto</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">2</td><td class="sm">J. International Economics (2), Quarterly J. Economics (1), Economic Journal (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a="1"><td><a href="https://openalex.org/authors/A5019066591" target="_blank" rel="noopener">Matteo Cacciatore</a></td><td>HEC Montréal</td><td>Perdagangan internasional</td><td class="num">9</td><td class="num">0</td><td class="sm">J. International Economics (5), Review of Economics and Statistics (2), AEJ Macroeconomics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5055137491" target="_blank" rel="noopener">Guillermo Marshall</a></td><td>University of British Columbia</td><td>Organisasi industri, persaingan</td><td class="num">5</td><td class="num">2</td><td class="sm">RAND J. Economics (2), American Economic Review (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="ca" data-a=""><td><a href="https://openalex.org/authors/A5029981951" target="_blank" rel="noopener">Jean-William P. Laliberté</a></td><td>University of Calgary</td><td>Ekonomi pendidikan</td><td class="num">7</td><td class="num">1</td><td class="sm">AEJ Economic Policy (2), AEJ Applied Economics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Kanada.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Head, Kikkawa (UBC), Trefler, Heblich, Steinberg (Toronto), Behrens dan Martin (UQAM). Area 2: Gowrisankaran, Michaud, Shigeoka. Area 3: Souza-Rodrigues (Toronto).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: pendanaan S3 internasional, akses data kesehatan provinsi, rute ekspor komoditas.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
