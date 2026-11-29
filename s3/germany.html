@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Jerman</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.de{color:var(--de)}:root{--de:#9a6b00}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--de:#e0b25c}}:root[data-theme="dark"]{--de:#e0b25c}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Jerman</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Jerman dibanding departemen IE konvensional, apa bidang fokusnya, kampus mana yang kuat, siapa ekonomnya, dan buku mereka mana yang ada dalam bahasa Inggris?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Jerman sudah menjadi bagian dari arus utama</strong> sejak program doktoral terstruktur ala AS dibangun pada 1990–2000-an (Bonn, Mannheim, München, Köln, Frankfurt, Berlin). Kekhasannya ada di kelembagaan:</p>
+    <ul class="clean">
+      <li><strong>Lembaga riset di luar kampus sangat besar.</strong> Institut Leibniz (ifo München, DIW Berlin, ZEW Mannheim, IfW Kiel, RWI Essen, IWH Halle), Max Planck Institute, IAB (lembaga riset ketenagakerjaan), Bundesbank, dan Bank Sentral Eropa di Frankfurt.</li>
+      <li><strong>Jaringan peneliti</strong> CESifo dan IZA menjadi afiliasi tambahan bagi ribuan ekonom (mirip NBER di AS), jadi tidak dihitung sebagai kampus.</li>
+      <li><strong>Tradisi sendiri.</strong> Ordoliberalisme (Mazhab Freiburg) dan "ekonomi pasar sosial" masih mewarnai debat kebijakan. Jenjang profesor dulu mensyaratkan <em>Habilitation</em>; kini makin banyak jalur tenure track.</li>
+      <li><strong>Data administratif kelas dunia</strong>: data pekerja–pemberi kerja dari IAB dan panel rumah tangga SOEP (sejak 1984).</li>
+    </ul>
+    <p>Dalam angka: 2.672 artikel di 20 jurnal top selama 2014–2026, 453 di Top 5 (17%). Bonn paling kuat di Top 5 di antara kampus.</p>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi di Jerman</th><th>Beda?</th></tr></thead><tbody>
+    <tr><td>Kurikulum inti</td><td>Graduate school terstruktur (Bonn BGSE, Mannheim CDSE, München MGSE, Köln, Frankfurt, Berlin BSE): 1–2 tahun kuliah inti berbahasa Inggris, lalu riset.</td><td>Tidak</td></tr>
+    <tr><td>Status mahasiswa S3</td><td>Banyak mahasiswa S3 dipekerjakan sebagai asisten riset bergaji (kontrak paruh waktu) atau dibiayai beasiswa DFG/DAAD. Kampus negeri tanpa biaya kuliah (kecuali beberapa negara bagian untuk non-UE)<sup class="u">*</sup>.</td><td>Ya</td></tr>
+    <tr><td>Jenjang akademik</td><td>Tradisi <em>Habilitation</em> (karya kedua setelah S3) untuk menjadi profesor, kini bersaing dengan profesor junior dan tenure track.</td><td>Ya</td></tr>
+    <tr><td>Lembaga riset</td><td>Institut Leibniz, Max Planck, IAB, Bundesbank, ECB. Banyak di antaranya juga memberi gelar bersama kampus.</td><td>Ya, dalam penekanan</td></tr>
+    <tr><td>Data</td><td>IAB (data ketenagakerjaan terhubung), SOEP (panel rumah tangga dan kesehatan), pusat data riset statistik federal dan negara bagian.</td><td>Ya</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Di mana transportasi, energi, dan keuangan hijau dikaji?</h2>
+  <div class="tbl"><table><thead><tr><th>Topik</th><th>Unit</th><th>Catatan</th></tr></thead><tbody>
+    <tr><td>Perdagangan, pengiriman laut</td><td>Kiel Institute for the World Economy (IfW Kiel)</td><td>Perdagangan dan rantai pasok; indikator perdagangan berbasis data kapal<sup class="u">*</sup></td></tr>
+    <tr><td>Logistik</td><td>Kühne Logistics University (Hamburg)<sup class="u">*</sup></td><td>Dekat pelabuhan Hamburg</td></tr>
+    <tr><td>Energi, iklim</td><td>ZEW, DIW, ifo, RWI; Potsdam Institute for Climate Impact Research; MCC Berlin (harga karbon)<sup class="u">*</sup></td><td>Area 3</td></tr>
+    <tr><td>Keuangan hijau</td><td>Frankfurt School of Finance &amp; Management<sup class="u">*</sup>; Bundesbank dan ECB</td><td>Area 3</td></tr>
+    <tr><td>Kesehatan</td><td>RWI Essen, kampus Hamburg dan Essen<sup class="u">*</sup></td><td>Area 2</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> IfW Kiel dan ekonom perdagangan di Düsseldorf (Suedekum) dan Konstanz (Findeisen); logistik di Hamburg.</p>
+    <p><strong>Area 2.</strong> RWI dan data SOEP; ekonomi kesehatan di Jerman kuat tetapi lebih banyak terbit di jurnal bidang, bukan 20 jurnal top.</p>
+    <p><strong>Area 3.</strong> Jerman sangat kuat di kebijakan iklim dan harga karbon (PIK, MCC, ZEW, DIW), dan Frankfurt adalah pusat bank sentral Eropa.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> graduate school Bonn, Mannheim, dan München setara program Eropa terbaik dan tanpa biaya kuliah. Beasiswa DAAD tersedia untuk mahasiswa Indonesia. Untuk Area 3, kombinasi kampus + institut Leibniz/PIK sangat menarik.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Jerman paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Jerman. Jumlahnya: Jerman 2.672 artikel (453 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Jerman %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:13.9;--c:var(--de)"></span>5.6</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:18.1;--c:var(--de)"></span>7.2</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:13.6;--c:var(--de)"></span>5.4</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:20.8;--c:var(--de)"></span>8.3</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:42.4;--c:var(--de)"></span>17.0</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:32.7;--c:var(--de)"></span>13.1</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:13.4;--c:var(--de)"></span>5.4</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:8.9;--c:var(--de)"></span>3.6</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.9;--c:var(--de)"></span>1.9</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong></p><ul class="clean">
+      <li><strong>Teori dan ekonomi eksperimental</strong> sangat kuat: Bonn (Moldovanu, Lauermann, Kőszegi, Falk) dan Köln (Sutter, Ockenfels, Roth). Warisan Reinhard Selten (Nobel 1994) di Bonn.</li>
+      <li><strong>Tenaga kerja dan publik</strong> kuat berkat data IAB dan SOEP; makro-moneter didorong oleh ECB dan Bundesbank.</li>
+      <li><strong>Ekonomi pembangunan relatif kecil.</strong></li></ul></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>University of Bonn</td><td class="num">215</td><td class="num">69</td><td class="num">9</td></tr>
+<tr><td>Ludwig-Maximilians-Universität München</td><td class="num">214</td><td class="num">48</td><td class="num">6</td></tr>
+<tr><td>University of Mannheim</td><td class="num">186</td><td class="num">45</td><td class="num">9</td></tr>
+<tr><td>European Central Bank</td><td class="num">169</td><td class="num">20</td><td class="num">3</td></tr>
+<tr><td>University of Cologne</td><td class="num">151</td><td class="num">34</td><td class="num">6</td></tr>
+<tr><td>Ifo Institute for Economic Research</td><td class="num">114</td><td class="num">21</td><td class="num">0</td></tr>
+<tr><td>Goethe University Frankfurt</td><td class="num">113</td><td class="num">22</td><td class="num">4</td></tr>
+<tr><td>Deutsche Bundesbank</td><td class="num">82</td><td class="num">9</td><td class="num">1</td></tr>
+<tr><td>German Institute for Economic Research</td><td class="num">80</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>Humboldt-Universität zu Berlin</td><td class="num">76</td><td class="num">11</td><td class="num">1</td></tr>
+<tr><td>Heidelberg University</td><td class="num">68</td><td class="num">4</td><td class="num">0</td></tr>
+<tr><td>Centre for European Economic Research</td><td class="num">60</td><td class="num">7</td><td class="num">1</td></tr>
+<tr><td>Heinrich Heine University Düsseldorf</td><td class="num">57</td><td class="num">9</td><td class="num">3</td></tr>
+<tr><td>Max Planck Institute for Behavioral Economics</td><td class="num">57</td><td class="num">13</td><td class="num">0</td></tr>
+<tr><td>Institut für Arbeitsmarkt und Berufsforschung</td><td class="num">55</td><td class="num">12</td><td class="num">1</td></tr>
+<tr><td>Kiel Institute for the World Economy</td><td class="num">50</td><td class="num">7</td><td class="num">2</td></tr>
+<tr><td>University of Göttingen</td><td class="num">46</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>University of Tübingen</td><td class="num">46</td><td class="num">6</td><td class="num">2</td></tr>
+<tr><td>University of Konstanz</td><td class="num">45</td><td class="num">8</td><td class="num">1</td></tr>
+<tr><td>Friedrich-Alexander-Universität Erlangen-Nürnberg</td><td class="num">42</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Frankfurt School of Finance &amp; Management</td><td class="num">36</td><td class="num">9</td><td class="num">1</td></tr>
+<tr><td>Universität Hamburg</td><td class="num">36</td><td class="num">6</td><td class="num">1</td></tr>
+<tr><td>TU Dortmund University</td><td class="num">35</td><td class="num">3</td><td class="num">0</td></tr>
+<tr><td>WZB Berlin Social Science Center</td><td class="num">34</td><td class="num">4</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Bonn, LMU München, Mannheim, Köln, dan Frankfurt adalah lima kutub utama. ECB, Bundesbank, ifo, DIW, dan ZEW muncul sebagai lembaga non-kampus yang produktif. CESifo dan IZA tidak dicantumkan karena berupa jaringan.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Ekonom Jerman di daftar umumnya menulis artikel berbahasa Inggris; buku populer mereka banyak yang hanya terbit dalam bahasa Jerman. Tiga baris pertama adalah buku terjemahan terkenal dari ekonom Jerman di luar daftar, sebagai konteks. Sisanya buku dari ekonom di daftar menurut katalog OpenAlex.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Hans-Werner Sinn (bukan di daftar)</td><td>The Green Paradox: A Supply-Side Approach to Global Warming</td><td class="sm">MIT Press, 2012</td><td>Terjemahan</td><td class="sm">Dari <em>Das grüne Paradoxon</em> (2008). Relevan untuk Area 3</td></tr>
+<tr><td>Hans-Werner Sinn (bukan di daftar)</td><td>Can Germany Be Saved? The Malaise of the World's First Welfare State</td><td class="sm">MIT Press, 2007</td><td>Terjemahan</td><td class="sm">Dari <em>Ist Deutschland noch zu retten?</em> (2003)</td></tr>
+<tr><td>Marcel Fratzscher (bukan di daftar)</td><td>The Germany Illusion: Between Economic Euphoria and Despair</td><td class="sm">Oxford UP, 2018</td><td>Terjemahan*</td><td class="sm">Dari <em>Die Deutschland-Illusion</em> (2014); presiden DIW</td></tr>
+<tr><td>Ludger Woessmann</td><td>The Knowledge Capital of Nations: Education and the Economics of Growth</td><td class="sm">The MIT Press, 2015</td><td>Bahasa Inggris</td><td class="sm">1097 sitasi (OpenAlex)</td></tr>
+<tr><td>Martin Peitz</td><td>Industrial Organization: Markets and Strategies</td><td class="sm">Cambridge University Press, 2015</td><td>Bahasa Inggris</td><td class="sm">515 sitasi (OpenAlex)</td></tr>
+<tr><td>Luc A. Laeven</td><td>Systemic Risk, Crises, and Macroprudential Regulation</td><td class="sm">The MIT Press, 2015</td><td>Bahasa Inggris</td><td class="sm">392 sitasi (OpenAlex)</td></tr>
+<tr><td>Ludger Woessmann</td><td>School Accountability, Autonomy and Choice Around the World</td><td class="sm">Edward Elgar Publishing, 2009</td><td>Bahasa Inggris</td><td class="sm">249 sitasi (OpenAlex)</td></tr>
+<tr><td>Martin Peitz</td><td>The Oxford handbook of the digital economy</td><td class="sm">Oxford University Press, 2012</td><td>Bahasa Inggris</td><td class="sm">235 sitasi (OpenAlex)</td></tr>
+<tr><td>Martin Peitz</td><td>The Economics of Platforms: Concepts and Strategy</td><td class="sm">Cambridge University Press, 2021</td><td>Bahasa Inggris</td><td class="sm">210 sitasi (OpenAlex)</td></tr>
+<tr><td>Axel Ockenfels</td><td>Global Carbon Pricing: The Path to Climate Cooperation</td><td class="sm">The MIT Press, 2017</td><td>Bahasa Inggris</td><td class="sm">149 sitasi (OpenAlex)</td></tr>
+<tr><td>Ludger Woessmann</td><td>Schooling and the Quality of Human Capital</td><td class="sm">Springer, 2002</td><td>Bahasa Inggris</td><td class="sm">138 sitasi (OpenAlex)</td></tr>
+<tr><td>Luc A. Laeven</td><td>Systemic Financial Crises: Containment and Resolution</td><td class="sm">Cambridge University Press, 2005</td><td>Bahasa Inggris</td><td class="sm">127 sitasi (OpenAlex)</td></tr>
+<tr><td>Martin Peitz</td><td>Regulation and Entry into Telecommunications Markets</td><td class="sm">Cambridge University Press, 2003</td><td>Bahasa Inggris</td><td class="sm">96 sitasi (OpenAlex)</td></tr>
+<tr><td>Martin Peitz</td><td>Digital Piracy: Theory</td><td class="sm">Oxford University Press, 2010</td><td>Bahasa Inggris</td><td class="sm">64 sitasi (OpenAlex)</td></tr>
+<tr><td>Ludger Woessmann</td><td>Schools and the Equal Opportunity Problem</td><td class="sm">The MIT Press, 2007</td><td>Bahasa Inggris</td><td class="sm">52 sitasi (OpenAlex)</td></tr>
+<tr><td>Uwe Sunde</td><td>The Routledge Handbook of the Economics of Ageing</td><td class="sm">Routledge, 2023</td><td>Bahasa Inggris</td><td class="sm">39 sitasi (OpenAlex)</td></tr>
+<tr><td>Ludger Woessmann</td><td>Public Opinion and the Political Economy of Education Policy around the World</td><td class="sm">The MIT Press, 2021</td><td>Bahasa Inggris</td><td class="sm">32 sitasi (OpenAlex)</td></tr>
+<tr><td>Benny Moldovanu</td><td>Dynamic Allocation and Pricing: A Mechanism Design Approach</td><td class="sm">The MIT Press, 2014</td><td>Bahasa Inggris</td><td class="sm">30 sitasi (OpenAlex)</td></tr>
+<tr><td>Ludger Woessmann</td><td>Industrial Policy for National Champions</td><td class="sm">The MIT Press, 2011</td><td>Bahasa Inggris</td><td class="sm">20 sitasi (OpenAlex)</td></tr>
+<tr><td>Uwe Sunde</td><td>Demographic Change and Long-Run Development</td><td class="sm">The MIT Press, 2017</td><td>Bahasa Inggris</td><td class="sm">11 sitasi (OpenAlex)</td></tr>
+<tr><td>Benny Moldovanu</td><td>Understanding Strategic Interaction: Essays in Honor of Reinhard Selten</td><td class="sm">Springer, 1997</td><td>Bahasa Inggris</td><td class="sm">11 sitasi (OpenAlex)</td></tr>
+<tr><td>Michael Kosfeld</td><td>Investors and Exploiters in Ecology and Economics: Principles and Applications</td><td class="sm">The MIT Press, 2017</td><td>Bahasa Inggris</td><td class="sm">8 sitasi (OpenAlex)</td></tr>
+<tr><td>Luc A. Laeven</td><td>Shadow Banking Within and Across National Borders</td><td class="sm">World Scientific Studies in International Economics, 2014</td><td>Bahasa Inggris</td><td class="sm">6 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note"><sup class="u">*</sup> Status terjemahan disimpulkan dari edisi bahasa Jerman. Baris otomatis diambil dari katalog buku OpenAlex (penerbit universitas dan penerbit besar), diurutkan dari sitasi.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Jerman, dengan minimal 5 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026 saat berafiliasi di Jerman. Peneliti yang hanya berafiliasi lewat jaringan CESifo/IZA atau sebagai fellow ifo tetapi berbasis di luar Jerman (mis. Gordon Dahl, Guido Tabellini) tidak dimasukkan.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5043293841" target="_blank" rel="noopener">Christopher Roth</a></td><td>University of Cologne</td><td>Ekspektasi, ekonomi perilaku makro</td><td class="num">21</td><td class="num">6</td><td class="sm">Review of Economics and Statistics (4), J. Public Economics (4), Quarterly J. Economics (3)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5084716352" target="_blank" rel="noopener">Armin Falk</a></td><td>University of Bonn</td><td>Ekonomi eksperimental</td><td class="num">16</td><td class="num">5</td><td class="sm">Economic Journal (4), J. Public Economics (3), Review of Economics and Statistics (3)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5074367035" target="_blank" rel="noopener">Benny Moldovanu</a></td><td>University of Bonn</td><td>Desain pasar, voting</td><td class="num">12</td><td class="num">7</td><td class="sm">J. Economic Theory (4), American Economic Review (3), Review of Economic Studies (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5038960714" target="_blank" rel="noopener">Matthias Sutter</a></td><td>University of Cologne</td><td>Ekonomi eksperimental</td><td class="num">18</td><td class="num">4</td><td class="sm">J. Public Economics (6), Economic Journal (4), Review of Economics and Statistics (4)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5073446068" target="_blank" rel="noopener">Moritz Schularick</a></td><td>Kiel Institute for the World Economy (presiden)</td><td>Sejarah makro-keuangan</td><td class="num">13</td><td class="num">6</td><td class="sm">J. International Economics (3), Quarterly J. Economics (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5083903956" target="_blank" rel="noopener">Stephan Lauermann</a></td><td>University of Bonn</td><td>Teori lelang</td><td class="num">8</td><td class="num">8</td><td class="sm">Econometrica (3), Review of Economic Studies (3), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5029341996" target="_blank" rel="noopener">Andreas Peichl</a></td><td>Ludwig-Maximilians-Universität München</td><td>Ekonomi fiskal</td><td class="num">12</td><td class="num">4</td><td class="sm">J. Public Economics (5), American Economic Review (2), J. Monetary Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5021899039" target="_blank" rel="noopener">Roland Strausz</a></td><td>Humboldt-Universität zu Berlin</td><td>Teori lelang</td><td class="num">10</td><td class="num">5</td><td class="sm">Review of Economic Studies (3), RAND J. Economics (3), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5043560956" target="_blank" rel="noopener">Felix Bierbrauer</a></td><td>University of Cologne</td><td>Ekonomi fiskal</td><td class="num">10</td><td class="num">5</td><td class="sm">American Economic Review (2), J. Economic Theory (2), J. Public Economics (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5021689391" target="_blank" rel="noopener">Uwe Sunde</a></td><td>Ludwig-Maximilians-Universität München</td><td>Pertumbuhan, produktivitas</td><td class="num">13</td><td class="num">3</td><td class="sm">Economic Journal (5), J. Development Economics (2), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5061039550" target="_blank" rel="noopener">Davide Cantoni</a></td><td>Ludwig-Maximilians-Universität München</td><td>Sejarah ekonomi</td><td class="num">9</td><td class="num">5</td><td class="sm">Quarterly J. Economics (3), J. the European Economic Association (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5102920156" target="_blank" rel="noopener">Gernot J. Müller</a></td><td>University of Tübingen</td><td>Kebijakan moneter</td><td class="num">14</td><td class="num">2</td><td class="sm">J. Monetary Economics (4), J. International Economics (3), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5102975433" target="_blank" rel="noopener">Christian Bayer</a></td><td>University of Bonn</td><td>Kebijakan moneter</td><td class="num">10</td><td class="num">4</td><td class="sm">J. Monetary Economics (4), American Economic Review (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5030485731" target="_blank" rel="noopener">Volker Nocke</a></td><td>University of Mannheim</td><td>Organisasi industri, persaingan</td><td class="num">9</td><td class="num">4</td><td class="sm">J. Political Economy (3), J. Economic Theory (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5023550046" target="_blank" rel="noopener">Francesc Dilmé</a></td><td>University of Bonn</td><td>Teori permainan</td><td class="num">9</td><td class="num">4</td><td class="sm">J. Economic Theory (3), Review of Economic Studies (2), Econometrica (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5069371862" target="_blank" rel="noopener">Moritz Kuhn</a><sup class="u">*</sup></td><td>University of Mannheim</td><td>Pasar tenaga kerja</td><td class="num">8</td><td class="num">4</td><td class="sm">J. Political Economy (1), Quarterly J. Economics (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5027216614" target="_blank" rel="noopener">Benjamin Born</a></td><td>Frankfurt School of Finance &amp; Management</td><td>Kebijakan moneter</td><td class="num">10</td><td class="num">3</td><td class="sm">J. Monetary Economics (3), Economic Journal (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5060997583" target="_blank" rel="noopener">Christoph Trebesch</a></td><td>Kiel Institute for the World Economy</td><td>Makro internasional, keuangan</td><td class="num">10</td><td class="num">3</td><td class="sm">J. International Economics (4), American Economic Review (2), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5079097133" target="_blank" rel="noopener">Ralph Luetticke</a></td><td>University of Tübingen</td><td>Teori makro</td><td class="num">7</td><td class="num">4</td><td class="sm">American Economic Review (2), J. Monetary Economics (2), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5022195954" target="_blank" rel="noopener">Paul Heidhues</a></td><td>Heinrich Heine University Düsseldorf</td><td>Organisasi industri, persaingan</td><td class="num">7</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), Econometrica (1), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5013173265" target="_blank" rel="noopener">Ludger Woessmann</a></td><td>LMU München / ifo Institute</td><td>Ekonomi pendidikan</td><td class="num">12</td><td class="num">1</td><td class="sm">J. Public Economics (4), Economic Journal (3), J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5009244859" target="_blank" rel="noopener">Nicola Fuchs‐Schündeln</a></td><td>Goethe University Frankfurt</td><td>Ekonomi keluarga, gender</td><td class="num">8</td><td class="num">3</td><td class="sm">American Economic Review (2), J. Monetary Economics (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5027785897" target="_blank" rel="noopener">Dimitris Georgarakos</a></td><td>European Central Bank</td><td>Tabungan, pensiun</td><td class="num">10</td><td class="num">2</td><td class="sm">J. the European Economic Association (2), J. Monetary Economics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5012755577" target="_blank" rel="noopener">Luc A. Laeven</a></td><td>European Central Bank</td><td>Perbankan</td><td class="num">8</td><td class="num">3</td><td class="sm">J. Monetary Economics (2), J. the European Economic Association (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5063288880" target="_blank" rel="noopener">Johannes Wohlfart</a></td><td>University of Cologne</td><td>Kebijakan moneter</td><td class="num">8</td><td class="num">3</td><td class="sm">Quarterly J. Economics (2), J. Public Economics (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5042157664" target="_blank" rel="noopener">Michèle Tertilt</a></td><td>University of Mannheim</td><td>Perbankan</td><td class="num">6</td><td class="num">4</td><td class="sm">Review of Economic Studies (2), American Economic Review (2), J. the European Economic Association (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a="1"><td><a href="https://openalex.org/authors/A5021296920" target="_blank" rel="noopener">Sebastian Findeisen</a><sup class="u">*</sup></td><td>University of Konstanz</td><td>Perdagangan internasional</td><td class="num">9</td><td class="num">2</td><td class="sm">J. the European Economic Association (3), J. Public Economics (3), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="de" data-a="1"><td><a href="https://openalex.org/authors/A5041415653" target="_blank" rel="noopener">Jens Suedekum</a></td><td>Heinrich Heine University Düsseldorf</td><td>Perdagangan internasional</td><td class="num">9</td><td class="num">2</td><td class="sm">J. the European Economic Association (3), J. International Economics (2), American Economic Review (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5081460742" target="_blank" rel="noopener">Joachim Winter</a></td><td>Ludwig-Maximilians-Universität München</td><td>Ekonomi perilaku, keputusan</td><td class="num">9</td><td class="num">2</td><td class="sm">J. Public Economics (2), Economic Journal (2), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5102843994" target="_blank" rel="noopener">Klaus Adam</a></td><td>University of Mannheim</td><td>Kebijakan moneter</td><td class="num">9</td><td class="num">2</td><td class="sm">J. Monetary Economics (3), American Economic Review (2), AEJ Macroeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5043467778" target="_blank" rel="noopener">Axel Ockenfels</a></td><td>University of Cologne</td><td>Ekonomi eksperimental</td><td class="num">9</td><td class="num">2</td><td class="sm">Economic Journal (3), American Economic Review (2), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5042060839" target="_blank" rel="noopener">Hannah Schildberg-Hörisch</a></td><td>Heinrich Heine University Düsseldorf</td><td>Ekonomi eksperimental</td><td class="num">8</td><td class="num">2</td><td class="sm">J. Public Economics (3), J. Political Economy (2), Economic Journal (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5080912690" target="_blank" rel="noopener">Guido Friebel</a></td><td>Goethe University Frankfurt</td><td>Ekonomi eksperimental</td><td class="num">8</td><td class="num">2</td><td class="sm">AEJ Microeconomics (2), American Economic Review (1), J. International Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5083033987" target="_blank" rel="noopener">Jörg Heining</a></td><td>Institut für Arbeitsmarkt und Berufsforschung</td><td>Pasar tenaga kerja</td><td class="num">4</td><td class="num">4</td><td class="sm">Quarterly J. Economics (3), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5049939635" target="_blank" rel="noopener">Leo Kaas</a></td><td>Goethe University Frankfurt</td><td>Pasar tenaga kerja</td><td class="num">8</td><td class="num">2</td><td class="sm">J. the European Economic Association (2), J. Economic Theory (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5011798182" target="_blank" rel="noopener">Philipp Ager</a></td><td>University of Mannheim</td><td>Sejarah ekonomi</td><td class="num">6</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), American Economic Review (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5060005698" target="_blank" rel="noopener">Joachim Freyberger</a></td><td>University of Bonn</td><td>Teori lelang</td><td class="num">4</td><td class="num">4</td><td class="sm">Econometrica (3), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5032383469" target="_blank" rel="noopener">Uta Schönberg</a><sup class="u">*</sup></td><td>IAB (juga University College London)</td><td>Pasar tenaga kerja</td><td class="num">5</td><td class="num">3</td><td class="sm">Quarterly J. Economics (1), Review of Economic Studies (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5088870576" target="_blank" rel="noopener">Arthur Seibold</a></td><td>University of Mannheim</td><td>Pensiun, disabilitas</td><td class="num">5</td><td class="num">3</td><td class="sm">Econometrica (2), American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5053840182" target="_blank" rel="noopener">Michael Kosfeld</a></td><td>Goethe University Frankfurt</td><td>Ekonomi eksperimental</td><td class="num">7</td><td class="num">2</td><td class="sm">Economic Journal (3), AEJ Microeconomics (2), American Economic Review (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5068852031" target="_blank" rel="noopener">Daniel Krähmer</a></td><td>University of Bonn</td><td>Teori lelang</td><td class="num">9</td><td class="num">1</td><td class="sm">J. Economic Theory (4), RAND J. Economics (2), AEJ Microeconomics (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5027585700" target="_blank" rel="noopener">Thomas Tröger</a></td><td>University of Mannheim</td><td>Desain pasar, voting</td><td class="num">5</td><td class="num">3</td><td class="sm">Econometrica (2), J. Economic Theory (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5042423477" target="_blank" rel="noopener">Sebastian Siegloch</a><sup class="u">*</sup></td><td>Centre for European Economic Research</td><td>Pajak perusahaan, ekonomi publik</td><td class="num">6</td><td class="num">2</td><td class="sm">AEJ Economic Policy (2), American Economic Review (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5062502752" target="_blank" rel="noopener">Helmut Rainer</a></td><td>Ludwig-Maximilians-Universität München</td><td>Ekonomi keluarga, gender</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Public Economics (2), Economic Journal (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5101618437" target="_blank" rel="noopener">Florian Zimmermann</a><sup class="u">*</sup></td><td>Ludwig-Maximilians-Universität München</td><td>Ekonomi perilaku, keputusan</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (1), Quarterly J. Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a="3"><td><a href="https://openalex.org/authors/A5017840568" target="_blank" rel="noopener">Peter Andre</a></td><td>SAFE / Goethe University Frankfurt</td><td>Kebijakan moneter</td><td class="num">4</td><td class="num">3</td><td class="sm">Review of Economic Studies (2), Review of Economics and Statistics (1), Quarterly J. Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5045601387" target="_blank" rel="noopener">Martin Spindler</a></td><td>Universität Hamburg</td><td>Ekonometrika</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Econometrics (4), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5065462633" target="_blank" rel="noopener">Nicolas Schutz</a></td><td>University of Mannheim</td><td>Organisasi industri, persaingan</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Economic Theory (2), Econometrica (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5088707502" target="_blank" rel="noopener">Botond Kőszegi</a></td><td>University of Bonn</td><td>Ekonomi perilaku, keputusan</td><td class="num">4</td><td class="num">3</td><td class="sm">Econometrica (1), Quarterly J. Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5030046393" target="_blank" rel="noopener">Martin Peitz</a></td><td>University of Mannheim</td><td>Platform digital</td><td class="num">8</td><td class="num">1</td><td class="sm">RAND J. Economics (3), AEJ Microeconomics (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5068879934" target="_blank" rel="noopener">Sarah Auster</a></td><td>University of Bonn</td><td>Teori ekonomi</td><td class="num">6</td><td class="num">2</td><td class="sm">J. Economic Theory (3), American Economic Review (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5064228228" target="_blank" rel="noopener">Georgi Kocharkov</a></td><td>Deutsche Bundesbank</td><td>Ketimpangan pendapatan</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (1), AEJ Macroeconomics (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5014170591" target="_blank" rel="noopener">Fabian Kosse</a></td><td>University of Würzburg</td><td>Ekonomi eksperimental</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Political Economy (2), Economic Journal (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5056612876" target="_blank" rel="noopener">Geoff Kenny</a></td><td>European Central Bank</td><td>Ekonomi perilaku, keputusan</td><td class="num">5</td><td class="num">2</td><td class="sm">J. Monetary Economics (2), American Economic Review (1), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="de" data-a=""><td><a href="https://openalex.org/authors/A5087010409" target="_blank" rel="noopener">Matthias Heinz</a></td><td>University of Cologne</td><td>Ekonomi eksperimental</td><td class="num">5</td><td class="num">2</td><td class="sm">Economic Journal (2), American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Jerman.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Suedekum (Düsseldorf), Findeisen (Konstanz), Schularick dan Trebesch (IfW Kiel). Area 3: Peter Andre (SAFE Frankfurt, sikap terhadap iklim) dan Ockenfels (Köln, penulis bersama <em>Global Carbon Pricing</em>). Untuk model makro struktural: Bayer (Bonn), Luetticke dan Müller (Tübingen), Kuhn (Mannheim).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: biaya kuliah per negara bagian, indikator perdagangan IfW, Kühne Logistics University, pusat iklim dan keuangan hijau, RWI untuk kesehatan.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
