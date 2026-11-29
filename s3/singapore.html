@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Singapura</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.sg{color:var(--sg)}:root{--sg:#b0413e;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--sg:#e5847c;}}:root[data-theme="dark"]{--sg:#e5847c;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Singapura</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Singapura dibanding departemen IE konvensional, apa bidang fokusnya, kampus mana yang kuat, siapa ekonomnya, dan buku apa yang mereka tulis dalam bahasa Inggris?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Singapura menjalankan dept IE model AS dengan dana besar.</strong> NUS dan SMU merekrut di pasar kerja internasional, mengajar dalam bahasa Inggris, dan menerbitkan di jurnal top setara dept AS menengah-atas. Kekhasannya:</p>
+    <ul class="clean">
+      <li><strong>Kecil tetapi terfokus</strong>: 529 artikel di 20 jurnal top selama 2014–2026 (87 di Top 5); NUS menyumbang lebih dari separuh.</li>
+      <li><strong>Kekuatan khas</strong>: ekonometrika (SMU, Peter Phillips), teori (NUS), ekonomi perilaku dan eksperimental (NUS), keuangan rumah tangga dan properti (NUS, Sumit Agarwal), platform digital (Julian Wright).</li>
+      <li><strong>Laboratorium kebijakan</strong>: sistem tabungan wajib (CPF), MediSave/MediShield untuk pembiayaan kesehatan, kuota mobil (COE) dan tarif jalan, perumahan publik HDB. Semuanya dijadikan bahan riset.</li>
+      <li><strong>Pusat maritim dan keuangan hijau Asia</strong>: pelabuhan transit utama dunia dan kebijakan keuangan hijau dari otoritas moneter (MAS)<sup class="u">*</sup>.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Apa yang berbeda dari dept IE konvensional</h2>
+  <div class="tbl"><table><thead><tr><th>Aspek</th><th>Kondisi di Singapura</th><th>Beda?</th></tr></thead><tbody>
+    <tr><td>Kurikulum inti</td><td>Standar AS; PhD 5 tahun dengan kuliah inti dan ujian kualifikasi; didanai beasiswa riset.</td><td>Tidak</td></tr>
+    <tr><td>Kampus</td><td>NUS (dept ekonomi, LKY School of Public Policy, Saw Swee Hock School of Public Health, Duke-NUS), SMU School of Economics, NTU, INSEAD Asia.</td><td>Tidak</td></tr>
+    <tr><td>Data</td><td>Data administratif pemerintah tersedia terbatas; banyak riset memakai data perusahaan dan bank (mis. transaksi kartu).</td><td>Sebagian</td></tr>
+    <tr><td>Topik khas</td><td>Perumahan publik, tabungan wajib, pembiayaan kesehatan, kemacetan dan kuota mobil, polusi asap lintas batas dari Indonesia.</td><td>Topik</td></tr>
+  </tbody></table></div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Pelabuhan transit Singapura; NUS dan NTU punya pusat studi maritim<sup class="u">*</sup>. Di jurnal top: Kwok Hao Lee (ekonomi perkotaan, transportasi), Yuan Mei dan Lin Ma (perdagangan dan ekonomi spasial, SMU).</p>
+    <p><strong>Area 2.</strong> Model pembiayaan kesehatan Singapura (MediSave, MediShield) sering dijadikan rujukan; Xuan Zhang (SMU) dan kelompok Duke-NUS.</p>
+    <p><strong>Area 3.</strong> Alberto Salvo dan Haoming Liu (NUS) meneliti polusi udara, termasuk asap kebakaran hutan di Indonesia. MAS mendorong keuangan hijau<sup class="u">*</sup>.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> NUS dan SMU termasuk pilihan paling realistis dan dekat untuk mahasiswa Indonesia yang ingin program model AS dalam bahasa Inggris, dengan banyak riset yang relevan untuk Indonesia.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Singapura paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Singapura. Jumlahnya: Singapura 529 artikel (87 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Singapura %</th></tr></thead><tbody>
+<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:54.3;--c:var(--sg)"></span>21.7</td></tr>
+<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:18.4;--c:var(--sg)"></span>7.4</td></tr>
+<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:25.0;--c:var(--sg)"></span>10.0</td></tr>
+<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:12.8;--c:var(--sg)"></span>5.1</td></tr>
+<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:41.1;--c:var(--sg)"></span>16.4</td></tr>
+<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:15.1;--c:var(--sg)"></span>6.0</td></tr>
+<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:7.6;--c:var(--sg)"></span>3.0</td></tr>
+<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:6.6;--c:var(--sg)"></span>2.6</td></tr>
+<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:10.4;--c:var(--sg)"></span>4.2</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> ekonometrika (SMU) dan teori (NUS) paling dominan, disusul ekonomi publik, tenaga kerja, dan perilaku. Proporsi Top 5 (16%) setara Jepang dan Australia.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 20 jurnal ekonomi top yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>National University of Singapore</td><td class="num">296</td><td class="num">57</td><td class="num">28</td></tr>
+<tr><td>Singapore Management University</td><td class="num">155</td><td class="num">15</td><td class="num">10</td></tr>
+<tr><td>Nanyang Technological University</td><td class="num">39</td><td class="num">2</td><td class="num">2</td></tr>
+<tr><td>INSEAD</td><td class="num">37</td><td class="num">13</td><td class="num">2</td></tr>
+<tr><td>ESSEC Business School</td><td class="num">16</td><td class="num">2</td><td class="num">0</td></tr>
+<tr><td>Risk Management Institute</td><td class="num">11</td><td class="num">1</td><td class="num">0</td></tr>
+<tr><td>Yale-NUS College</td><td class="num">9</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Sim Kee Boon Institute for Financial Economics</td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Institute of Real Estate and Urban Studies</td><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Singapore University of Technology and Design</td><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Duke-NUS Medical School</td><td class="num">2</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Agency for Science, Technology and Research</td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> NUS jauh di depan, SMU kedua dan sangat kuat di ekonometrika. NTU kecil di jurnal ekonomi top. INSEAD Asia muncul karena peneliti INSEAD bekerja di dua kampus.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Ekonom di Singapura menulis langsung dalam bahasa Inggris. Tabel memuat buku dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Philippe Aghion</td><td>The Power of Creative Destruction: Economic Upheaval and the Wealth of Nations</td><td class="sm">Harvard University Press, 2021</td><td>Bahasa Inggris</td><td class="sm">433 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>Growth, Inequality, and Globalization: Theory, History, and Policy</td><td class="sm">Cambridge University Press, 1999</td><td>Bahasa Inggris</td><td class="sm">118 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>Knowledge, Information, and Expectations in Modern Macroeconomics: In Honor of Edmund S. Phelps</td><td class="sm">Princeton University Press, 2003</td><td>Bahasa Inggris</td><td class="sm">86 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>Institutions and Economic Performance</td><td class="sm">Harvard University Press, 2008</td><td>Bahasa Inggris</td><td class="sm">76 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>The Impact of Incomplete Contracts on Economics</td><td class="sm">Oxford University Press, 2016</td><td>Bahasa Inggris</td><td class="sm">62 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>The New Economics of Technology Policy</td><td class="sm">Edward Elgar Publishing, 2009</td><td>Bahasa Inggris</td><td class="sm">60 sitasi (OpenAlex)</td></tr>
+<tr><td>Sumit Agarwal</td><td>Impact of COVID-19 on Asian Economies and Policy Responses</td><td class="sm">WORLD SCIENTIFIC, 2020</td><td>Bahasa Inggris</td><td class="sm">20 sitasi (OpenAlex)</td></tr>
+<tr><td>Sumit Agarwal, Wenlan Qian</td><td>Household Finance: A Functional Approach</td><td class="sm">Springer, 2020</td><td>Bahasa Inggris</td><td class="sm">13 sitasi (OpenAlex)</td></tr>
+<tr><td>Soo Hong Chew</td><td>From DNA to Social Cognition</td><td class="sm">Wiley, 2011</td><td>Bahasa Inggris</td><td class="sm">7 sitasi (OpenAlex)</td></tr>
+<tr><td>Philippe Aghion</td><td>Institutions, Innovation and Growth: Selected Economic Papers</td><td class="sm">Edward Elgar Publishing, 2003</td><td>Bahasa Inggris</td><td class="sm">7 sitasi (OpenAlex)</td></tr>
+<tr><td>Tien Foo Sing</td><td>Singapore&#x27;s Real Estate: 50 Years of Transformation</td><td class="sm">WORLD SCIENTIFIC, 2015</td><td>Bahasa Inggris</td><td class="sm">6 sitasi (OpenAlex)</td></tr>
+<tr><td>Sumit Agarwal</td><td>Household Credit Usage</td><td class="sm">Palgrave Macmillan US, 2007</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>John Kim-Ho Quah</td><td>The aggregate weak axiom in a financial economy through dominant substitution effects</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 2004</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Songfa Zhong, Soo Hong Chew</td><td>Modeling the Genetics of Social Cognition in the Laboratory</td><td class="sm">Oxford University Press, 2014</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Peter C.B. Phillips</td><td>Victorians at Home and Away</td><td class="sm">Routledge, 2016</td><td>Bahasa Inggris</td><td class="sm">2 sitasi (OpenAlex)</td></tr>
+<tr><td>Haoming Liu</td><td>Health and Education Reforms in Rural China</td><td class="sm">Routledge, 2019</td><td>Bahasa Inggris</td><td class="sm">1 sitasi (OpenAlex)</td></tr>
+<tr><td>Peter C.B. Phillips</td><td>In the Shadows of the Sun: Caribbean Development Alternatives and U.S. Policy</td><td class="sm">Routledge, 2019</td><td>Bahasa Inggris</td><td class="sm">1 sitasi (OpenAlex)</td></tr>
+<tr><td>John Kim-Ho Quah</td><td>A Nonparametric Analysis of the Cournot Model</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 2009</td><td>Bahasa Inggris</td><td class="sm">0 sitasi (OpenAlex)</td></tr>
+<tr><td>John Kim-Ho Quah</td><td>Emissions Trading with Profit-Neutral Permit Allocations</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 2012</td><td>Bahasa Inggris</td><td class="sm">0 sitasi (OpenAlex)</td></tr>
+<tr><td>John Kim-Ho Quah</td><td>The existence of equilibrium when excess demand obeys the weak axiom</td><td class="sm">Oxford University Research Archive (ORA) (University of Oxford), 2004</td><td>Bahasa Inggris</td><td class="sm">0 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas dan penerbit besar), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Ekonom yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Singapura, dengan minimal 3 artikel atau 1 artikel Top 5 di 20 jurnal top selama 2014–2026 saat berafiliasi di Singapura. Junjian Yi tidak dimasukkan karena sudah pindah ke Peking University.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5076177583" target="_blank" rel="noopener">Peter C.B. Phillips</a><sup class="u">*</sup></td><td>Singapore Management University (juga Yale)</td><td>Ekonometrika</td><td class="num">37</td><td class="num">2</td><td class="sm">J. Econometrics (34), Econometrica (2), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5076309222" target="_blank" rel="noopener">Sumit Agarwal</a></td><td>National University of Singapore</td><td>Keuangan rumah tangga, properti</td><td class="num">22</td><td class="num">8</td><td class="sm">Review of Economics and Statistics (4), American Economic Review (3), AEJ Economic Policy (3)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5085680686" target="_blank" rel="noopener">Jessica Pan</a></td><td>National University of Singapore</td><td>Pasar tenaga kerja</td><td class="num">10</td><td class="num">4</td><td class="sm">J. Labor Economics (3), Review of Economics and Statistics (2), American Economic Review (2)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5085761916" target="_blank" rel="noopener">Jingfeng Lu</a></td><td>National University of Singapore</td><td>Teori lelang</td><td class="num">14</td><td class="num">2</td><td class="sm">J. Economic Theory (5), RAND J. Economics (3), AEJ Microeconomics (3)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5108206968" target="_blank" rel="noopener">John Kim-Ho Quah</a></td><td>National University of Singapore</td><td>Ekonomi perilaku, keputusan</td><td class="num">6</td><td class="num">5</td><td class="sm">American Economic Review (2), Econometrica (2), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5034904774" target="_blank" rel="noopener">Julian Wright</a></td><td>National University of Singapore</td><td>Platform digital</td><td class="num">11</td><td class="num">2</td><td class="sm">RAND J. Economics (4), AEJ Microeconomics (3), Quarterly J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5063633369" target="_blank" rel="noopener">Songfa Zhong</a></td><td>National University of Singapore</td><td>Ekonomi perilaku, keputusan</td><td class="num">8</td><td class="num">3</td><td class="sm">Review of Economics and Statistics (2), American Economic Review (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5101913108" target="_blank" rel="noopener">Satoru Takahashi</a></td><td>National University of Singapore</td><td>Teori ekonomi</td><td class="num">7</td><td class="num">3</td><td class="sm">J. Economic Theory (4), Econometrica (3)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5100459611" target="_blank" rel="noopener">Yi-Chun Chen</a></td><td>National University of Singapore</td><td>Teori ekonomi</td><td class="num">7</td><td class="num">2</td><td class="sm">J. Economic Theory (5), Econometrica (1), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5028316405" target="_blank" rel="noopener">Wenlan Qian</a></td><td>National University of Singapore</td><td>Tabungan, pensiun</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (3), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5084984675" target="_blank" rel="noopener">Philippe Aghion</a><sup class="u">*</sup></td><td>INSEAD (juga Collège de France, LSE)</td><td>Pertumbuhan, inovasi (Nobel 2025)</td><td class="num">4</td><td class="num">3</td><td class="sm">American Economic Review (2), Review of Economic Studies (1), AEJ Economic Policy (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5100511765" target="_blank" rel="noopener">Yeneng Sun</a></td><td>National University of Singapore</td><td>Teori ekonomi</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Economic Theory (7), Econometrica (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5025033207" target="_blank" rel="noopener">Yichong Zhang</a></td><td>Singapore Management University</td><td>Ekonometrika</td><td class="num">9</td><td class="num">0</td><td class="sm">J. Econometrics (7), Review of Economics and Statistics (2)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5100426832" target="_blank" rel="noopener">Jiangtao Li</a></td><td>Singapore Management University</td><td>Teori lelang</td><td class="num">4</td><td class="num">2</td><td class="sm">Econometrica (2), J. Economic Theory (2)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="3"><td><a href="https://openalex.org/authors/A5100705417" target="_blank" rel="noopener">Haoming Liu</a></td><td>National University of Singapore</td><td>Polusi udara, kesehatan</td><td class="num">5</td><td class="num">1</td><td class="sm">AEJ Applied Economics (1), Economic Journal (1), J. Labor Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="sg" data-a="1"><td><a href="https://openalex.org/authors/A5023989940" target="_blank" rel="noopener">Zhenlin Yang</a></td><td>Singapore Management University</td><td>Ekonometrika</td><td class="num">7</td><td class="num">0</td><td class="sm">J. Econometrics (7)</td><td class="num">Area 1</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5102005659" target="_blank" rel="noopener">Karsten Müller</a></td><td>National University of Singapore</td><td>Media sosial dan politik</td><td class="num">4</td><td class="num">1</td><td class="sm">AEJ Applied Economics (1), Review of Economic Studies (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="3"><td><a href="https://openalex.org/authors/A5012320123" target="_blank" rel="noopener">Yu Qin</a></td><td>National University of Singapore</td><td>Ekonomi publik</td><td class="num">6</td><td class="num">0</td><td class="sm">J. Public Economics (3), J. Labor Economics (1), J. Development Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5090198338" target="_blank" rel="noopener">Qiang Fu</a></td><td>National University of Singapore</td><td>Teori mikro</td><td class="num">4</td><td class="num">1</td><td class="sm">AEJ Microeconomics (2), American Economic Review (1), J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5041492866" target="_blank" rel="noopener">Soo Hong Chew</a></td><td>National University of Singapore</td><td>Ekonomi perilaku, keputusan</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Political Economy (1), J. Economic Theory (1), Economic Journal (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5016700515" target="_blank" rel="noopener">Lorenz F. Goette</a></td><td>National University of Singapore</td><td>Ekonomi publik</td><td class="num">4</td><td class="num">1</td><td class="sm">J. Public Economics (2), J. the European Economic Association (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="3"><td><a href="https://openalex.org/authors/A5041446642" target="_blank" rel="noopener">Alberto Salvo</a></td><td>National University of Singapore</td><td>Polusi udara, energi</td><td class="num">5</td><td class="num">0</td><td class="sm">AEJ Applied Economics (2), J. the European Economic Association (1), Economic Journal (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="sg" data-a="3"><td><a href="https://openalex.org/authors/A5067871226" target="_blank" rel="noopener">Yogita Shamdasani</a></td><td>National University of Singapore</td><td>Pembangunan, pertanian</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Development Economics (1), AEJ Economic Policy (1), American Economic Review (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5002152531" target="_blank" rel="noopener">Saravana Kumar Ravindran</a></td><td>National University of Singapore</td><td>Ekonomi publik</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Public Economics (3), AEJ Applied Economics (2)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5025140064" target="_blank" rel="noopener">Martin Mattsson</a></td><td>National University of Singapore</td><td>Korupsi, pembangunan</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Public Economics (2), Review of Economics and Statistics (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="1"><td><a href="https://openalex.org/authors/A5040443438" target="_blank" rel="noopener">Yuan Mei</a></td><td>Singapore Management University</td><td>Perdagangan internasional</td><td class="num">5</td><td class="num">0</td><td class="sm">J. International Economics (3), J. Development Economics (1), J. Monetary Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5090034574" target="_blank" rel="noopener">Ruben Durante</a></td><td>National University of Singapore</td><td>Media dan politik</td><td class="num">3</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), Economic Journal (1), AEJ Applied Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="2"><td><a href="https://openalex.org/authors/A5062648699" target="_blank" rel="noopener">Xuan Zhang</a></td><td>Singapore Management University</td><td>Ekonomi kesehatan</td><td class="num">3</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Public Economics (1), J. Development Economics (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="sg" data-a="1,2"><td><a href="https://openalex.org/authors/A5001982482" target="_blank" rel="noopener">Hui Ren Tan</a></td><td>National University of Singapore</td><td>Tenaga kerja</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Labor Economics (2), Review of Economic Studies (1)</td><td class="num">Area 1 Area 2</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5100334900" target="_blank" rel="noopener">Seonghoon Kim</a></td><td>Singapore Management University</td><td>Ekonomi publik</td><td class="num">5</td><td class="num">0</td><td class="sm">J. Public Economics (3), Review of Economics and Statistics (1), AEJ Microeconomics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5076930093" target="_blank" rel="noopener">Takashi Kunimoto</a></td><td>Singapore Management University</td><td>Teori ekonomi</td><td class="num">3</td><td class="num">1</td><td class="sm">J. Economic Theory (2), J. Political Economy (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5028368271" target="_blank" rel="noopener">Alexandra Roulet</a></td><td>INSEAD</td><td>Pasar tenaga kerja</td><td class="num">2</td><td class="num">1</td><td class="sm">Quarterly J. Economics (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="1"><td><a href="https://openalex.org/authors/A5047247311" target="_blank" rel="noopener">Guiying Laura Wu</a></td><td>Nanyang Technological University</td><td>Ekonomi pembangunan</td><td class="num">4</td><td class="num">0</td><td class="sm">J. Development Economics (3), J. International Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5035479203" target="_blank" rel="noopener">Tat‐How Teh</a></td><td>Nanyang Technological University</td><td>Teori mikro</td><td class="num">4</td><td class="num">0</td><td class="sm">AEJ Microeconomics (3), RAND J. Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5112771207" target="_blank" rel="noopener">Gregory Cox</a></td><td>National University of Singapore</td><td>Ekonometrika</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), J. Econometrics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5101629348" target="_blank" rel="noopener">Ying Feng</a></td><td>National University of Singapore</td><td>Pasar tenaga kerja</td><td class="num">4</td><td class="num">0</td><td class="sm">Economic Journal (1), J. Development Economics (1), J. Labor Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="1"><td><a href="https://openalex.org/authors/A5009989185" target="_blank" rel="noopener">Lin Ma</a></td><td>Singapore Management University</td><td>Perdagangan internasional</td><td class="num">4</td><td class="num">0</td><td class="sm">J. International Economics (3), J. Development Economics (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5101577413" target="_blank" rel="noopener">Donghai Zhang</a></td><td>National University of Singapore</td><td>Kebijakan moneter</td><td class="num">4</td><td class="num">0</td><td class="sm">Economic Journal (1), J. Monetary Economics (1), J. the European Economic Association (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5049342126" target="_blank" rel="noopener">Joris Mueller</a></td><td>National University of Singapore</td><td>Ekonomi politik, konflik</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economic Studies (1), Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a=""><td><a href="https://openalex.org/authors/A5015678333" target="_blank" rel="noopener">Tien Foo Sing</a></td><td>National University of Singapore</td><td>Properti, perkotaan</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), J. Public Economics (1)</td><td class="num"></td></tr>
+<tr data-r="sg" data-a="2"><td><a href="https://openalex.org/authors/A5036169689" target="_blank" rel="noopener">Aljoscha Janssen</a></td><td>Singapore Management University</td><td>Ekonomi kesehatan, IO</td><td class="num">2</td><td class="num">1</td><td class="sm">American Economic Review (1), Economic Journal (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="sg" data-a="1"><td><a href="https://openalex.org/authors/A5027986820" target="_blank" rel="noopener">Kwok Hao Lee</a></td><td>National University of Singapore</td><td>Ekonomi perkotaan, transportasi</td><td class="num">2</td><td class="num">1</td><td class="sm">Review of Economics and Statistics (1), Econometrica (1)</td><td class="num">Area 1</td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Singapura.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> Area 1: Kwok Hao Lee (NUS), Yuan Mei dan Lin Ma (SMU). Area 2: Xuan Zhang, Aljoscha Janssen (SMU). Area 3: Alberto Salvo, Haoming Liu, Yu Qin (NUS).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: pusat studi maritim, kebijakan keuangan hijau MAS.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
