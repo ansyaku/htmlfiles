@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Negara dan Wilayah Kecil</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.fj{color:var(--fj)}.tag.gp{color:var(--gp)}.tag.pg{color:var(--pg)}.tag.fo{color:var(--fo)}.tag.pf{color:var(--pf)}.tag.to{color:var(--to)}.tag.ws{color:var(--ws)}.tag.sb{color:var(--sb)}.tag.vu{color:var(--vu)}.tag.ki{color:var(--ki)}.tag.tv{color:var(--tv)}.tag.nr{color:var(--nr)}.tag.pw{color:var(--pw)}.tag.fm{color:var(--fm)}.tag.mh{color:var(--mh)}.tag.nc{color:var(--nc)}.tag.gu{color:var(--gu)}.tag.mp{color:var(--mp)}.tag.as{color:var(--as)}.tag.ck{color:var(--ck)}.tag.nu{color:var(--nu)}.tag.gl{color:var(--gl)}.tag.gi{color:var(--gi)}.tag.im{color:var(--im)}.tag.je{color:var(--je)}.tag.gg{color:var(--gg)}.tag.mq{color:var(--mq)}.tag.gf{color:var(--gf)}.tag.pm{color:var(--pm)}.tag.bl{color:var(--bl)}.tag.mf{color:var(--mf)}.tag.vi{color:var(--vi)}.tag.vg{color:var(--vg)}.tag.ai{color:var(--ai)}.tag.ms{color:var(--ms)}.tag.tc{color:var(--tc)}.tag.fk{color:var(--fk)}.tag.sx{color:var(--sx)}.tag.bq{color:var(--bq)}.tag.wf{color:var(--wf)}.tag.tk{color:var(--tk)}.tag.nf{color:var(--nf)}:root{--fj:#5b6a66;--gp:#5b6a66;--pg:#5b6a66;--fo:#5b6a66;--pf:#5b6a66;--to:#5b6a66;--ws:#5b6a66;--sb:#5b6a66;--vu:#5b6a66;--ki:#5b6a66;--tv:#5b6a66;--nr:#5b6a66;--pw:#5b6a66;--fm:#5b6a66;--mh:#5b6a66;--nc:#5b6a66;--gu:#5b6a66;--mp:#5b6a66;--as:#5b6a66;--ck:#5b6a66;--nu:#5b6a66;--gl:#5b6a66;--gi:#5b6a66;--im:#5b6a66;--je:#5b6a66;--gg:#5b6a66;--mq:#5b6a66;--gf:#5b6a66;--pm:#5b6a66;--bl:#5b6a66;--mf:#5b6a66;--vi:#5b6a66;--vg:#5b6a66;--ai:#5b6a66;--ms:#5b6a66;--tc:#5b6a66;--fk:#5b6a66;--sx:#5b6a66;--bq:#5b6a66;--wf:#5b6a66;--tk:#5b6a66;--nf:#5b6a66;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--fj:#9aaba6;--gp:#9aaba6;--pg:#9aaba6;--fo:#9aaba6;--pf:#9aaba6;--to:#9aaba6;--ws:#9aaba6;--sb:#9aaba6;--vu:#9aaba6;--ki:#9aaba6;--tv:#9aaba6;--nr:#9aaba6;--pw:#9aaba6;--fm:#9aaba6;--mh:#9aaba6;--nc:#9aaba6;--gu:#9aaba6;--mp:#9aaba6;--as:#9aaba6;--ck:#9aaba6;--nu:#9aaba6;--gl:#9aaba6;--gi:#9aaba6;--im:#9aaba6;--je:#9aaba6;--gg:#9aaba6;--mq:#9aaba6;--gf:#9aaba6;--pm:#9aaba6;--bl:#9aaba6;--mf:#9aaba6;--vi:#9aaba6;--vg:#9aaba6;--ai:#9aaba6;--ms:#9aaba6;--tc:#9aaba6;--fk:#9aaba6;--sx:#9aaba6;--bq:#9aaba6;--wf:#9aaba6;--tk:#9aaba6;--nf:#9aaba6;}}:root[data-theme="dark"]{--fj:#9aaba6;--gp:#9aaba6;--pg:#9aaba6;--fo:#9aaba6;--pf:#9aaba6;--to:#9aaba6;--ws:#9aaba6;--sb:#9aaba6;--vu:#9aaba6;--ki:#9aaba6;--tv:#9aaba6;--nr:#9aaba6;--pw:#9aaba6;--fm:#9aaba6;--mh:#9aaba6;--nc:#9aaba6;--gu:#9aaba6;--mp:#9aaba6;--as:#9aaba6;--ck:#9aaba6;--nu:#9aaba6;--gl:#9aaba6;--gi:#9aaba6;--im:#9aaba6;--je:#9aaba6;--gg:#9aaba6;--mq:#9aaba6;--gf:#9aaba6;--pm:#9aaba6;--bl:#9aaba6;--mf:#9aaba6;--vi:#9aaba6;--vg:#9aaba6;--ai:#9aaba6;--ms:#9aaba6;--tc:#9aaba6;--fk:#9aaba6;--sx:#9aaba6;--bq:#9aaba6;--wf:#9aaba6;--tk:#9aaba6;--nf:#9aaba6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Negara dan Wilayah Kecil</h1>
+  <p class="lede prose">Periode data: 2000–2026. Negara kepulauan Pasifik, wilayah Prancis di Karibia, dan wilayah kecil Eropa dan Atlantik yang belum masuk halaman lain.</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Halaman ini menampung negara dan wilayah kecil yang belum masuk halaman lain</strong>: negara kepulauan Pasifik (Fiji, Papua Nugini, Samoa, Tonga, Polinesia Prancis, dan lainnya), wilayah Prancis di Karibia (Guadeloupe, Martinik, Guyana Prancis), dan wilayah kecil Eropa dan Atlantik (Kepulauan Faroe, Greenland, Gibraltar, dll.).</p>
+    <p>Karena outputnya sangat kecil, halaman ini memakai daftar 41 jurnal dan periode 2000–2026. Hasilnya hanya 24 artikel: Fiji 12, Guadeloupe 5, Papua Nugini 3, dan masing-masing 1 dari Kepulauan Faroe, Polinesia Prancis, Tonga, dan Samoa. Wilayah lain tidak punya artikel sama sekali di jurnal-jurnal ini.</p>
+  </div>
+</section>
+<section>
+  <h2>Apa yang khas</h2>
+  <div class="tbl"><table><thead><tr><th>Kawasan</th><th>Kondisi</th></tr></thead><tbody>
+    <tr><td>Pasifik</td><td>University of the South Pacific (kampus regional milik bersama belasan negara Pasifik, pusat di Suva, Fiji)<sup class="u">*</sup>, Fiji National University, University of Papua New Guinea, PNG National Research Institute, National University of Samoa. Riset banyak tentang iklim dan bencana, perikanan, pangan impor dan penyakit tidak menular, serta remitansi.</td></tr>
+    <tr><td>Karibia Prancis</td><td>Université des Antilles (Guadeloupe dan Martinik) dan unit riset pertanian tropis INRAE; terhubung ke sistem universitas Prancis.</td></tr>
+    <tr><td>Eropa dan Atlantik</td><td>University of the Faroe Islands; wilayah lain hampir tanpa riset ekonomi di jurnal internasional.</td></tr>
+  </tbody></table></div>
+  <p class="note"><sup class="u">*</sup> belum diverifikasi ke sumber resmi.</p>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Negara kepulauan Pasifik menghadapi masalah yang mirip Indonesia timur: biaya pelayaran antarpulau tinggi, pelabuhan kecil, ketergantungan impor. Papua Nugini juga punya ekspor LNG dan tambang, serta berbatasan langsung dengan Papua.</p>
+    <p><strong>Area 2.</strong> Penyakit tidak menular dan kebijakan pangan (Fiji, Tonga); sistem kesehatan kecil yang bergantung pada rujukan ke luar negeri.</p>
+    <p><strong>Area 3.</strong> Negara kepulauan Pasifik termasuk yang paling rentan terhadap perubahan iklim; banyak riset adaptasi dan pendanaan iklim.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis:</strong> bukan tempat S3, tetapi kasus Pasifik berguna sebagai pembanding untuk konektivitas antarpulau Indonesia (Area 1). Peneliti ekonomi Pasifik yang paling aktif justru berbasis di Australia (ANU, lihat halaman Australia) dan Selandia Baru.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari negara dan wilayah kecil paling sering terbit. Datanya dari OpenAlex: semua artikel 2000–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) dengan minimal satu penulis berafiliasi di negara dan wilayah kecil. Jumlahnya: Fiji 12 artikel (0 di Top 5); Guadeloupe 5 artikel (0 di Top 5); Papua Nugini 3 artikel (0 di Top 5); Kep. Faroe 1 artikel (0 di Top 5); Polinesia Prancis 1 artikel (0 di Top 5); Tonga 1 artikel (0 di Top 5); Samoa 1 artikel (0 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Fiji %</th><th class="num">Guadeloupe %</th><th class="num">Papua Nugini %</th></tr></thead><tbody>
+<tr><td>20 jurnal top<div class="sm">AER, Econometrica, JPE, QJE, REStud, AEJ, JDE, JIE, dst.</div></td><td class="num"><span class="bar" style="--w:20.8;--c:var(--fj)"></span>8.3</td><td class="num"><span class="bar" style="--w:100.0;--c:var(--gp)"></span>40.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pg)"></span>0.0</td></tr>
+<tr><td>Pembangunan<div class="sm">World Dev., JDS, EDCC, WBER, JDE</div></td><td class="num"><span class="bar" style="--w:125.0;--c:var(--fj)"></span>50.0</td><td class="num"><span class="bar" style="--w:100.0;--c:var(--gp)"></span>40.0</td><td class="num"><span class="bar" style="--w:83.3;--c:var(--pg)"></span>33.3</td></tr>
+<tr><td>Kawasan Asia &amp; ASEAN<div class="sm">BIES, J. Asian Econ., ADR, AEJ (Asia), SE Asian Econ., APEL</div></td><td class="num"><span class="bar" style="--w:83.3;--c:var(--fj)"></span>33.3</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gp)"></span>0.0</td><td class="num"><span class="bar" style="--w:83.3;--c:var(--pg)"></span>33.3</td></tr>
+<tr><td>Energi &amp; lingkungan<div class="sm">Energy Econ., JEEM</div></td><td class="num"><span class="bar" style="--w:20.8;--c:var(--fj)"></span>8.3</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gp)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pg)"></span>0.0</td></tr>
+<tr><td>Kesehatan<div class="sm">J. Health Econ., Health Econ.</div></td><td class="num"><span class="bar" style="--w:0.0;--c:var(--fj)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gp)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pg)"></span>0.0</td></tr>
+<tr><td>Pertanian &amp; pangan<div class="sm">AJAE, Food Policy</div></td><td class="num"><span class="bar" style="--w:20.8;--c:var(--fj)"></span>8.3</td><td class="num"><span class="bar" style="--w:50.0;--c:var(--gp)"></span>20.0</td><td class="num"><span class="bar" style="--w:83.3;--c:var(--pg)"></span>33.3</td></tr>
+<tr><td>Perkotaan &amp; transportasi<div class="sm">JUE, TR-A, JTEP, Maritime Econ. &amp; Logistics</div></td><td class="num"><span class="bar" style="--w:0.0;--c:var(--fj)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gp)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pg)"></span>0.0</td></tr>
+<tr><td>Ekonomi komparatif<div class="sm">J. Comparative Econ.</div></td><td class="num"><span class="bar" style="--w:0.0;--c:var(--fj)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--gp)"></span>0.0</td><td class="num"><span class="bar" style="--w:0.0;--c:var(--pg)"></span>0.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 41 jurnal. Satu jurnal bisa masuk dua baris (mis. JDE masuk "20 jurnal top" dan "Pembangunan"), jadi jumlah persentase bisa lebih dari 100.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> hampir semua artikel terbit di jurnal pembangunan (terutama <em>World Development</em>) dan jurnal pangan; topiknya iklim dan bencana, perikanan, pangan, dan modal sosial. Tidak ada artikel Top 5.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2000–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1">Wilayah</th><th data-sort="2" data-num="1" class="num">Artikel</th><th data-sort="3" data-num="1" class="num">Top 5</th><th data-sort="4" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>University of the South Pacific</td><td><span class="tag fj">Fiji</span></td><td class="num">9</td><td class="num">0</td><td class="num">8</td></tr>
+<tr><td>Université des Antilles et de la Guyane</td><td><span class="tag gp">Guadeloupe</span></td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Wildlife Conservation Society Fiji</td><td><span class="tag fj">Fiji</span></td><td class="num">2</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Fiji National University</td><td><span class="tag fj">Fiji</span></td><td class="num">2</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Agrosystèmes tropicaux</td><td><span class="tag gp">Guadeloupe</span></td><td class="num">2</td><td class="num">0</td><td class="num">4</td></tr>
+<tr><td>Ministry of Health</td><td><span class="tag to">Tonga</span></td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of French Polynesia</td><td><span class="tag pf">Polinesia Prancis</span></td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of the Faroe Islands</td><td><span class="tag fo">Kep. Faroe</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>National University of Samoa</td><td><span class="tag ws">Samoa</span></td><td class="num">1</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>New Guinea Binatang Research Center</td><td><span class="tag pg">Papua Nugini</span></td><td class="num">1</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>Papua New Guinea National Research Institute</td><td><span class="tag pg">Papua Nugini</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>National Agricultural Research Institute</td><td><span class="tag pg">Papua Nugini</span></td><td class="num">1</td><td class="num">0</td><td class="num">1</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> University of the South Pacific (Fiji) paling aktif, disusul Université des Antilles (Guadeloupe) dan lembaga riset pertanian tropis. Jumlah per lembaga sangat kecil.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom, jika ada.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Sothea Oum</td><td>Resilience and Recovery in Asian Disasters: Community Ties, Market Mechanisms, and Governance</td><td class="sm">Springer, 2014</td><td>Bahasa Inggris</td><td class="sm">83 sitasi (OpenAlex)</td></tr>
+<tr><td>Dibyendu Maiti</td><td>Digitalisation and Development: Issues for India and Beyond</td><td class="sm">Springer, 2019</td><td>Bahasa Inggris</td><td class="sm">20 sitasi (OpenAlex)</td></tr>
+<tr><td>Dibyendu Maiti</td><td>Reform and Productivity Growth in India</td><td class="sm">Routledge, 2014</td><td>Bahasa Inggris</td><td class="sm">5 sitasi (OpenAlex)</td></tr>
+<tr><td>Sothea Oum</td><td>SMEs and Economic Integration in Southeast Asia</td><td class="sm">ISEAS Publishing, 2019</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>Sothea Oum</td><td>Economic Integration in East Asia</td><td class="sm">Routledge, 2015</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas, penerbit besar, ISEAS, ADB, ANU Press), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Semua peneliti yang menulis artikel di 41 jurnal selama 2000–2026 saat berafiliasi di negara atau wilayah ini. Sebagian menulis tentang topik di luar kawasan (mis. teori ekonomi dari Université des Antilles). Hampir semuanya hanya punya 1–2 artikel, jadi daftar ini lebih berguna untuk menemukan topik daripada pembimbing.</p></div>
+  <div class="filters" role="group" aria-label="Filter wilayah ekonom" data-target="econ" data-key="r"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="fj" aria-pressed="false">Fiji</button><button type="button" data-f="gp" aria-pressed="false">Guadeloupe</button><button type="button" data-f="pg" aria-pressed="false">Papua Nugini</button><button type="button" data-f="fo" aria-pressed="false">Kep. Faroe</button><button type="button" data-f="pf" aria-pressed="false">Polinesia Prancis</button><button type="button" data-f="to" aria-pressed="false">Tonga</button><button type="button" data-f="ws" aria-pressed="false">Samoa</button></div>
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Wilayah</th><th data-sort="2">Kampus sekarang</th><th data-sort="3">Bidang</th><th data-sort="4" data-num="1" class="num">Artikel</th><th data-sort="5" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="7">Area</th></tr></thead><tbody>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5008490453" target="_blank" rel="noopener">Sangeeta Mangubhai</a></td><td><span class="tag fj">Fiji</span></td><td>Wildlife Conservation Society Fiji</td><td>Gender, Education, and Development Issues</td><td class="num">2</td><td class="num">0</td><td class="sm">World Development (2)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5028958640" target="_blank" rel="noopener">Carla Barlagne</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Agrosystèmes tropicaux</td><td>Organic Food and Agriculture</td><td class="num">2</td><td class="num">0</td><td class="sm">Food Policy (1), World Development (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a="3"><td><a href="https://openalex.org/authors/A5033204983" target="_blank" rel="noopener">Baljeet Singh</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Lingkungan, energi</td><td class="num">1</td><td class="num">0</td><td class="sm">Energy Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="fj" data-a="3"><td><a href="https://openalex.org/authors/A5043199854" target="_blank" rel="noopener">Eberhard Weber</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Iklim, adaptasi, migrasi</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="fj" data-a="3"><td><a href="https://openalex.org/authors/A5104436326" target="_blank" rel="noopener">Renata Varea</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Iklim, adaptasi, migrasi</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5055084816" target="_blank" rel="noopener">Sothea Oum</a></td><td><span class="tag fj">Fiji</span></td><td>National University of Management (KH, sudah pindah)</td><td>Risiko pertanian</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Asian Economics (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5005203263" target="_blank" rel="noopener">Litea Meo‐Sewabu</a></td><td><span class="tag fj">Fiji</span></td><td>Western Sydney University (AU, sudah pindah)</td><td>Modal sosial, jaringan</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5052799656" target="_blank" rel="noopener">Autiko Tela</a></td><td><span class="tag fj">Fiji</span></td><td>Fiji National University</td><td>Modal sosial, jaringan</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5023207141" target="_blank" rel="noopener">Janesh Sami</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Kebijakan moneter</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Asian Economics (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5025708833" target="_blank" rel="noopener">Keshmeer Kanewar Makun</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Kebijakan moneter</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Asian Economics (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5075416418" target="_blank" rel="noopener">Michael Otoara Ha’apio</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Disaster Management and Resilience</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5036680464" target="_blank" rel="noopener">Morgan Wairiu</a></td><td><span class="tag fj">Fiji</span></td><td>Solomon Islands National University (SB, sudah pindah)</td><td>Disaster Management and Resilience</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a="2"><td><a href="https://openalex.org/authors/A5077314139" target="_blank" rel="noopener">Wendy Snowdon</a></td><td><span class="tag fj">Fiji</span></td><td>Department of Foreign Affairs and Trade (AU, sudah pindah)</td><td>Kesehatan masyarakat</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5051525389" target="_blank" rel="noopener">Saqib Jafarey</a></td><td><span class="tag fj">Fiji</span></td><td>City, University of London (GB, sudah pindah)</td><td>Ekonomi pembangunan</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5019783772" target="_blank" rel="noopener">Dibyendu Maiti</a></td><td><span class="tag fj">Fiji</span></td><td>University of Delhi (IN, sudah pindah)</td><td>Ekonomi pembangunan</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Development Economics (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5065330286" target="_blank" rel="noopener">Rup Singh</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>Pertumbuhan, produktivitas</td><td class="num">1</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (1)</td><td class="num"></td></tr>
+<tr data-r="fj" data-a=""><td><a href="https://openalex.org/authors/A5088794002" target="_blank" rel="noopener">Tauisi Taupo</a></td><td><span class="tag fj">Fiji</span></td><td>University of the South Pacific</td><td>State Capitalism and Financial Governance</td><td class="num">1</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5008366584" target="_blank" rel="noopener">Benoît Mulkay</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Université de Montpellier (FR, sudah pindah)</td><td>Keuangan perusahaan</td><td class="num">1</td><td class="num">0</td><td class="sm">Review of Economics and Statistics (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5071374362" target="_blank" rel="noopener">Valérie Angeon</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Institut National de Recherche pour l&#x27;Agriculture, l&#x27;Alimentation et l&#x27;Environnement (FR, sudah pindah)</td><td>Sustainability Indicators and Natural Capital</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5090536580" target="_blank" rel="noopener">Brice Magdalou</a></td><td><span class="tag gp">Guadeloupe</span></td><td>University of Bristol (GB, sudah pindah)</td><td>Teori ekonomi</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5082414223" target="_blank" rel="noopener">Richard Nock</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Google (United States) (US, sudah pindah)</td><td>Teori ekonomi</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Economic Theory (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5081155364" target="_blank" rel="noopener">Harry Ozier‐Lafontaine</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Agrosystèmes tropicaux</td><td>Organic Food and Agriculture</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5084268119" target="_blank" rel="noopener">François Causeret</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Agrosystèmes tropicaux</td><td>Organic Food and Agriculture</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="gp" data-a=""><td><a href="https://openalex.org/authors/A5076963172" target="_blank" rel="noopener">Jean‐Marc Blazy</a></td><td><span class="tag gp">Guadeloupe</span></td><td>Agrosystèmes tropicaux</td><td>Organic Food and Agriculture</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="pg" data-a=""><td><a href="https://openalex.org/authors/A5074987028" target="_blank" rel="noopener">Shen Sui</a></td><td><span class="tag pg">Papua Nugini</span></td><td>New Guinea Binatang Research Center</td><td>Participatory Visual Research Methods</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="pg" data-a=""><td><a href="https://openalex.org/authors/A5001584580" target="_blank" rel="noopener">Brus Isua</a></td><td><span class="tag pg">Papua Nugini</span></td><td>New Guinea Binatang Research Center</td><td>Participatory Visual Research Methods</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="pg" data-a=""><td><a href="https://openalex.org/authors/A5090553120" target="_blank" rel="noopener">Ronald Sofe</a></td><td><span class="tag pg">Papua Nugini</span></td><td>Papua New Guinea National Research Institute</td><td>Teknologi informasi</td><td class="num">1</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (1)</td><td class="num"></td></tr>
+<tr data-r="pg" data-a=""><td><a href="https://openalex.org/authors/A5024682465" target="_blank" rel="noopener">R. Kambuou</a></td><td><span class="tag pg">Papua Nugini</span></td><td>National Agricultural Research Institute</td><td>Agricultural Productivity and Crop Improvement</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num"></td></tr>
+<tr data-r="fo" data-a=""><td><a href="https://openalex.org/authors/A5045507784" target="_blank" rel="noopener">Jóannes Jacobsen</a></td><td><span class="tag fo">Kep. Faroe</span></td><td>University of the Faroe Islands</td><td>Konflik politik, tata kelola</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+<tr data-r="pf" data-a=""><td><a href="https://openalex.org/authors/A5000351099" target="_blank" rel="noopener">Maleke Fourati</a></td><td><span class="tag pf">Polinesia Prancis</span></td><td>University of Carthage (TN, sudah pindah)</td><td>Budaya dan ekonomi</td><td class="num">1</td><td class="num">0</td><td class="sm">J. Comparative Economics (1)</td><td class="num"></td></tr>
+<tr data-r="to" data-a="2"><td><a href="https://openalex.org/authors/A5035549944" target="_blank" rel="noopener">Paula Vivili</a></td><td><span class="tag to">Tonga</span></td><td>Pacific Community (NC, sudah pindah)</td><td>Kesehatan masyarakat</td><td class="num">1</td><td class="num">0</td><td class="sm">Food Policy (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="ws" data-a=""><td><a href="https://openalex.org/authors/A5068102600" target="_blank" rel="noopener">Ramona Boodoosingh</a></td><td><span class="tag ws">Samoa</span></td><td>Rochester Institute of Technology (US, sudah pindah)</td><td>Bantuan pembangunan</td><td class="num">1</td><td class="num">0</td><td class="sm">World Development (1)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di negara dan wilayah kecil.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> peneliti USP untuk iklim dan bencana di Pasifik (Area 3), serta peneliti pangan dan kesehatan di Fiji dan Tonga (Area 2).</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. Untuk halaman ini daftar jurnal diperluas karena di 20 jurnal top saja jumlah artikelnya terlalu sedikit. Tambahan 21 jurnal: World Development, J. Development Studies, EDCC, World Bank Economic Review, Bulletin of Indonesian Economic Studies, J. Asian Economics, Asian Development Review, Asian Economic Journal, Southeast Asian Economies, Asian-Pacific Economic Literature, Energy Economics, JEEM, J. Health Economics, Health Economics, AJAE, Food Policy, J. Urban Economics, Transportation Research Part A, J. Transport Economics and Policy, Maritime Economics &amp; Logistics, J. Comparative Economics. Ditambah 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: kepemilikan bersama USP.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
