@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font-size:14px}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Ilmu Ekonomi di Malaysia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.tag.my{color:var(--my)}:root{--my:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--my:#7fa8e6;}}:root[data-theme="dark"]{--my:#7fa8e6;}</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
+  <h1>Ilmu Ekonomi di Malaysia</h1>
+  <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Malaysia, apa bidang fokus risetnya yang terbit internasional, kampus mana yang paling aktif, siapa penelitinya, dan buku apa yang mereka tulis dalam bahasa Inggris?</p>
+</header>
+<nav class="tabs" role="tablist" aria-label="Bagian halaman"><a role="tab" href="#intro" id="tab-intro" data-tab="intro">Intro</a><a role="tab" href="#bidang" id="tab-bidang" data-tab="bidang">Bidang</a><a role="tab" href="#kampus" id="tab-kampus" data-tab="kampus">Kampus</a><a role="tab" href="#buku" id="tab-buku" data-tab="buku">Buku</a><a role="tab" href="#ekonom" id="tab-ekonom" data-tab="ekonom">Ekonom</a></nav>
+<div class="panel" id="p-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+<section>
+  <div class="answer">
+    <span class="eyebrow">Jawaban singkat</span>
+    <p><strong>Malaysia juga hampir tidak terlihat di 20 jurnal top</strong> (6 artikel), tetapi cukup aktif di jurnal bidang (192 artikel di 41 jurnal), terutama ekonomi energi dan keuangan. Kekhasannya:</p>
+    <ul class="clean">
+      <li><strong>Campuran kampus negeri dan kampus cabang asing</strong>: UM, UKM, USM, UPM, UUM, ditambah Monash Malaysia, Nottingham Malaysia, Sunway, dan Asia School of Business.</li>
+      <li><strong>Pusat ekonomi dan keuangan Islam</strong>: INCEIF dan IIUM; Malaysia menerbitkan sukuk hijau pertama di dunia (2017)<sup class="u">*</sup>.</li>
+      <li><strong>Bahasa Inggris</strong> dipakai luas di program pascasarjana.</li>
+      <li><strong>Lembaga kebijakan</strong>: Bank Negara Malaysia, Khazanah Research Institute, ISIS Malaysia<sup class="u">*</sup>.</li>
+    </ul>
+  </div>
+</section>
+<section>
+  <h2>Kaitan dengan tiga area riset Anda</h2>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.9rem">
+    <p><strong>Area 1.</strong> Port Klang dan Tanjung Pelepas adalah pelabuhan besar di Selat Malaka; riset transportasi ada di universitas teknik dan institut transportasi<sup class="u">*</sup>.</p>
+    <p><strong>Area 2.</strong> Sistem kesehatan ganda (publik bersubsidi dan swasta); riset pembiayaan kesehatan banyak di sekolah kesehatan masyarakat.</p>
+    <p><strong>Area 3.</strong> Keuangan hijau dan syariah (sukuk hijau), sawit, dan energi (Universiti Teknologi Petronas). Banyak artikel di <em>Energy Economics</em>.</p>
+  </div>
+  <p class="verdict prose"><strong>Implikasi praktis untuk S3:</strong> Malaysia menarik untuk Area 3 bila sudut pandangnya keuangan Islam dan hijau; untuk riset ekonomi arus utama dengan model struktural, pilihan lain lebih kuat.</p>
+</section>
+</div>
+<div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
+<section>
+  <h2>Bidang fokus utama</h2>
+  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Malaysia paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) dengan minimal satu penulis berafiliasi di Malaysia. Jumlahnya: Malaysia 192 artikel (0 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Malaysia %</th></tr></thead><tbody>
+<tr><td>20 jurnal top<div class="sm">AER, Econometrica, JPE, QJE, REStud, AEJ, JDE, JIE, dst.</div></td><td class="num"><span class="bar" style="--w:7.8;--c:var(--my)"></span>3.1</td></tr>
+<tr><td>Pembangunan<div class="sm">World Dev., JDS, EDCC, WBER, JDE</div></td><td class="num"><span class="bar" style="--w:45.6;--c:var(--my)"></span>18.2</td></tr>
+<tr><td>Kawasan Asia &amp; ASEAN<div class="sm">BIES, J. Asian Econ., ADR, AEJ (Asia), SE Asian Econ., APEL</div></td><td class="num"><span class="bar" style="--w:63.8;--c:var(--my)"></span>25.5</td></tr>
+<tr><td>Energi &amp; lingkungan<div class="sm">Energy Econ., JEEM</div></td><td class="num"><span class="bar" style="--w:105.5;--c:var(--my)"></span>42.2</td></tr>
+<tr><td>Kesehatan<div class="sm">J. Health Econ., Health Econ.</div></td><td class="num"><span class="bar" style="--w:0.0;--c:var(--my)"></span>0.0</td></tr>
+<tr><td>Pertanian &amp; pangan<div class="sm">AJAE, Food Policy</div></td><td class="num"><span class="bar" style="--w:9.1;--c:var(--my)"></span>3.6</td></tr>
+<tr><td>Perkotaan &amp; transportasi<div class="sm">JUE, TR-A, JTEP, Maritime Econ. &amp; Logistics</div></td><td class="num"><span class="bar" style="--w:19.5;--c:var(--my)"></span>7.8</td></tr>
+<tr><td>Ekonomi komparatif<div class="sm">J. Comparative Econ.</div></td><td class="num"><span class="bar" style="--w:2.6;--c:var(--my)"></span>1.0</td></tr>
+  </tbody></table></div>
+  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 41 jurnal. Satu jurnal bisa masuk dua baris (mis. JDE masuk "20 jurnal top" dan "Pembangunan"), jadi jumlah persentase bisa lebih dari 100.</p>
+  <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> energi dan lingkungan (terutama <em>Energy Economics</em>) paling besar, disusul pembangunan dan jurnal kawasan. Tidak ada artikel di Top 5.</p></div>
+</section>
+</div>
+<div class="panel" id="p-kampus" role="tabpanel" aria-labelledby="tab-kampus" data-panel="kampus">
+<section>
+  <h2>Kampus dengan artikel terbanyak</h2>
+  <p class="prose">Jumlah artikel 2014–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) yang melibatkan minimal satu penulis dari kampus atau lembaga itu (data OpenAlex). Kolom terakhir menghitung berapa ekonom di tab Ekonom yang sekarang berbasis di sana.</p>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Kampus / lembaga</th><th data-sort="1" data-num="1" class="num">Artikel</th><th data-sort="2" data-num="1" class="num">Top 5</th><th data-sort="3" data-num="1" class="num">Ekonom di tab Ekonom</th></tr></thead><tbody>
+<tr><td>Sunway University</td><td class="num">30</td><td class="num">0</td><td class="num">6</td></tr>
+<tr><td>University of Malaya</td><td class="num">28</td><td class="num">0</td><td class="num">3</td></tr>
+<tr><td>Monash University Malaysia</td><td class="num">24</td><td class="num">0</td><td class="num">5</td></tr>
+<tr><td>Universiti Sains Malaysia</td><td class="num">19</td><td class="num">0</td><td class="num">4</td></tr>
+<tr><td>University of Nottingham Malaysia Campus</td><td class="num">17</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>National University of Malaysia</td><td class="num">14</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>WorldFish</td><td class="num">12</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universiti Utara Malaysia</td><td class="num">12</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universiti Putra Malaysia</td><td class="num">7</td><td class="num">0</td><td class="num">2</td></tr>
+<tr><td>Universiti Teknologi Petronas</td><td class="num">6</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Sultan Zainal Abidin University</td><td class="num">5</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Taylor&#x27;s University</td><td class="num">4</td><td class="num">0</td><td class="num">1</td></tr>
+<tr><td>Swinburne University of Technology Sarawak Campus</td><td class="num">4</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universiti Tunku Abdul Rahman</td><td class="num">4</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universiti Tenaga Nasional</td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>Universiti Teknologi MARA</td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Technology Malaysia</td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+<tr><td>University of Southampton Malaysia</td><td class="num">3</td><td class="num">0</td><td class="num">0</td></tr>
+  </tbody></table></div>
+  <p class="note">Satu artikel dihitung sekali untuk tiap lembaga yang terlibat. OpenAlex kadang mencatat unit riset (mis. laboratorium CNRS) terpisah dari kampusnya. Klik judul kolom untuk mengurutkan.</p>
+  <div class="prose verdict"><p><strong>Ringkasnya:</strong> Sunway, Universiti Malaya, Monash Malaysia, USM, dan Nottingham Malaysia paling aktif. WorldFish (pusat riset perikanan internasional di Penang) juga muncul.</p></div>
+</section>
+</div>
+<div class="panel" id="p-buku" role="tabpanel" aria-labelledby="tab-buku" data-panel="buku">
+<section>
+  <h2>Buku dalam bahasa Inggris</h2>
+  <div class="prose"><p>Tabel memuat buku berbahasa Inggris dari nama-nama di tab Ekonom.</p></div>
+  <div class="tbl"><table class="sortable"><thead><tr><th data-sort="0">Penulis</th><th data-sort="1">Judul</th><th data-sort="2">Penerbit</th><th data-sort="3">Status</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Wing Thye Woo</td><td>Ranking the Liveability of the World&#x27;s Major Cities: The Global Liveable Cities Index (GLCI)</td><td class="sm">WORLD SCIENTIFIC, 2012</td><td>Bahasa Inggris</td><td class="sm">29 sitasi (OpenAlex)</td></tr>
+<tr><td>Naohiro Ogawa</td><td>Aging, Economic Growth, and Old-Age Security in Asia</td><td class="sm">Edward Elgar Publishing, 2012</td><td>Bahasa Inggris</td><td class="sm">26 sitasi (OpenAlex)</td></tr>
+<tr><td>Wing Thye Woo</td><td>China&#x27;s Dilemma: Economic Growth, the Environment and Climate Change</td><td class="sm">ANU Press, 2008</td><td>Bahasa Inggris</td><td class="sm">21 sitasi (OpenAlex)</td></tr>
+<tr><td>Wing Thye Woo</td><td>China&#x27;s New Place in a World in Crisis : Economic, Geopolitical and Environmental Dimensions</td><td class="sm">ANU Press, 2009</td><td>Bahasa Inggris</td><td class="sm">19 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Supply Chain Resilience: Reducing Vulnerability to Economic Shocks, Financial Crises, and Natural Disasters</td><td class="sm">Springer, 2020</td><td>Bahasa Inggris</td><td class="sm">15 sitasi (OpenAlex)</td></tr>
+<tr><td>Md Aslam Mia</td><td>Social Purpose, Commercialization, and Innovations in Microfinance: A Global Perspective</td><td class="sm">Springer, 2022</td><td>Bahasa Inggris</td><td class="sm">14 sitasi (OpenAlex)</td></tr>
+<tr><td>Naohiro Ogawa</td><td>Low Fertility and Reproductive Health in East Asia</td><td class="sm">Springer, 2014</td><td>Bahasa Inggris</td><td class="sm">12 sitasi (OpenAlex)</td></tr>
+<tr><td>Wai Ching Poon</td><td>The development of Malaysian economy</td><td class="sm">Pearson Malaysia Sdn Bhd, 2004</td><td>Bahasa Inggris</td><td class="sm">10 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Handbook on East Asian Economic Integration</td><td class="sm">Edward Elgar Publishing, 2021</td><td>Bahasa Inggris</td><td class="sm">8 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Eco-industrial clusters : a prototype training manual</td><td class="sm">Asian Development Bank Institute, 2013</td><td>Bahasa Inggris</td><td class="sm">7 sitasi (OpenAlex)</td></tr>
+<tr><td>Eric H. Y. Koh</td><td>Risk Management Competency Development in Banks: An Integrated Approach</td><td class="sm">Palgrave Macmillan studies in banking and financial institutions, 2019</td><td>Bahasa Inggris</td><td class="sm">5 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu, Rasyad A. Parinduri</td><td>Exchange Rate, Monetary and Financial Issues and Policies in Asia</td><td class="sm">WORLD SCIENTIFIC, 2008</td><td>Bahasa Inggris</td><td class="sm">4 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Singapore - Trade, Investment and Economic Performance</td><td class="sm">WORLD SCIENTIFIC, 2009</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Globalization, Outsourcing and Labour Development in ASEAN</td><td class="sm">Routledge, 2013</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Hooi Hooi Lean</td><td>Revitalising ASEAN Economies in a Post-COVID-19 World: Socioeconomic Issues in the New Normal</td><td class="sm">WORLD SCIENTIFIC, 2020</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Hooi Hooi Lean</td><td>Agricultural Digitization and Zhongyong Philosophy: Creating a Sustainable Circular Economy</td><td class="sm">Routledge, 2023</td><td>Bahasa Inggris</td><td class="sm">3 sitasi (OpenAlex)</td></tr>
+<tr><td>Naohiro Ogawa</td><td>Demography and Ageing</td><td class="sm">Oxford University Press, 2006</td><td>Bahasa Inggris</td><td class="sm">2 sitasi (OpenAlex)</td></tr>
+<tr><td>Shandre Mugan Thangavelu</td><td>Productivity in Singapore&#x27;s Retail and Food Services Sectors: Contemporary Issues</td><td class="sm">WORLD SCIENTIFIC, 2016</td><td>Bahasa Inggris</td><td class="sm">2 sitasi (OpenAlex)</td></tr>
+<tr><td>Kok Fong See</td><td>The Cambridge Handbook of Healthcare: Productivity, Efficiency, Effectiveness</td><td class="sm">Cambridge University Press, 2024</td><td>Bahasa Inggris</td><td class="sm">2 sitasi (OpenAlex)</td></tr>
+<tr><td>Wai Ching Poon</td><td>Artificial Intelligence, Environmental Management, and the Low-Carbon Economy</td><td class="sm">Routledge, 2026</td><td>Bahasa Inggris</td><td class="sm">1 sitasi (OpenAlex)</td></tr>
+  </tbody></table></div>
+  <p class="note">Disusun dari katalog buku OpenAlex untuk nama-nama di tab Ekonom (penerbit universitas, penerbit besar, ISEAS, ADB, ANU Press), diurutkan dari sitasi. Buku yang tidak tercatat di OpenAlex bisa terlewat.</p>
+</section>
+</div>
+<div class="panel" id="p-ekonom" role="tabpanel" aria-labelledby="tab-ekonom" data-panel="ekonom">
+<section>
+  <h2>Ekonom yang produktif di jurnal top</h2>
+  <div class="prose"><p>Peneliti yang saat ini (sejauh data OpenAlex menunjukkan) berbasis di Malaysia, dengan minimal 2 artikel di 41 jurnal selama 2014–2026 saat berafiliasi di sana. Kolom "Top 5" tetap menghitung lima jurnal teratas. Peneliti lembaga internasional yang berkantor di Malaysia ikut masuk dan diberi keterangan.</p></div>
+  
+  <div class="filters" role="group" aria-label="Filter area riset" data-target="econ" data-key="a"><span class="note">Relevan untuk:</span><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="1" aria-pressed="false">Area 1</button><button type="button" data-f="2" aria-pressed="false">Area 2</button><button type="button" data-f="3" aria-pressed="false">Area 3</button></div>
+  <div class="tbl"><table id="econ" class="sortable"><thead><tr><th data-sort="0">Nama</th><th data-sort="1">Kampus sekarang</th><th data-sort="2">Bidang</th><th data-sort="3" data-num="1" class="num">Artikel</th><th data-sort="4" data-num="1" class="num">Top 5</th><th>Jurnal utama</th><th data-sort="6">Area</th></tr></thead><tbody>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5035670625" target="_blank" rel="noopener">Sitara Karim</a></td><td>Sunway University</td><td>Pasar keuangan, volatilitas</td><td class="num">11</td><td class="num">0</td><td class="sm">Energy Economics (11)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="3"><td><a href="https://openalex.org/authors/A5078046494" target="_blank" rel="noopener">Arshian Sharif</a></td><td>Sunway University</td><td>Keuangan hijau</td><td class="num">8</td><td class="num">0</td><td class="sm">Energy Economics (7), Transportation Research Part A Policy and Practice (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5073474429" target="_blank" rel="noopener">Akram Shavkatovich Hasanov</a></td><td>Monash University Malaysia</td><td>Pasar keuangan, volatilitas</td><td class="num">6</td><td class="num">0</td><td class="sm">Energy Economics (6)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5004497118" target="_blank" rel="noopener">Mohammed Sharaf Shaiban</a></td><td>Monash University Malaysia</td><td>Pasar keuangan, volatilitas</td><td class="num">4</td><td class="num">0</td><td class="sm">Energy Economics (4)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="1,3"><td><a href="https://openalex.org/authors/A5006670022" target="_blank" rel="noopener">Hooi Hooi Lean</a><sup class="u">*</sup></td><td>i-CATS University College (i-CATS UC)</td><td>Lingkungan, energi</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (3)</td><td class="num">Area 1 Area 3</td></tr>
+<tr data-r="my" data-a="2"><td><a href="https://openalex.org/authors/A5007534620" target="_blank" rel="noopener">Rasyad A. Parinduri</a></td><td>University of Nottingham Malaysia Campus</td><td>Ekonomi keluarga, gender</td><td class="num">3</td><td class="num">0</td><td class="sm">World Development (1), Bulletin of Indonesian Economic Studies (1), J. Development Studies (1)</td><td class="num">Area 2</td></tr>
+<tr data-r="my" data-a="3"><td><a href="https://openalex.org/authors/A5000126843" target="_blank" rel="noopener">Muhammad Shafiullah</a></td><td>University of Nottingham Malaysia Campus</td><td>Lingkungan, energi</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (3)</td><td class="num">Area 3</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5014282625" target="_blank" rel="noopener">Wai Ching Poon</a><sup class="u">*</sup></td><td>Taylor&#x27;s University</td><td>Pasar keuangan, volatilitas</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (2), J. Asian Economics (1)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5054782333" target="_blank" rel="noopener">Norma Binti Mansor</a></td><td>University of Malaya</td><td>Pertumbuhan, produktivitas</td><td class="num">3</td><td class="num">0</td><td class="sm">Asian Development Review (3)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="1"><td><a href="https://openalex.org/authors/A5101621054" target="_blank" rel="noopener">Mohammad Abdullah</a><sup class="u">*</sup></td><td>Universiti Putra Malaysia</td><td>Pasar keuangan, volatilitas</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (3)</td><td class="num">Area 1</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5052689916" target="_blank" rel="noopener">Keshab Shrestha</a></td><td>Monash University Malaysia</td><td>Pasar keuangan, volatilitas</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (3)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="1,3"><td><a href="https://openalex.org/authors/A5020131879" target="_blank" rel="noopener">Steven A. Parker</a></td><td>Sunway University</td><td>Energi, lingkungan, transportasi</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (2), Transportation Research Part A Policy and Practice (1)</td><td class="num">Area 1 Area 3</td></tr>
+<tr data-r="my" data-a="3"><td><a href="https://openalex.org/authors/A5057778458" target="_blank" rel="noopener">Noman Arshed</a></td><td>Sunway University</td><td>Keamanan energi</td><td class="num">3</td><td class="num">0</td><td class="sm">Energy Economics (3)</td><td class="num">Area 3</td></tr>
+<tr data-r="my" data-a="1"><td><a href="https://openalex.org/authors/A5048897315" target="_blank" rel="noopener">Andrew Kam Jia Yi</a></td><td>National University of Malaysia</td><td>FDI, perusahaan multinasional</td><td class="num">3</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (2), Southeast Asian Economies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5091720043" target="_blank" rel="noopener">Hazrul Izuan Shahiri</a></td><td>National University of Malaysia</td><td>Pasar tenaga kerja</td><td class="num">3</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (3)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="3"><td><a href="https://openalex.org/authors/A5047645187" target="_blank" rel="noopener">Siong Hook Law</a></td><td>Universiti Putra Malaysia</td><td>Kebijakan moneter</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Comparative Economics (1), Energy Economics (1)</td><td class="num">Area 3</td></tr>
+<tr data-r="my" data-a="1"><td><a href="https://openalex.org/authors/A5077697544" target="_blank" rel="noopener">Soo Khoon Goh</a></td><td>Universiti Sains Malaysia</td><td>FDI, perusahaan multinasional</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Asian Economics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="my" data-a="3"><td><a href="https://openalex.org/authors/A5047394041" target="_blank" rel="noopener">Zeyun Li</a></td><td>Universiti Sains Malaysia</td><td>Lingkungan, energi</td><td class="num">2</td><td class="num">0</td><td class="sm">Energy Economics (2)</td><td class="num">Area 3</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5108228354" target="_blank" rel="noopener">Naohiro Ogawa</a></td><td>University of Malaya</td><td>Pertumbuhan, produktivitas</td><td class="num">2</td><td class="num">0</td><td class="sm">Asian Development Review (2)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5102761197" target="_blank" rel="noopener">Rajesh Ramachandran</a></td><td>Monash University Malaysia</td><td>Ekonomi pembangunan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Development Economics (1), Asian Development Review (1)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5014149044" target="_blank" rel="noopener">Md Aslam Mia</a></td><td>Universiti Sains Malaysia</td><td>Keuangan mikro, pembangunan</td><td class="num">2</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (2)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5085394302" target="_blank" rel="noopener">Ravichandran K. Subramaniam</a></td><td>Monash University Malaysia</td><td>Pasar keuangan, volatilitas</td><td class="num">2</td><td class="num">0</td><td class="sm">Energy Economics (2)</td><td class="num"></td></tr>
+<tr data-r="my" data-a="1"><td><a href="https://openalex.org/authors/A5109572161" target="_blank" rel="noopener">Wing Thye Woo</a></td><td>Sunway University</td><td>Makro internasional, keuangan</td><td class="num">2</td><td class="num">0</td><td class="sm">J. Asian Economics (2)</td><td class="num">Area 1</td></tr>
+<tr data-r="my" data-a="1"><td><a href="https://openalex.org/authors/A5006845665" target="_blank" rel="noopener">Shandre Mugan Thangavelu</a></td><td>Sunway University</td><td>Pasar tenaga kerja</td><td class="num">2</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (1), Southeast Asian Economies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5064199961" target="_blank" rel="noopener">Kok Fong See</a></td><td>Universiti Sains Malaysia</td><td>Analisis efisiensi (DEA)</td><td class="num">2</td><td class="num">0</td><td class="sm">Energy Economics (2)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5015038124" target="_blank" rel="noopener">Zulkifly Osman</a><sup class="u">*</sup></td><td>Government of Malaysia</td><td>Serikat pekerja</td><td class="num">2</td><td class="num">0</td><td class="sm">Asian-Pacific Economic Literature (2)</td><td class="num"></td></tr>
+<tr data-r="my" data-a=""><td><a href="https://openalex.org/authors/A5011503957" target="_blank" rel="noopener">Eric H. Y. Koh</a></td><td>University of Malaya</td><td>Keuangan dan perbankan Islam</td><td class="num">2</td><td class="num">0</td><td class="sm">Southeast Asian Economies (2)</td><td class="num"></td></tr>
+  </tbody></table></div>
+  <p class="note">Klik nama untuk membuka profil OpenAlex. <sup class="u">*</sup> = kampus sekarang belum pasti (data OpenAlex campur, afiliasi ganda, atau baru pindah); cek situs kampus sebelum menghubungi. "Artikel" hanya menghitung artikel saat penulis berafiliasi di Malaysia.</p>
+  <div class="prose verdict"><p><strong>Untuk area Anda:</strong> banyak peneliti di daftar menulis tentang energi, keuangan, dan lingkungan (Area 3). Rasyad Parinduri (Nottingham Malaysia) banyak meneliti Indonesia{U}.</p></div>
+</section>
+</div>
+<section>
+  <h2>Catatan &amp; sumber</h2>
+  <ol class="fn">
+    <li>Data jurnal: OpenAlex, diambil 30 Nov 2026. Untuk halaman ini daftar jurnal diperluas karena di 20 jurnal top saja jumlah artikelnya terlalu sedikit. Tambahan 21 jurnal: World Development, J. Development Studies, EDCC, World Bank Economic Review, Bulletin of Indonesian Economic Studies, J. Asian Economics, Asian Development Review, Asian Economic Journal, Southeast Asian Economies, Asian-Pacific Economic Literature, Energy Economics, JEEM, J. Health Economics, Health Economics, AJAE, Food Policy, J. Urban Economics, Transportation Research Part A, J. Transport Economics and Policy, Maritime Economics &amp; Logistics, J. Comparative Economics. Ditambah 20 jurnal: AER, Econometrica, JPE, QJE, REStud, AEJ (Applied, Macro, Policy, Micro), REStat, JEEA, EJ, J. Econometrics, JME, JDE, JIE, JPubE, RAND, JLE, JET. Hanya tipe "article". Afiliasi diambil dari tiap artikel. OpenAlex kadang menggabungkan dua orang bernama sama, jadi angka per orang bisa meleset sedikit.</li>
+<li><sup class="u">*</sup> Belum diverifikasi ke sumber resmi: sukuk hijau pertama, lembaga kebijakan, institut transportasi, afiliasi Parinduri.</li>
+  </ol>
+</section>
+</div>
+<script>
+(function(){
+  const ids=["intro", "bidang", "kampus", "buku", "ekonom"];
+  function show(){const h=location.hash.slice(1),cur=ids.includes(h)?h:"intro";
+    document.querySelectorAll("[data-panel]").forEach(p=>p.hidden=p.dataset.panel!==cur);
+    document.querySelectorAll("[data-tab]").forEach(a=>a.setAttribute("aria-selected",a.dataset.tab===cur?"true":"false"));}
+  window.addEventListener("hashchange",()=>{show();window.scrollTo(0,0)});show();
+  const state={};
+  document.querySelectorAll(".filters").forEach(g=>{const tgt=g.dataset.target||"cmp",key=g.dataset.key||"r";
+    (state[tgt]=state[tgt]||{})[key]="all";const btns=[...g.querySelectorAll("button")];
+    btns.forEach(b=>b.addEventListener("click",()=>{btns.forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));
+      state[tgt][key]=b.dataset.f;document.querySelectorAll("#"+tgt+" tbody tr").forEach(r=>{
+        r.hidden=!Object.entries(state[tgt]).every(([k,v])=>v==="all"||(r.dataset[k]||"").split(",").includes(v));});}));});
+  document.querySelectorAll("table").forEach(t=>{t.querySelectorAll("th[data-sort]").forEach(th=>{let asc=!th.dataset.num;
+    th.addEventListener("click",()=>{const i=+th.dataset.sort,tb=t.tBodies[0],n=!!th.dataset.num;
+      [...tb.rows].sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+        return (n?(parseFloat(x)||0)-(parseFloat(y)||0):x.localeCompare(y,"id"))*(asc?1:-1)}).forEach(r=>tb.appendChild(r));asc=!asc;});});});
+})();
+</script>
+</body>
+</html>
