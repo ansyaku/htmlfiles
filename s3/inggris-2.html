@@ -71,11 +71,13 @@ sup.u{color:var(--warn);font-weight:600}
 .verdict{border-left:3px solid var(--accent);padding-left:1rem}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
 :root{--g0:#2f5d9c;--g1:#b0413e;--g2:#1f7a5a;--g3:#9a6b00;--g4:#6b4f9e;--g5:#0f6b5c;--g6:#a8326e;--g7:#5a5fa8;--g8:#7a5c2e;--g9:#2e6f8e;--g10:#8e3b2e;--g11:#4f7a28;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}}:root[data-theme="dark"]{--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}.tag.k0{color:var(--g0)}</style>
 </head>
 <body>
 <div class="wrap">
 <header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
   <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
   <h1>Ilmu Ekonomi di Inggris (2)</h1>
   <p class="lede prose">Kampus dan lembaga Inggris di luar Oxford, Cambridge, dan LSE: dept kuat lainnya, pusat spesialis, lembaga non-kampus, dan ekonom paling produktif di jurnal top.</p>
@@ -114,18 +116,25 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <section>
   <h2>Bidang fokus utama</h2>
   <p class="prose">Di jurnal mana peneliti kampus dan lembaga Inggris di luar Oxford, Cambridge, dan LSE paling sering terbit. Data OpenAlex: artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di kampus itu. Jumlah artikel: Kampus lain di Inggris 2.692 (574 Top 5).</p>
-  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kampus lain di Inggris %</th></tr></thead><tbody>
-<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:27.7;--c:var(--g0)"></span>11.1</td></tr>
-<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:16.7;--c:var(--g0)"></span>6.7</td></tr>
-<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:19.8;--c:var(--g0)"></span>7.9</td></tr>
-<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:13.5;--c:var(--g0)"></span>5.4</td></tr>
-<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:53.3;--c:var(--g0)"></span>21.3</td></tr>
-<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.0;--c:var(--g0)"></span>6.8</td></tr>
-<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:9.8;--c:var(--g0)"></span>3.9</td></tr>
-<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:4.6;--c:var(--g0)"></span>1.9</td></tr>
-<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:3.8;--c:var(--g0)"></span>1.5</td></tr>
+  <div class="tbl"><table class="bars"><thead><tr><th>Jurnal</th><th class="num">Kampus lain di Inggris %</th></tr></thead><tbody>
+<tr><td>Top 5*</td><td class="num"><span class="bar" style="--w:53.3;--c:var(--g0)"></span>21.3</td></tr>
+<tr><td>Economic Journal</td><td class="num"><span class="bar" style="--w:30.1;--c:var(--g0)"></span>12.0</td></tr>
+<tr><td>Journal of Econometrics</td><td class="num"><span class="bar" style="--w:27.7;--c:var(--g0)"></span>11.1</td></tr>
+<tr><td>Journal of Economic Theory</td><td class="num"><span class="bar" style="--w:19.8;--c:var(--g0)"></span>7.9</td></tr>
+<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:17.0;--c:var(--g0)"></span>6.8</td></tr>
+<tr><td>Journal of Development Economics</td><td class="num"><span class="bar" style="--w:16.7;--c:var(--g0)"></span>6.7</td></tr>
+<tr><td>Journal of the European Economic Association</td><td class="num"><span class="bar" style="--w:16.4;--c:var(--g0)"></span>6.6</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:14.0;--c:var(--g0)"></span>5.6</td></tr>
+<tr><td>Journal of International Economics</td><td class="num"><span class="bar" style="--w:13.5;--c:var(--g0)"></span>5.4</td></tr>
+<tr><td>Journal of Monetary Economics</td><td class="num"><span class="bar" style="--w:9.8;--c:var(--g0)"></span>3.9</td></tr>
+<tr><td>American Economic Journal: Microeconomics</td><td class="num"><span class="bar" style="--w:7.8;--c:var(--g0)"></span>3.1</td></tr>
+<tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:5.4;--c:var(--g0)"></span>2.2</td></tr>
+<tr><td>American Economic Journal: Macroeconomics</td><td class="num"><span class="bar" style="--w:5.1;--c:var(--g0)"></span>2.0</td></tr>
+<tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:4.9;--c:var(--g0)"></span>2.0</td></tr>
+<tr><td>Journal of Labor Economics</td><td class="num"><span class="bar" style="--w:4.6;--c:var(--g0)"></span>1.9</td></tr>
+<tr><td>RAND Journal of Economics</td><td class="num"><span class="bar" style="--w:3.8;--c:var(--g0)"></span>1.5</td></tr>
   </tbody></table></div>
-  <p class="note">Persentase = bagian dari seluruh artikel kampus itu di 20 jurnal. CEPR (dan NBER) tidak dihitung sebagai afiliasi karena hampir semua ekonom terdaftar di sana sebagai anggota jaringan.</p>
+  <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel kampus itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. CEPR (dan NBER) tidak dihitung sebagai afiliasi karena hampir semua ekonom terdaftar di sana sebagai anggota jaringan.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> sebaran bidang mirip rata-rata Inggris. Ekonometrika kuat di Essex, UCL, dan Warwick; makro-moneter terangkat oleh Bank of England; ekonomi publik oleh IFS.</p></div>
 </section>
 </div>
@@ -306,7 +315,7 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5072767758" target="_blank" rel="noopener">Cevat Giray Aksoy</a><sup class="u">*</sup></td><td>King&#x27;s College London</td><td>Ekonomi pembangunan</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Development Economics (5), J. Public Economics (1), Review of Economic Studies (1)</td><td class="num"></td></tr>
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5035300858" target="_blank" rel="noopener">Hyejin Ku</a></td><td>University College London</td><td>Migrasi</td><td class="num">8</td><td class="num">1</td><td class="sm">J. Labor Economics (2), Economic Journal (2), J. Public Economics (1)</td><td class="num"></td></tr>
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5015415854" target="_blank" rel="noopener">Degui Li</a><sup class="u">*</sup></td><td>University of York</td><td>Ekonometrika</td><td class="num">10</td><td class="num">0</td><td class="sm">J. Econometrics (10)</td><td class="num"></td></tr>
-<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5057617903" target="_blank" rel="noopener">Ahmed Tahoun</a></td><td>London Business School</td><td>Political Influence and Corporate Strategies</td><td class="num">3</td><td class="num">3</td><td class="sm">Quarterly J. Economics (2), Review of Economic Studies (1)</td><td class="num">Area 1</td></tr>
+<tr data-r="other" data-a="1"><td><a href="https://openalex.org/authors/A5057617903" target="_blank" rel="noopener">Ahmed Tahoun</a></td><td>London Business School</td><td>Pengaruh politik, perusahaan</td><td class="num">3</td><td class="num">3</td><td class="sm">Quarterly J. Economics (2), Review of Economic Studies (1)</td><td class="num">Area 1</td></tr>
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5062624283" target="_blank" rel="noopener">Oleksandr Talavera</a></td><td>University of Birmingham</td><td>Penetapan harga, konsumen</td><td class="num">5</td><td class="num">2</td><td class="sm">American Economic Review (2), J. the European Economic Association (1), J. Econometrics (1)</td><td class="num"></td></tr>
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5002789200" target="_blank" rel="noopener">Lucie Gadenne</a></td><td>University of Warwick</td><td>Pajak, kepatuhan</td><td class="num">5</td><td class="num">2</td><td class="sm">AEJ Applied Economics (1), Review of Economic Studies (1), J. Public Economics (1)</td><td class="num"></td></tr>
 <tr data-r="other" data-a=""><td><a href="https://openalex.org/authors/A5067000265" target="_blank" rel="noopener">Maia Güell</a></td><td>University of Edinburgh</td><td>Mobilitas antargenerasi</td><td class="num">5</td><td class="num">2</td><td class="sm">Economic Journal (2), Review of Economic Studies (1), J. Political Economy (1)</td><td class="num"></td></tr>

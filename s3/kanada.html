@@ -71,11 +71,13 @@ sup.u{color:var(--warn);font-weight:600}
 .verdict{border-left:3px solid var(--accent);padding-left:1rem}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
 .tag.ca{color:var(--ca)}:root{--ca:#2f5d9c;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ca:#7fa8e6;}}:root[data-theme="dark"]{--ca:#7fa8e6;}</style>
 </head>
 <body>
 <div class="wrap">
 <header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
   <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
   <h1>Ilmu Ekonomi di Kanada</h1>
   <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Kanada dibanding departemen IE konvensional, apa bidang fokusnya, kampus yang kuat, siapa ekonomnya, dan buku mereka?</p>
@@ -110,19 +112,26 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
 <section>
   <h2>Bidang fokus utama</h2>
-  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Kanada paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Kanada. Jumlahnya: Kanada 1.539 artikel (357 di Top 5).</p>
-  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kanada %</th></tr></thead><tbody>
-<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:31.0;--c:var(--ca)"></span>12.4</td></tr>
-<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:12.2;--c:var(--ca)"></span>4.9</td></tr>
-<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:18.2;--c:var(--ca)"></span>7.3</td></tr>
-<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:19.0;--c:var(--ca)"></span>7.6</td></tr>
-<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:58.0;--c:var(--ca)"></span>23.2</td></tr>
-<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:14.5;--c:var(--ca)"></span>5.8</td></tr>
-<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:15.8;--c:var(--ca)"></span>6.3</td></tr>
-<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:9.4;--c:var(--ca)"></span>3.8</td></tr>
-<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.9;--c:var(--ca)"></span>1.9</td></tr>
+  <p class="prose">Di jurnal mana peneliti dari Kanada paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Kanada. Jumlahnya: Kanada 1.539 artikel (357 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Jurnal</th><th class="num">Kanada %</th></tr></thead><tbody>
+<tr><td>Top 5*</td><td class="num"><span class="bar" style="--w:58.0;--c:var(--ca)"></span>23.2</td></tr>
+<tr><td>Journal of Econometrics</td><td class="num"><span class="bar" style="--w:31.0;--c:var(--ca)"></span>12.4</td></tr>
+<tr><td>Journal of International Economics</td><td class="num"><span class="bar" style="--w:19.0;--c:var(--ca)"></span>7.6</td></tr>
+<tr><td>Journal of Economic Theory</td><td class="num"><span class="bar" style="--w:18.2;--c:var(--ca)"></span>7.3</td></tr>
+<tr><td>Journal of Monetary Economics</td><td class="num"><span class="bar" style="--w:15.8;--c:var(--ca)"></span>6.3</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:14.9;--c:var(--ca)"></span>6.0</td></tr>
+<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:14.5;--c:var(--ca)"></span>5.8</td></tr>
+<tr><td>Economic Journal</td><td class="num"><span class="bar" style="--w:13.3;--c:var(--ca)"></span>5.3</td></tr>
+<tr><td>Journal of Development Economics</td><td class="num"><span class="bar" style="--w:12.2;--c:var(--ca)"></span>4.9</td></tr>
+<tr><td>Journal of Labor Economics</td><td class="num"><span class="bar" style="--w:9.4;--c:var(--ca)"></span>3.8</td></tr>
+<tr><td>Journal of the European Economic Association</td><td class="num"><span class="bar" style="--w:8.8;--c:var(--ca)"></span>3.5</td></tr>
+<tr><td>American Economic Journal: Microeconomics</td><td class="num"><span class="bar" style="--w:8.0;--c:var(--ca)"></span>3.2</td></tr>
+<tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:7.8;--c:var(--ca)"></span>3.1</td></tr>
+<tr><td>American Economic Journal: Macroeconomics</td><td class="num"><span class="bar" style="--w:7.8;--c:var(--ca)"></span>3.1</td></tr>
+<tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:6.5;--c:var(--ca)"></span>2.6</td></tr>
+<tr><td>RAND Journal of Economics</td><td class="num"><span class="bar" style="--w:4.9;--c:var(--ca)"></span>1.9</td></tr>
   </tbody></table></div>
-  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel wilayah itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. Urutan baris: Top 5 lebih dulu, lalu jurnal lain dari porsi terbesar. Jurnal bidang (mis. Journal of Econometrics, Journal of Development Economics) bisa dibaca sebagai penanda bidang.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> perdagangan internasional, tenaga kerja, dan makro-moneter (Bank of Canada) paling menonjol; teori kuat di Toronto. Porsi Top 5 sekitar 23%, setara Prancis.</p></div>
 </section>
 </div>

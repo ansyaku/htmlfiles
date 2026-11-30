@@ -71,11 +71,13 @@ sup.u{color:var(--warn);font-weight:600}
 .verdict{border-left:3px solid var(--accent);padding-left:1rem}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
 :root{--g0:#2f5d9c;--g1:#b0413e;--g2:#1f7a5a;--g3:#9a6b00;--g4:#6b4f9e;--g5:#0f6b5c;--g6:#a8326e;--g7:#5a5fa8;--g8:#7a5c2e;--g9:#2e6f8e;--g10:#8e3b2e;--g11:#4f7a28;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}}:root[data-theme="dark"]{--g0:#7fa8e6;--g1:#e5847c;--g2:#6cd1aa;--g3:#e0b25c;--g4:#b29ae0;--g5:#5cc4ad;--g6:#e07fae;--g7:#a3a7e8;--g8:#d4b07a;--g9:#7cc3e0;--g10:#e39a8c;--g11:#a6d47a;}.tag.k0{color:var(--g0)}</style>
 </head>
 <body>
 <div class="wrap">
 <header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
   <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
   <h1>Ilmu Ekonomi di Amerika (3)</h1>
   <p class="lede prose">Kampus dan lembaga AS di luar 19 dept di Amerika-1 dan Amerika-2: dept kuat lainnya, sekolah spesialis, lembaga non-kampus, dan ekonom paling produktif di jurnal top.</p>
@@ -114,18 +116,25 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <section>
   <h2>Bidang fokus utama</h2>
   <p class="prose">Di jurnal mana peneliti kampus dan lembaga AS di luar Amerika-1 dan Amerika-2 paling sering terbit. Data OpenAlex: artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di kampus itu. Jumlah artikel: Kampus lain di AS 9.184 (2.290 Top 5).</p>
-  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Kampus lain di AS %</th></tr></thead><tbody>
-<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:22.5;--c:var(--g0)"></span>9.0</td></tr>
-<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:21.1;--c:var(--g0)"></span>8.4</td></tr>
-<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:13.1;--c:var(--g0)"></span>5.2</td></tr>
-<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:15.7;--c:var(--g0)"></span>6.3</td></tr>
-<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:62.3;--c:var(--g0)"></span>24.9</td></tr>
-<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:19.9;--c:var(--g0)"></span>7.9</td></tr>
-<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:14.8;--c:var(--g0)"></span>5.9</td></tr>
-<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:6.7;--c:var(--g0)"></span>2.7</td></tr>
-<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:4.8;--c:var(--g0)"></span>1.9</td></tr>
+  <div class="tbl"><table class="bars"><thead><tr><th>Jurnal</th><th class="num">Kampus lain di AS %</th></tr></thead><tbody>
+<tr><td>Top 5*</td><td class="num"><span class="bar" style="--w:62.3;--c:var(--g0)"></span>24.9</td></tr>
+<tr><td>Journal of Econometrics</td><td class="num"><span class="bar" style="--w:22.5;--c:var(--g0)"></span>9.0</td></tr>
+<tr><td>Journal of Development Economics</td><td class="num"><span class="bar" style="--w:21.1;--c:var(--g0)"></span>8.4</td></tr>
+<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:19.9;--c:var(--g0)"></span>7.9</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:18.0;--c:var(--g0)"></span>7.2</td></tr>
+<tr><td>Journal of International Economics</td><td class="num"><span class="bar" style="--w:15.7;--c:var(--g0)"></span>6.3</td></tr>
+<tr><td>Journal of Monetary Economics</td><td class="num"><span class="bar" style="--w:14.8;--c:var(--g0)"></span>5.9</td></tr>
+<tr><td>Journal of Economic Theory</td><td class="num"><span class="bar" style="--w:13.1;--c:var(--g0)"></span>5.2</td></tr>
+<tr><td>Economic Journal</td><td class="num"><span class="bar" style="--w:12.0;--c:var(--g0)"></span>4.8</td></tr>
+<tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:10.1;--c:var(--g0)"></span>4.0</td></tr>
+<tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:8.6;--c:var(--g0)"></span>3.5</td></tr>
+<tr><td>American Economic Journal: Macroeconomics</td><td class="num"><span class="bar" style="--w:7.8;--c:var(--g0)"></span>3.1</td></tr>
+<tr><td>American Economic Journal: Microeconomics</td><td class="num"><span class="bar" style="--w:6.8;--c:var(--g0)"></span>2.7</td></tr>
+<tr><td>Journal of Labor Economics</td><td class="num"><span class="bar" style="--w:6.7;--c:var(--g0)"></span>2.7</td></tr>
+<tr><td>Journal of the European Economic Association</td><td class="num"><span class="bar" style="--w:5.9;--c:var(--g0)"></span>2.3</td></tr>
+<tr><td>RAND Journal of Economics</td><td class="num"><span class="bar" style="--w:4.8;--c:var(--g0)"></span>1.9</td></tr>
   </tbody></table></div>
-  <p class="note">Persentase = bagian dari seluruh artikel kampus itu di 20 jurnal. NBER dan CEPR tidak dihitung sebagai afiliasi karena hampir semua ekonom AS terdaftar di sana.</p>
+  <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel kampus itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. NBER dan CEPR tidak dihitung sebagai afiliasi karena hampir semua ekonom AS terdaftar di sana.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> sebaran bidangnya mirip rata-rata AS. Porsi makro-moneter terangkat oleh Federal Reserve, dan porsi ekonomi pembangunan oleh Bank Dunia.</p></div>
 </section>
 </div>

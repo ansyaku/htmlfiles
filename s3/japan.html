@@ -71,11 +71,13 @@ sup.u{color:var(--warn);font-weight:600}
 .verdict{border-left:3px solid var(--accent);padding-left:1rem}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
 .tag.jp{color:var(--jp)}:root{--jp:#b0413e}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--jp:#e5847c}}:root[data-theme="dark"]{--jp:#e5847c}</style>
 </head>
 <body>
 <div class="wrap">
 <header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
   <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
   <h1>Ilmu Ekonomi di Jepang</h1>
   <p class="lede prose">Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Jepang dibanding departemen IE konvensional, apa bidang fokusnya, kampus mana yang kuat, siapa ekonomnya, dan adakah buku mereka dalam bahasa Inggris?</p>
@@ -130,19 +132,26 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
 <section>
   <h2>Bidang fokus utama</h2>
-  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Jepang paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Jepang. Jumlahnya: Jepang 335 artikel (54 di Top 5).</p>
-  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Jepang %</th></tr></thead><tbody>
-<tr><td>Ekonometrika<div class="sm">Journal of Econometrics</div></td><td class="num"><span class="bar" style="--w:35.1;--c:var(--jp)"></span>14.0</td></tr>
-<tr><td>Ekonomi pembangunan<div class="sm">J. Development Economics</div></td><td class="num"><span class="bar" style="--w:14.9;--c:var(--jp)"></span>6.0</td></tr>
-<tr><td>Teori ekonomi<div class="sm">J. Economic Theory</div></td><td class="num"><span class="bar" style="--w:48.5;--c:var(--jp)"></span>19.4</td></tr>
-<tr><td>Perdagangan internasional<div class="sm">J. International Economics</div></td><td class="num"><span class="bar" style="--w:16.4;--c:var(--jp)"></span>6.6</td></tr>
-<tr><td>Lima jurnal teratas (Top 5)<div class="sm">AER, ECMA, JPE, QJE, REStud</div></td><td class="num"><span class="bar" style="--w:40.3;--c:var(--jp)"></span>16.1</td></tr>
-<tr><td>Ekonomi publik<div class="sm">J. Public Economics</div></td><td class="num"><span class="bar" style="--w:17.9;--c:var(--jp)"></span>7.2</td></tr>
-<tr><td>Makro-moneter<div class="sm">J. Monetary Economics</div></td><td class="num"><span class="bar" style="--w:15.7;--c:var(--jp)"></span>6.3</td></tr>
-<tr><td>Tenaga kerja<div class="sm">J. Labor Economics</div></td><td class="num"><span class="bar" style="--w:4.5;--c:var(--jp)"></span>1.8</td></tr>
-<tr><td>Organisasi industri<div class="sm">RAND J. Economics</div></td><td class="num"><span class="bar" style="--w:6.7;--c:var(--jp)"></span>2.7</td></tr>
+  <p class="prose">Di jurnal mana peneliti dari Jepang paling sering terbit. Datanya dari OpenAlex: semua artikel 2014–2026 di 20 jurnal ekonomi teratas dengan minimal satu penulis berafiliasi di Jepang. Jumlahnya: Jepang 335 artikel (54 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Jurnal</th><th class="num">Jepang %</th></tr></thead><tbody>
+<tr><td>Top 5*</td><td class="num"><span class="bar" style="--w:40.3;--c:var(--jp)"></span>16.1</td></tr>
+<tr><td>Journal of Economic Theory</td><td class="num"><span class="bar" style="--w:48.5;--c:var(--jp)"></span>19.4</td></tr>
+<tr><td>Journal of Econometrics</td><td class="num"><span class="bar" style="--w:35.1;--c:var(--jp)"></span>14.0</td></tr>
+<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:17.9;--c:var(--jp)"></span>7.2</td></tr>
+<tr><td>Journal of International Economics</td><td class="num"><span class="bar" style="--w:16.4;--c:var(--jp)"></span>6.6</td></tr>
+<tr><td>Journal of Monetary Economics</td><td class="num"><span class="bar" style="--w:15.7;--c:var(--jp)"></span>6.3</td></tr>
+<tr><td>Journal of Development Economics</td><td class="num"><span class="bar" style="--w:14.9;--c:var(--jp)"></span>6.0</td></tr>
+<tr><td>American Economic Journal: Microeconomics</td><td class="num"><span class="bar" style="--w:11.2;--c:var(--jp)"></span>4.5</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:9.0;--c:var(--jp)"></span>3.6</td></tr>
+<tr><td>Economic Journal</td><td class="num"><span class="bar" style="--w:8.2;--c:var(--jp)"></span>3.3</td></tr>
+<tr><td>American Economic Journal: Macroeconomics</td><td class="num"><span class="bar" style="--w:8.2;--c:var(--jp)"></span>3.3</td></tr>
+<tr><td>Journal of the European Economic Association</td><td class="num"><span class="bar" style="--w:6.7;--c:var(--jp)"></span>2.7</td></tr>
+<tr><td>RAND Journal of Economics</td><td class="num"><span class="bar" style="--w:6.7;--c:var(--jp)"></span>2.7</td></tr>
+<tr><td>Journal of Labor Economics</td><td class="num"><span class="bar" style="--w:4.5;--c:var(--jp)"></span>1.8</td></tr>
+<tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:3.7;--c:var(--jp)"></span>1.5</td></tr>
+<tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:3.0;--c:var(--jp)"></span>1.2</td></tr>
   </tbody></table></div>
-  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 20 jurnal. Jurnal umum lain (REStat, EJ, JEEA, AEJ) tidak dimasukkan karena tidak mewakili satu bidang.</p>
+  <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel wilayah itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. Urutan baris: Top 5 lebih dulu, lalu jurnal lain dari porsi terbesar. Jurnal bidang (mis. Journal of Econometrics, Journal of Development Economics) bisa dibaca sebagai penanda bidang.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong></p><ul class="clean">
       <li><strong>Teori ekonomi paling dominan</strong>: hampir satu dari lima artikel terbit di <em>Journal of Economic Theory</em>. Topik terbanyak adalah teori permainan, voting, lelang, dan desain pasar (Kojima, Kandori, Oyama, ISER Osaka).</li>
       <li><strong>Proporsi Top 5 tinggi</strong>: 54 dari 335 artikel (16%), dua kali proporsi China daratan.</li>
