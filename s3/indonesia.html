@@ -71,11 +71,13 @@ sup.u{color:var(--warn);font-weight:600}
 .verdict{border-left:3px solid var(--accent);padding-left:1rem}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
 .tag.id{color:var(--id)}:root{--id:#b0413e;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--id:#e5847c;}}:root[data-theme="dark"]{--id:#e5847c;}</style>
 </head>
 <body>
 <div class="wrap">
 <header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
   <span class="eyebrow">Catatan riset S3 · 30 Nov 2026</span>
   <h1>Ilmu Ekonomi di Indonesia</h1>
   <p class="lede prose">Periode data: 2000–2026. Pertanyaan: apa yang berbeda dari departemen Ilmu Ekonomi di Indonesia dibanding departemen IE konvensional, apa bidang fokus risetnya yang terbit internasional, kampus mana yang paling aktif, siapa penelitinya, dan buku apa yang mereka tulis dalam bahasa Inggris?</p>
@@ -117,18 +119,34 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <div class="panel" id="p-bidang" role="tabpanel" aria-labelledby="tab-bidang" data-panel="bidang">
 <section>
   <h2>Bidang fokus utama</h2>
-  <p class="prose">Ukuran yang dipakai: di jurnal mana peneliti dari Indonesia paling sering terbit. Datanya dari OpenAlex: semua artikel 2000–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) dengan minimal satu penulis berafiliasi di Indonesia. Jumlahnya: Indonesia 342 artikel (2 di Top 5).</p>
-  <div class="tbl"><table class="bars"><thead><tr><th>Bidang (jurnal acuan)</th><th class="num">Indonesia %</th></tr></thead><tbody>
-<tr><td>20 jurnal top<div class="sm">AER, Econometrica, JPE, QJE, REStud, AEJ, JDE, JIE, dst.</div></td><td class="num"><span class="bar" style="--w:8.8;--c:var(--id)"></span>3.5</td></tr>
-<tr><td>Pembangunan<div class="sm">World Dev., JDS, EDCC, WBER, JDE</div></td><td class="num"><span class="bar" style="--w:68.0;--c:var(--id)"></span>27.2</td></tr>
-<tr><td>Kawasan Asia &amp; ASEAN<div class="sm">BIES, J. Asian Econ., ADR, AEJ (Asia), SE Asian Econ., APEL</div></td><td class="num"><span class="bar" style="--w:138.9;--c:var(--id)"></span>55.6</td></tr>
-<tr><td>Energi &amp; lingkungan<div class="sm">Energy Econ., JEEM</div></td><td class="num"><span class="bar" style="--w:11.0;--c:var(--id)"></span>4.4</td></tr>
-<tr><td>Kesehatan<div class="sm">J. Health Econ., Health Econ.</div></td><td class="num"><span class="bar" style="--w:5.1;--c:var(--id)"></span>2.0</td></tr>
-<tr><td>Pertanian &amp; pangan<div class="sm">AJAE, Food Policy</div></td><td class="num"><span class="bar" style="--w:8.0;--c:var(--id)"></span>3.2</td></tr>
-<tr><td>Perkotaan &amp; transportasi<div class="sm">JUE, TR-A, JTEP, Maritime Econ. &amp; Logistics</div></td><td class="num"><span class="bar" style="--w:13.2;--c:var(--id)"></span>5.3</td></tr>
-<tr><td>Ekonomi komparatif<div class="sm">J. Comparative Econ.</div></td><td class="num"><span class="bar" style="--w:0.0;--c:var(--id)"></span>0.0</td></tr>
+  <p class="prose">Di jurnal mana peneliti dari Indonesia paling sering terbit. Datanya dari OpenAlex: semua artikel 2000–2026 di 41 jurnal (20 jurnal ekonomi teratas ditambah 21 jurnal bidang dan kawasan) dengan minimal satu penulis berafiliasi di Indonesia. Jumlahnya: Indonesia 342 artikel (2 di Top 5).</p>
+  <div class="tbl"><table class="bars"><thead><tr><th>Jurnal</th><th class="num">Indonesia %</th></tr></thead><tbody>
+<tr><td>Top 5*</td><td class="num"><span class="bar" style="--w:1.5;--c:var(--id)"></span>0.6</td></tr>
+<tr><td>Bulletin of Indonesian Economic Studies</td><td class="num"><span class="bar" style="--w:82.6;--c:var(--id)"></span>33.0</td></tr>
+<tr><td>World Development</td><td class="num"><span class="bar" style="--w:51.9;--c:var(--id)"></span>20.8</td></tr>
+<tr><td>Journal of Asian Economics</td><td class="num"><span class="bar" style="--w:26.3;--c:var(--id)"></span>10.5</td></tr>
+<tr><td>Transportation Research Part A Policy and Practice</td><td class="num"><span class="bar" style="--w:11.0;--c:var(--id)"></span>4.4</td></tr>
+<tr><td>Asian Economic Journal</td><td class="num"><span class="bar" style="--w:9.5;--c:var(--id)"></span>3.8</td></tr>
+<tr><td>Asian Development Review</td><td class="num"><span class="bar" style="--w:8.8;--c:var(--id)"></span>3.5</td></tr>
+<tr><td>Journal of Development Studies</td><td class="num"><span class="bar" style="--w:8.0;--c:var(--id)"></span>3.2</td></tr>
+<tr><td>Energy Economics</td><td class="num"><span class="bar" style="--w:8.0;--c:var(--id)"></span>3.2</td></tr>
+<tr><td>Asian-Pacific Economic Literature</td><td class="num"><span class="bar" style="--w:7.3;--c:var(--id)"></span>2.9</td></tr>
+<tr><td>Food Policy</td><td class="num"><span class="bar" style="--w:5.8;--c:var(--id)"></span>2.3</td></tr>
+<tr><td>Southeast Asian Economies</td><td class="num"><span class="bar" style="--w:4.4;--c:var(--id)"></span>1.8</td></tr>
+<tr><td>Journal of Development Economics</td><td class="num"><span class="bar" style="--w:4.4;--c:var(--id)"></span>1.8</td></tr>
+<tr><td>World Bank Economic Review</td><td class="num"><span class="bar" style="--w:2.9;--c:var(--id)"></span>1.2</td></tr>
+<tr><td>Health Economics</td><td class="num"><span class="bar" style="--w:2.9;--c:var(--id)"></span>1.2</td></tr>
+<tr><td>Journal of Environmental Economics and Management</td><td class="num"><span class="bar" style="--w:2.9;--c:var(--id)"></span>1.2</td></tr>
+<tr><td>Maritime Economics &amp; Logistics</td><td class="num"><span class="bar" style="--w:2.2;--c:var(--id)"></span>0.9</td></tr>
+<tr><td>American Journal of Agricultural Economics</td><td class="num"><span class="bar" style="--w:2.2;--c:var(--id)"></span>0.9</td></tr>
+<tr><td>Journal of Health Economics</td><td class="num"><span class="bar" style="--w:2.2;--c:var(--id)"></span>0.9</td></tr>
+<tr><td>Journal of Human Resources</td><td class="num"><span class="bar" style="--w:1.5;--c:var(--id)"></span>0.6</td></tr>
+<tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:1.5;--c:var(--id)"></span>0.6</td></tr>
+<tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:0.7;--c:var(--id)"></span>0.3</td></tr>
+<tr><td>Economic Development and Cultural Change</td><td class="num"><span class="bar" style="--w:0.7;--c:var(--id)"></span>0.3</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:0.7;--c:var(--id)"></span>0.3</td></tr>
   </tbody></table></div>
-  <p class="note">Persentase = bagian dari seluruh artikel wilayah itu di 41 jurnal. Satu jurnal bisa masuk dua baris (mis. JDE masuk "20 jurnal top" dan "Pembangunan"), jadi jumlah persentase bisa lebih dari 100.</p>
+  <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel wilayah itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. Urutan baris: Top 5 lebih dulu, lalu jurnal lain dari porsi terbesar. Jurnal bidang (mis. Journal of Econometrics, Journal of Development Economics) bisa dibaca sebagai penanda bidang.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> riset Indonesia yang terbit internasional didominasi ekonomi pembangunan, jurnal kawasan (terutama BIES), serta kehutanan dan lingkungan (CIFOR). Porsi 20 jurnal top sangat kecil.</p></div>
 </section>
 </div>
