@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buku untuk Memahami Data Panel: CEM, FEM, REM, Panel Dinamis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>body{margin:0}[hidden]{display:none!important}
+
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
+
+.t{display:inline-block;font:500 .7rem/1 var(--f-mono);padding:.25rem .4rem;border-radius:3px;border:1px solid currentColor;margin:0 .2rem .2rem 0;color:var(--muted)}.t.cem{color:var(--hk)}.t.fem{color:var(--cn)}.t.rem{color:var(--tw)}.t.dyn{color:var(--accent)}td.b{font-weight:500}td .sub{display:block;font-size:.85rem;color:var(--muted);font-weight:400}.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.75rem}.terms div{border:1px solid var(--line);border-radius:6px;padding:.8rem;background:var(--surface);display:flex;flex-direction:column;gap:.35rem}.terms b{font-family:var(--f-head)}.terms span{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
+  <span class="eyebrow">Catatan riset S3 · bacaan metode · 1 Des 2026</span>
+  <h1>Buku untuk Memahami Data Panel</h1>
+  <p class="lede prose">Daftar bacaan untuk Common Effect Model (CEM), Fixed Effect Model (FEM), Random Effect Model (REM), dan panel dinamis, dari tingkat S1 sampai S3, ditambah paper kunci dan jembatan ke model struktural.</p>
+</header>
+
+<section>
+  <h2>Empat model dalam satu halaman</h2>
+  <div class="terms">
+    <div><b><span class="t cem">CEM</span> Common Effect</b><span>Disebut <em>pooled OLS</em> di buku internasional. Semua observasi digabung; perbedaan antarindividu diabaikan.</span></div>
+    <div><b><span class="t fem">FEM</span> Fixed Effect</b><span>Disebut <em>within</em> atau LSDV. Tiap individu punya intersep sendiri yang boleh berkorelasi dengan X; hanya variasi dalam individu yang dipakai.</span></div>
+    <div><b><span class="t rem">REM</span> Random Effect</b><span>Disebut <em>error components</em> (GLS). Efek individu dianggap acak dan tidak berkorelasi dengan X; lebih efisien, tetapi asumsinya kuat.</span></div>
+    <div><b><span class="t dyn">Dinamis</span> Panel dinamis</b><span>Ada <em>y</em> periode lalu di sisi kanan. FE menjadi bias jika T kecil (bias Nickell), jadi dipakai IV/GMM: Anderson–Hsiao, Arellano–Bond, Blundell–Bond.</span></div>
+  </div>
+  <p class="prose note">Istilah CEM, FEM, REM dan urutan uji Chow → LM → Hausman lazim di buku dan skripsi Indonesia. Buku internasional jarang memakai urutan itu. Mereka lebih menekankan asumsi identifikasi (apakah efek individu berkorelasi dengan X), standard error yang di-<em>cluster</em>, dan pendekatan Mundlak (correlated random effects).</p>
+</section>
+
+<section>
+  <h2>Urutan baca yang disarankan</h2>
+  <ol class="prose" style="margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem">
+    <li><strong>Konsep:</strong> Wooldridge <em>Introductory</em> bab 13–14, lalu Angrist–Pischke bab 5.</li>
+    <li><strong>Inti S3:</strong> Wooldridge 2010 bab 10–11; Baltagi bab 2–4 sebagai rujukan.</li>
+    <li><strong>Panel dinamis:</strong> Baltagi bab 8 atau Hsiao bab 4, lalu paper Arellano–Bond, Blundell–Bond, dan kedua paper Roodman.</li>
+    <li><strong>Praktik:</strong> Cameron–Trivedi <em>Using Stata</em> atau Croissant–Millo (R).</li>
+    <li><strong>Lanjutan:</strong> Pesaran atau Sul jika T besar atau ada guncangan bersama; Arellano 2003 untuk teori GMM.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Buku</h2>
+  <div class="filters" role="group" aria-label="topik" data-key="t"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="cem" aria-pressed="false">CEM</button><button type="button" data-f="fem" aria-pressed="false">FEM</button><button type="button" data-f="rem" aria-pressed="false">REM</button><button type="button" data-f="dyn" aria-pressed="false">Dinamis</button></div>
+  <div class="filters" role="group" aria-label="level" data-key="l"><button type="button" data-f="all" aria-pressed="true">Semua level</button><button type="button" data-f="S1" aria-pressed="false">S1</button><button type="button" data-f="S2" aria-pressed="false">S2</button><button type="button" data-f="S3" aria-pressed="false">S3</button></div>
+  <div class="tbl"><table id="books"><thead><tr><th>Buku</th><th>Penerbit</th><th>Level</th><th>Topik</th><th>Baca</th><th>Kenapa</th></tr></thead><tbody>
+<tr data-t="cem fem rem" data-l="S1"><td class="b">Introductory Econometrics: A Modern Approach<span class="sub">Jeffrey M. Wooldridge</span></td><td class="sm">Cengage, ed. 7 2019</td><td>S1</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Bab 13–14</td><td class="sm">Titik awal terbaik: pooled OLS, first difference, FE, RE, dan correlated RE dijelaskan dengan contoh data nyata.</td></tr>
+<tr data-t="cem fem rem" data-l="S1"><td class="b">Basic Econometrics<span class="sub">Damodar N. Gujarati, Dawn C. Porter</span></td><td class="sm">McGraw-Hill, ed. 5 2009</td><td>S1</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Bab 16</td><td class="sm">Sumber istilah CEM/FEM/REM yang lazim di skripsi Indonesia; uji Hausman. Cukup sebagai pengantar, tidak untuk standar S3.</td></tr>
+<tr data-t="fem" data-l="S1"><td class="b">Introduction to Econometrics<span class="sub">James H. Stock, Mark W. Watson</span></td><td class="sm">Pearson, ed. 4 2019</td><td>S1</td><td><span class="t fem">FEM</span></td><td class="sm">Bab 10</td><td class="sm">Fixed effects entitas dan waktu, cluster-robust standard errors. Ringkas dan jernih.</td></tr>
+<tr data-t="cem fem rem" data-l="S1"><td class="b">Ekonometrika: Pengantar dan Aplikasinya<span class="sub">Agus Widarjono</span></td><td class="sm">UPP STIM YKPN, beberapa edisi</td><td>S1</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Bab data panel</td><td class="sm">Buku lokal berbahasa Indonesia; prosedur uji Chow, LM, dan Hausman dengan EViews. Berguna untuk memahami kebiasaan di Indonesia.</td></tr>
+<tr data-t="fem dyn" data-l="S2"><td class="b">Mostly Harmless Econometrics<span class="sub">Joshua D. Angrist, Jörn-Steffen Pischke</span></td><td class="sm">Princeton UP, 2009</td><td>S2</td><td><span class="t fem">FEM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 5</td><td class="sm">Kapan FE masuk akal sebagai strategi identifikasi, dan kenapa FE dan lagged dependent variable tidak bisa dipakai bersamaan begitu saja.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2 S3"><td class="b">Econometric Analysis of Cross Section and Panel Data<span class="sub">Jeffrey M. Wooldridge</span></td><td class="sm">MIT Press, ed. 2 2010</td><td>S2–S3</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 10–11</td><td class="sm">Rujukan utama di program S3: asumsi strict vs sequential exogeneity, efisiensi RE, uji Hausman yang robust, model dengan lagged y.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2 S3"><td class="b">Econometric Analysis of Panel Data<span class="sub">Badi H. Baltagi</span></td><td class="sm">Springer, ed. 6 2021</td><td>S2–S3</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 2–4 dan 8</td><td class="sm">Model error component satu dan dua arah, uji spesifikasi, lalu panel dinamis (Arellano–Bond, Blundell–Bond). Paling lengkap untuk REM.</td></tr>
+<tr data-t="fem rem dyn" data-l="S2 S3"><td class="b">Analysis of Panel Data<span class="sub">Cheng Hsiao</span></td><td class="sm">Cambridge UP, ed. 3 2014</td><td>S2–S3</td><td><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 3–4</td><td class="sm">Model intersep bervariasi dan model dinamis; Anderson–Hsiao adalah penduga IV pertama untuk panel dinamis. Hsiao juga ada di halaman China.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2"><td class="b">Econometric Analysis<span class="sub">William H. Greene</span></td><td class="sm">Pearson, ed. 8 2018</td><td>S2</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 11</td><td class="sm">Rujukan cepat dengan notasi matriks yang rapi; juga memuat panel dinamis.</td></tr>
+<tr data-t="fem rem" data-l="S3"><td class="b">Econometrics<span class="sub">Fumio Hayashi</span></td><td class="sm">Princeton UP, 2000</td><td>S3</td><td><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Bab 5</td><td class="sm">Panel dari sudut GMM; jembatan ke penduga GMM panel dinamis.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2 S3"><td class="b">Microeconometrics: Methods and Applications<span class="sub">A. Colin Cameron, Pravin K. Trivedi</span></td><td class="sm">Cambridge UP, 2005</td><td>S2–S3</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab 21–23</td><td class="sm">Panel linear dasar, perluasan (termasuk GMM dinamis), dan panel nonlinear.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2"><td class="b">Microeconometrics Using Stata<span class="sub">A. Colin Cameron, Pravin K. Trivedi</span></td><td class="sm">Stata Press, ed. 2 2022</td><td>S2</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab panel linear dan dinamis</td><td class="sm">Pasangan praktik buku di atas: xtreg, xtabond, xtdpdsys, dengan keluaran dan cara membacanya.</td></tr>
+<tr data-t="fem dyn" data-l="S3"><td class="b">Panel Data Econometrics<span class="sub">Manuel Arellano</span></td><td class="sm">Oxford UP, 2003</td><td>S3</td><td><span class="t fem">FEM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bagian II</td><td class="sm">Ditulis oleh perumus penduga Arellano–Bond. Paling dalam untuk panel dinamis dan kondisi momen.</td></tr>
+<tr data-t="fem rem dyn" data-l="S3"><td class="b">Time Series and Panel Data Econometrics<span class="sub">M. Hashem Pesaran</span></td><td class="sm">Oxford UP, 2015</td><td>S3</td><td><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bagian V</td><td class="sm">Panel dengan T besar: koefisien heterogen, cross-sectional dependence, panel nonstasioner (relevan untuk data makro antarnegara/antarprovinsi).</td></tr>
+<tr data-t="fem dyn" data-l="S2 S3"><td class="b">Panel Data Econometrics: Common Factor Analysis for Empirical Researchers<span class="sub">Donggyu Sul</span></td><td class="sm">Routledge, 2019</td><td>S2–S3</td><td><span class="t fem">FEM</span><span class="t dyn">Dinamis</span></td><td class="sm">Seluruh buku</td><td class="sm">Ketika FE biasa tidak cukup karena ada guncangan bersama (common factors). Sul juga ada di halaman Others.</td></tr>
+<tr data-t="cem fem rem dyn" data-l="S2"><td class="b">Panel Data Econometrics with R<span class="sub">Yves Croissant, Giovanni Millo</span></td><td class="sm">Wiley, 2019</td><td>S2</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Seluruh buku</td><td class="sm">Praktik dengan paket <code>plm</code> di R: pooling, within, random, uji Hausman, GMM dinamis.</td></tr>
+<tr data-t="cem fem rem" data-l="S1 S2"><td class="b">Applied Panel Data Analysis for Economic and Social Surveys<span class="sub">Hans-Jürgen Andreß, Katrin Golsch, Alexander W. Schmidt</span></td><td class="sm">Springer, 2013</td><td>S1–S2</td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Bab 2–3</td><td class="sm">Sangat terapan, cocok untuk data survei rumah tangga seperti IFLS dan Susenas panel.</td></tr>
+<tr data-t="fem rem dyn" data-l="S3"><td class="b">The Oxford Handbook of Panel Data<span class="sub">Badi H. Baltagi (ed.)</span></td><td class="sm">Oxford UP, 2015</td><td>S3</td><td><span class="t fem">FEM</span><span class="t rem">REM</span><span class="t dyn">Dinamis</span></td><td class="sm">Bab sesuai topik</td><td class="sm">Kumpulan survei topik lanjut: panel dinamis, cross-sectional dependence, panel spasial, panel nonlinear.</td></tr>
+  </tbody></table></div>
+  <p class="note">Nomor bab mengikuti edisi yang disebut; edisi lain bisa sedikit berbeda. Level adalah perkiraan tingkat kesulitan, bukan syarat.</p>
+</section>
+
+<section>
+  <h2>Paper kunci</h2>
+  <div class="tbl"><table id="papers"><thead><tr><th>Penulis</th><th>Judul</th><th>Topik</th><th>Catatan</th></tr></thead><tbody>
+<tr data-t="fem rem"><td>Mundlak (1978)</td><td>On the Pooling of Time Series and Cross Section Data<span class="sub"><em>Econometrica</em></span></td><td><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Dasar correlated random effects: REM dengan rata-rata X individu setara dengan FE.</td></tr>
+<tr data-t="fem rem"><td>Hausman (1978)</td><td>Specification Tests in Econometrics<span class="sub"><em>Econometrica</em></span></td><td><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Asal uji Hausman.</td></tr>
+<tr data-t="cem rem"><td>Breusch &amp; Pagan (1980)</td><td>The Lagrange Multiplier Test and Its Applications to Model Specification in Econometrics<span class="sub"><em>Review of Economic Studies</em></span></td><td><span class="t cem">CEM</span><span class="t rem">REM</span></td><td class="sm">Uji LM: CEM vs REM.</td></tr>
+<tr data-t="dyn"><td>Nickell (1981)</td><td>Biases in Dynamic Models with Fixed Effects<span class="sub"><em>Econometrica</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Kenapa FE dengan lagged y bias ketika T kecil.</td></tr>
+<tr data-t="dyn"><td>Anderson &amp; Hsiao (1982)</td><td>Formulation and Estimation of Dynamic Models Using Panel Data<span class="sub"><em>Journal of Econometrics</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Penduga IV pertama untuk panel dinamis.</td></tr>
+<tr data-t="dyn"><td>Arellano &amp; Bond (1991)</td><td>Some Tests of Specification for Panel Data: Monte Carlo Evidence and an Application to Employment Equations<span class="sub"><em>Review of Economic Studies</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Difference GMM.</td></tr>
+<tr data-t="dyn"><td>Arellano &amp; Bover (1995)</td><td>Another Look at the Instrumental Variable Estimation of Error-Components Models<span class="sub"><em>Journal of Econometrics</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Dasar system GMM.</td></tr>
+<tr data-t="dyn"><td>Blundell &amp; Bond (1998)</td><td>Initial Conditions and Moment Restrictions in Dynamic Panel Data Models<span class="sub"><em>Journal of Econometrics</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">System GMM, untuk data yang sangat persisten.</td></tr>
+<tr data-t="dyn"><td>Windmeijer (2005)</td><td>A Finite Sample Correction for the Variance of Linear Efficient Two-Step GMM Estimators<span class="sub"><em>Journal of Econometrics</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Koreksi standard error GMM dua tahap.</td></tr>
+<tr data-t="dyn"><td>Roodman (2009)</td><td>How to Do xtabond2: An Introduction to Difference and System GMM in Stata<span class="sub"><em>Stata Journal</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Panduan praktik paling banyak dipakai.</td></tr>
+<tr data-t="dyn"><td>Roodman (2009)</td><td>A Note on the Theme of Too Many Instruments<span class="sub"><em>Oxford Bulletin of Economics and Statistics</em></span></td><td><span class="t dyn">Dinamis</span></td><td class="sm">Bahaya instrumen terlalu banyak; wajib dibaca sebelum memakai GMM.</td></tr>
+<tr data-t="cem fem rem"><td>Cameron &amp; Miller (2015)</td><td>A Practitioner's Guide to Cluster-Robust Inference<span class="sub"><em>Journal of Human Resources</em></span></td><td><span class="t cem">CEM</span><span class="t fem">FEM</span><span class="t rem">REM</span></td><td class="sm">Standard error yang benar untuk data panel.</td></tr>
+<tr data-t="fem"><td>Goodman-Bacon (2021)</td><td>Difference-in-Differences with Variation in Treatment Timing<span class="sub"><em>Journal of Econometrics</em></span></td><td><span class="t fem">FEM</span></td><td class="sm">Masalah two-way FE ketika waktu perlakuan berbeda.</td></tr>
+<tr data-t="fem"><td>de Chaisemartin &amp; D'Haultfœuille (2020)</td><td>Two-Way Fixed Effects Estimators with Heterogeneous Treatment Effects<span class="sub"><em>American Economic Review</em></span></td><td><span class="t fem">FEM</span></td><td class="sm">Idem; bobot negatif pada TWFE.</td></tr>
+  </tbody></table></div>
+  <p class="note">Filter topik di atas juga berlaku untuk tabel ini.</p>
+</section>
+
+<section>
+  <h2>Jembatan ke model struktural</h2>
+  <p class="prose">FEM, REM, dan panel dinamis adalah model <em>reduced form</em>: mereka mengukur hubungan, bukan perilaku yang bisa dipakai untuk simulasi kebijakan ex ante. Tetapi panel dinamis dan GMM menjadi alat dasar di estimasi struktural, terutama fungsi produksi dan model industri. Tiga bacaan ini menunjukkan sambungannya:</p>
+  <div class="tbl"><table><thead><tr><th>Penulis</th><th>Judul</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Blundell &amp; Bond (2000)</td><td>GMM Estimation with Persistent Panel Data: An Application to Production Functions<span class="sub"><em>Econometric Reviews</em></span></td><td class="sm">Panel dinamis dipakai untuk mengestimasi fungsi produksi.</td></tr>
+<tr><td>Ackerberg, Benkard, Berry &amp; Pakes (2007)</td><td>Econometric Tools for Analyzing Market Outcomes<span class="sub"><em>Handbook of Econometrics, vol. 6A</em></span></td><td class="sm">Pengantar estimasi struktural: permintaan, fungsi produksi, model dinamis.</td></tr>
+<tr><td>Ackerberg, Caves &amp; Frazer (2015)</td><td>Identification Properties of Recent Production Function Estimators<span class="sub"><em>Econometrica</em></span></td><td class="sm">Fungsi produksi dengan data panel perusahaan (lanjutan Olley–Pakes dan Levinsohn–Petrin).</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+<script>
+(function(){const st={t:"all",l:"all"};
+function apply(){document.querySelectorAll("#books tbody tr,#papers tbody tr").forEach(r=>{
+const okT=st.t==="all"||(r.dataset.t||"").split(" ").includes(st.t);
+const okL=st.l==="all"||!r.dataset.l||r.dataset.l.split(" ").includes(st.l);r.hidden=!(okT&&okL);});}
+document.querySelectorAll(".filters").forEach(g=>{const key=g.dataset.key;g.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));st[key]=b.dataset.f;apply();}));});})();
+</script>
+</body>
+</html>
