@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buku untuk Memahami Maximum Likelihood, Method of Moments, dan GMM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>body{margin:0}[hidden]{display:none!important}
+
+/* Layout: satu kolom bacaan ~70ch, tabel perbandingan melebar sendiri; aksen hijau giok, label wilayah sebagai chip */
+:root{
+  --bg:#f6f7f6; --surface:#ffffff; --fg:#1b2422; --muted:#5b6a66; --line:#d8dfdc;
+  --accent:#0f6b5c; --accent-soft:#e1efeb; --cn:#a5352b; --hk:#2f5d9c; --tw:#6b4f9e; --warn:#8a5a00;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-head:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#121715; --surface:#1a211f; --fg:#e3ebe8; --muted:#9aaba6; --line:#2e3a37;
+  --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.prose{max-width:68ch}
+h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
+h1{font-size:2.1rem;font-weight:600}
+h2{font-size:1.45rem;font-weight:600;padding-bottom:.4rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.1rem;font-weight:600}
+p{margin:0}
+section{display:flex;flex-direction:column;gap:1rem}
+.eyebrow{font:500 .75rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lede{font-size:1.1rem;color:var(--muted)}
+a{color:var(--accent);text-underline-offset:2px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.answer{background:var(--accent-soft);border-radius:6px;padding:1.25rem 1.4rem;display:flex;flex-direction:column;gap:.75rem}
+.answer p{max-width:68ch}
+ul.clean{margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.45rem}
+.tag{display:inline-block;font:500 .72rem/1 var(--f-mono);padding:.3rem .45rem;border-radius:3px;border:1px solid currentColor;white-space:nowrap}
+.tag.cn{color:var(--cn)} .tag.hk{color:var(--hk)} .tag.tw{color:var(--tw)} .tag.all{color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.filters button{font:500 .85rem var(--f-body);background:var(--surface);color:var(--fg);border:1px solid var(--line);border-radius:999px;padding:.35rem .85rem;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{text-align:left;vertical-align:top;padding:.65rem .8rem;border-bottom:1px solid var(--line)}
+th{font:600 .78rem var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted);cursor:pointer;user-select:none;white-space:nowrap}
+th[data-sort]::after{content:" ↕";opacity:.5}
+tr:last-child td{border-bottom:0}
+td:first-child{white-space:nowrap}
+.diff{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:1rem}
+.diff article{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.diff .k{font:500 .75rem var(--f-mono);color:var(--cn)}
+.zh{font-family:var(--f-body);color:var(--muted)}
+.note{font-size:.85rem;color:var(--muted)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.sm,.sm{font-size:.8rem;color:var(--muted)}
+.tag.mo{color:var(--accent)}
+.bars td.num{min-width:7.5rem}
+.bar{display:inline-block;vertical-align:middle;height:.55rem;width:calc(var(--w) * 0.045rem);background:var(--c);border-radius:2px;margin-right:.4rem}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:.25rem;border-bottom:1px solid var(--line);margin-block:-1.5rem -.5rem;overflow-x:auto}
+.tabs a{font:600 .85rem var(--f-head);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);text-decoration:none;padding:.75rem .9rem;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-selected="true"]{color:var(--fg);border-bottom-color:var(--accent)}
+.panel{display:flex;flex-direction:column;gap:2.75rem}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+sup.u{color:var(--warn);font-weight:600}
+.verdict{border-left:3px solid var(--accent);padding-left:1rem}
+ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
+@media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
+.back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
+
+.t{display:inline-block;font:500 .7rem/1 var(--f-mono);padding:.25rem .4rem;border-radius:3px;border:1px solid currentColor;margin:0 .2rem .2rem 0;color:var(--muted)}.t.c1{color:var(--hk)}.t.c2{color:var(--cn)}.t.c3{color:var(--tw)}.t.c4{color:var(--accent)}td.b{font-weight:500}td .sub{display:block;font-size:.85rem;color:var(--muted);font-weight:400}.terms{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.75rem}.terms div{border:1px solid var(--line);border-radius:6px;padding:.8rem;background:var(--surface);display:flex;flex-direction:column;gap:.35rem}.terms b{font-family:var(--f-head)}.terms span{font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:.6rem">
+  <a class="back" href="negara.html">← Semua negara</a>
+  <span class="eyebrow">Catatan riset S3 · bacaan metode · 1 Des 2026</span>
+  <h1>Buku untuk Memahami MLE, Method of Moments, dan GMM</h1>
+  <p class="lede prose">Daftar bacaan untuk tiga cara utama mengestimasi model ekonometrika di luar OLS: maximum likelihood, method of moments, dan generalized method of moments, ditambah versi berbasis simulasi yang dipakai untuk model struktural.</p>
+</header>
+
+<section>
+  <h2>Empat konsep dalam satu halaman</h2>
+  <div class="terms">
+<div><b><span class="t c1">MLE</span> Maximum Likelihood</b><span>Tuliskan peluang data yang teramati sebagai fungsi parameter, lalu cari parameter yang membuat peluang itu paling besar. Efisien jika distribusinya benar; butuh asumsi distribusi lengkap.</span></div>
+<div><b><span class="t c2">MM</span> Method of Moments</b><span>Samakan momen sampel (rata-rata, varians, kovarians) dengan momen yang diprediksi model, lalu selesaikan. OLS dan IV adalah kasus khusus.</span></div>
+<div><b><span class="t c3">GMM</span> Generalized Method of Moments</b><span>Jika kondisi momen lebih banyak dari parameter, gabungkan dengan matriks pembobot. Tidak perlu asumsi distribusi; cukup kondisi momen dari teori (mis. instrumen, kondisi Euler).</span></div>
+<div><b><span class="t c4">Simulasi</span> Berbasis simulasi</b><span>Jika momen atau likelihood tidak bisa dihitung langsung, simulasikan dari model: simulated moments (MSM), simulated likelihood (MSL), indirect inference. Ini alat utama untuk model struktural.</span></div>
+  </div>
+  <p class="prose note">Hubungannya dengan OLS: OLS adalah method of moments (E[x·u] = 0) dan juga MLE jika galat normal. IV/2SLS adalah GMM dengan pembobot tertentu. Jadi ketiganya bukan metode asing, melainkan perluasan dari yang sudah biasa dipakai. Bedanya, MLE dan GMM memungkinkan Anda mengestimasi parameter langsung dari persamaan teori (fungsi permintaan, biaya, atau kondisi optimal), bukan dari regresi yang dipilih karena praktis.</p>
+</section>
+
+<section>
+  <h2>Urutan baca yang disarankan</h2>
+  <ol class="prose" style="margin:0;padding-left:1.2rem;display:flex;flex-direction:column;gap:.4rem">
+<li><strong>Konsep:</strong> Wooldridge <em>Introductory</em> lampiran C dan bab 17, lalu Eliason untuk intuisi likelihood.</li>
+<li><strong>Statistika S3:</strong> Hansen <em>Probability and Statistics</em> bab 10–11 atau Casella–Berger bab 7.</li>
+<li><strong>Ekonometrika S3:</strong> Hayashi bab 3–4 dan 7 untuk GMM; Wooldridge 2010 bab 12–14 untuk MLE dan M-estimation; Newey–McFadden 1994 untuk teorinya.</li>
+<li><strong>Praktik:</strong> Gould–Pitblado–Poi (menulis likelihood sendiri di Stata) dan Cameron–Trivedi <em>Using Stata</em>; Train untuk logit dan simulasi.</li>
+<li><strong>Ke model struktural:</strong> Adda–Cooper bab 4, Gouriéroux–Monfort 1996, lalu paper Rust, BLP, dan Hotz–Miller.</li>
+  </ol>
+</section>
+
+<section>
+  <h2>Buku</h2>
+  <div class="filters" role="group" aria-label="topik" data-key="t"><button type="button" data-f="all" aria-pressed="true">Semua</button><button type="button" data-f="mle" aria-pressed="false">MLE</button><button type="button" data-f="mm" aria-pressed="false">MM</button><button type="button" data-f="gmm" aria-pressed="false">GMM</button><button type="button" data-f="sim" aria-pressed="false">Simulasi</button></div>
+  <div class="filters" role="group" aria-label="level" data-key="l"><button type="button" data-f="all" aria-pressed="true">Semua level</button><button type="button" data-f="S1" aria-pressed="false">S1</button><button type="button" data-f="S2" aria-pressed="false">S2</button><button type="button" data-f="S3" aria-pressed="false">S3</button></div>
+  <div class="tbl"><table id="books"><thead><tr><th>Buku</th><th>Penerbit</th><th>Level</th><th>Topik</th><th>Baca</th><th>Kenapa</th></tr></thead><tbody>
+<tr data-t="mle mm" data-l="S1"><td class="b">Introductory Econometrics: A Modern Approach<span class="sub">Jeffrey M. Wooldridge</span></td><td class="sm">Cengage, ed. 7 2019</td><td>S1</td><td><span class="t c1">MLE</span><span class="t c2">MM</span></td><td class="sm">Lampiran C dan bab 17</td><td class="sm">Gagasan dasar penduga (MM dan MLE) dan contoh MLE pertama yang dipakai sehari-hari: probit, logit, tobit.</td></tr>
+<tr data-t="mle" data-l="S1"><td class="b">Maximum Likelihood Estimation: Logic and Practice<span class="sub">Scott R. Eliason</span></td><td class="sm">SAGE (QASS 96), 1993</td><td>S1</td><td><span class="t c1">MLE</span></td><td class="sm">Seluruh buku (±90 halaman)</td><td class="sm">Pengantar paling pendek: fungsi likelihood, turunan, matriks informasi, uji LR/Wald/LM, tanpa matematika berat.</td></tr>
+<tr data-t="mle mm" data-l="S2"><td class="b">Probability and Statistics for Economists<span class="sub">Bruce E. Hansen</span></td><td class="sm">Princeton UP, 2022</td><td>S2</td><td><span class="t c1">MLE</span><span class="t c2">MM</span></td><td class="sm">Bab 10–11</td><td class="sm">Buku statistika untuk kuliah S3 ekonomi: MLE dan method of moments dengan notasi yang dipakai di ekonometrika.</td></tr>
+<tr data-t="mle mm" data-l="S2"><td class="b">Statistical Inference<span class="sub">George Casella, Roger L. Berger</span></td><td class="sm">Duxbury, ed. 2 2002</td><td>S2</td><td><span class="t c1">MLE</span><span class="t c2">MM</span></td><td class="sm">Bab 7 dan 10</td><td class="sm">Rujukan statistika baku untuk penduga titik (MM, MLE, Bayes) dan sifat asimtotiknya.</td></tr>
+<tr data-t="gmm mle" data-l="S2 S3"><td class="b">Econometrics<span class="sub">Bruce E. Hansen</span></td><td class="sm">Princeton UP, 2022</td><td>S2–S3</td><td><span class="t c3">GMM</span><span class="t c1">MLE</span></td><td class="sm">Bab 13 (GMM)</td><td class="sm">GMM dengan contoh IV, uji overidentifikasi (J-test), dan pemilihan matriks pembobot.</td></tr>
+<tr data-t="mle gmm" data-l="S2 S3"><td class="b">Econometric Analysis of Cross Section and Panel Data<span class="sub">Jeffrey M. Wooldridge</span></td><td class="sm">MIT Press, ed. 2 2010</td><td>S2–S3</td><td><span class="t c1">MLE</span><span class="t c3">GMM</span></td><td class="sm">Bab 12–14</td><td class="sm">Kerangka M-estimation yang menyatukan MLE dan GMM; MLE bersyarat, quasi-MLE, GMM, minimum distance.</td></tr>
+<tr data-t="gmm mle" data-l="S3"><td class="b">Econometrics<span class="sub">Fumio Hayashi</span></td><td class="sm">Princeton UP, 2000</td><td>S3</td><td><span class="t c3">GMM</span><span class="t c1">MLE</span></td><td class="sm">Bab 3–4 dan 7</td><td class="sm">Rujukan utama GMM di program S3: GMM satu dan banyak persamaan, lalu extremum estimators (MLE dan GMM dalam satu teori).</td></tr>
+<tr data-t="mle gmm" data-l="S2 S3"><td class="b">Econometric Theory and Methods<span class="sub">Russell Davidson, James G. MacKinnon</span></td><td class="sm">Oxford UP, 2004</td><td>S2–S3</td><td><span class="t c1">MLE</span><span class="t c3">GMM</span></td><td class="sm">Bab 9–10</td><td class="sm">Satu bab GMM dan satu bab MLE, dengan penekanan geometri dan bootstrap.</td></tr>
+<tr data-t="mle mm gmm sim" data-l="S2"><td class="b">Econometric Analysis<span class="sub">William H. Greene</span></td><td class="sm">Pearson, ed. 8 2018</td><td>S2</td><td><span class="t c1">MLE</span><span class="t c2">MM</span><span class="t c3">GMM</span><span class="t c4">Simulasi</span></td><td class="sm">Bab 12–15</td><td class="sm">Kerangka estimasi, minimum distance dan GMM, MLE, dan estimasi berbasis simulasi. Bagus sebagai rujukan cepat.</td></tr>
+<tr data-t="mle gmm sim" data-l="S2 S3"><td class="b">Microeconometrics: Methods and Applications<span class="sub">A. Colin Cameron, Pravin K. Trivedi</span></td><td class="sm">Cambridge UP, 2005</td><td>S2–S3</td><td><span class="t c1">MLE</span><span class="t c3">GMM</span><span class="t c4">Simulasi</span></td><td class="sm">Bab 5–6, 10, 12</td><td class="sm">MLE, GMM, optimasi numerik, dan metode simulasi; contoh dari data mikro.</td></tr>
+<tr data-t="gmm" data-l="S3"><td class="b">Generalized Method of Moments<span class="sub">Alastair R. Hall</span></td><td class="sm">Oxford UP, 2005</td><td>S3</td><td><span class="t c3">GMM</span></td><td class="sm">Seluruh buku</td><td class="sm">Monografi GMM paling lengkap: identifikasi, efisiensi, instrumen lemah, uji spesifikasi.</td></tr>
+<tr data-t="gmm" data-l="S3"><td class="b">Generalized Method of Moments Estimation<span class="sub">László Mátyás (ed.)</span></td><td class="sm">Cambridge UP, 1999</td><td>S3</td><td><span class="t c3">GMM</span></td><td class="sm">Bab sesuai topik</td><td class="sm">Kumpulan bab tentang GMM untuk panel, deret waktu, dan sifat sampel kecil.</td></tr>
+<tr data-t="mle" data-l="S2"><td class="b">In All Likelihood: Statistical Modelling and Inference Using Likelihood<span class="sub">Yudi Pawitan</span></td><td class="sm">Oxford UP, 2001</td><td>S2</td><td><span class="t c1">MLE</span></td><td class="sm">Bab 2–4, 9</td><td class="sm">Memahami likelihood secara intuitif: profil likelihood, interval kepercayaan, dan kapan asimtotik menipu.</td></tr>
+<tr data-t="mle" data-l="S2"><td class="b">Maximum Likelihood Estimation with Stata<span class="sub">William Gould, Jeffrey Pitblado, Brian Poi</span></td><td class="sm">Stata Press, ed. 4 2010</td><td>S2</td><td><span class="t c1">MLE</span></td><td class="sm">Seluruh buku</td><td class="sm">Praktik menulis likelihood sendiri dengan perintah <code>ml</code>; berguna saat model Anda tidak ada di paket bawaan.</td></tr>
+<tr data-t="mle gmm" data-l="S2"><td class="b">Microeconometrics Using Stata<span class="sub">A. Colin Cameron, Pravin K. Trivedi</span></td><td class="sm">Stata Press, ed. 2 2022</td><td>S2</td><td><span class="t c1">MLE</span><span class="t c3">GMM</span></td><td class="sm">Bab optimasi, MLE, dan GMM</td><td class="sm">Perintah <code>ml</code>, <code>gmm</code>, dan <code>mlexp</code> dengan keluaran dan cara membacanya.</td></tr>
+<tr data-t="mle sim" data-l="S2 S3"><td class="b">Discrete Choice Methods with Simulation<span class="sub">Kenneth E. Train</span></td><td class="sm">Cambridge UP, ed. 2 2009 (gratis daring)</td><td>S2–S3</td><td><span class="t c1">MLE</span><span class="t c4">Simulasi</span></td><td class="sm">Bab 3, 8, 10</td><td class="sm">Logit dengan MLE, optimasi numerik, dan maximum simulated likelihood / simulated moments. Sangat relevan untuk pilihan moda angkutan (Area 1).</td></tr>
+<tr data-t="sim mm" data-l="S3"><td class="b">Simulation-Based Econometric Methods<span class="sub">Christian Gouriéroux, Alain Monfort</span></td><td class="sm">Oxford UP, 1996</td><td>S3</td><td><span class="t c4">Simulasi</span><span class="t c2">MM</span></td><td class="sm">Seluruh buku</td><td class="sm">Method of simulated moments, simulated ML, dan indirect inference. Gouriéroux juga ada di halaman Prancis.</td></tr>
+<tr data-t="mle gmm sim" data-l="S3"><td class="b">Dynamic Economics: Quantitative Methods and Applications<span class="sub">Jérôme Adda, Russell Cooper</span></td><td class="sm">MIT Press, 2003</td><td>S3</td><td><span class="t c1">MLE</span><span class="t c3">GMM</span><span class="t c4">Simulasi</span></td><td class="sm">Bab 4</td><td class="sm">Cara mengestimasi model dinamis struktural dengan ML, GMM, simulated moments, dan indirect inference, dengan kode.</td></tr>
+  </tbody></table></div>
+  <p class="note">Nomor bab mengikuti edisi yang disebut; edisi lain bisa sedikit berbeda. Level adalah perkiraan tingkat kesulitan, bukan syarat.</p>
+</section>
+
+<section>
+  <h2>Paper kunci</h2>
+  <div class="tbl"><table id="papers"><thead><tr><th>Penulis</th><th>Judul</th><th>Topik</th><th>Catatan</th></tr></thead><tbody>
+<tr data-t="mm"><td>Pearson (1894)</td><td>Contributions to the Mathematical Theory of Evolution<span class="sub"><em>Philosophical Transactions of the Royal Society A</em></span></td><td><span class="t c2">MM</span></td><td class="sm">Asal method of moments.</td></tr>
+<tr data-t="mle"><td>Fisher (1922)</td><td>On the Mathematical Foundations of Theoretical Statistics<span class="sub"><em>Philosophical Transactions of the Royal Society A</em></span></td><td><span class="t c1">MLE</span></td><td class="sm">Asal maximum likelihood dan konsep efisiensi.</td></tr>
+<tr data-t="mle"><td>White (1982)</td><td>Maximum Likelihood Estimation of Misspecified Models<span class="sub"><em>Econometrica</em></span></td><td><span class="t c1">MLE</span></td><td class="sm">Quasi-MLE dan standard error sandwich.</td></tr>
+<tr data-t="gmm"><td>Hansen (1982)</td><td>Large Sample Properties of Generalized Method of Moments Estimators<span class="sub"><em>Econometrica</em></span></td><td><span class="t c3">GMM</span></td><td class="sm">Paper asal GMM (Nobel 2013).</td></tr>
+<tr data-t="gmm"><td>Hansen &amp; Singleton (1982)</td><td>Generalized Instrumental Variables Estimation of Nonlinear Rational Expectations Models<span class="sub"><em>Econometrica</em></span></td><td><span class="t c3">GMM</span></td><td class="sm">Contoh klasik: GMM dari kondisi Euler, tanpa menyelesaikan model penuh.</td></tr>
+<tr data-t="gmm"><td>Newey &amp; West (1987)</td><td>A Simple, Positive Semi-Definite, Heteroskedasticity and Autocorrelation Consistent Covariance Matrix<span class="sub"><em>Econometrica</em></span></td><td><span class="t c3">GMM</span></td><td class="sm">Matriks pembobot dan standard error HAC.</td></tr>
+<tr data-t="sim mm"><td>McFadden (1989)</td><td>A Method of Simulated Moments for Estimation of Discrete Response Models without Numerical Integration<span class="sub"><em>Econometrica</em></span></td><td><span class="t c4">Simulasi</span><span class="t c2">MM</span></td><td class="sm">Asal method of simulated moments.</td></tr>
+<tr data-t="sim mm"><td>Pakes &amp; Pollard (1989)</td><td>Simulation and the Asymptotics of Optimization Estimators<span class="sub"><em>Econometrica</em></span></td><td><span class="t c4">Simulasi</span><span class="t c2">MM</span></td><td class="sm">Teori asimtotik penduga berbasis simulasi.</td></tr>
+<tr data-t="sim"><td>Gouriéroux, Monfort &amp; Renault (1993)</td><td>Indirect Inference<span class="sub"><em>Journal of Applied Econometrics</em></span></td><td><span class="t c4">Simulasi</span></td><td class="sm">Indirect inference.</td></tr>
+<tr data-t="mle mm gmm"><td>Newey &amp; McFadden (1994)</td><td>Large Sample Estimation and Hypothesis Testing<span class="sub"><em>Handbook of Econometrics, vol. 4, bab 36</em></span></td><td><span class="t c1">MLE</span><span class="t c2">MM</span><span class="t c3">GMM</span></td><td class="sm">Bacaan teori wajib: konsistensi dan normalitas asimtotik untuk MLE dan GMM sekaligus.</td></tr>
+<tr data-t="gmm"><td>Hansen, Heaton &amp; Yaron (1996)</td><td>Finite-Sample Properties of Some Alternative GMM Estimators<span class="sub"><em>Journal of Business &amp; Economic Statistics</em></span></td><td><span class="t c3">GMM</span></td><td class="sm">GMM dua tahap, iteratif, dan continuously updated.</td></tr>
+<tr data-t="gmm"><td>Stock, Wright &amp; Yogo (2002)</td><td>A Survey of Weak Instruments and Weak Identification in GMM<span class="sub"><em>Journal of Business &amp; Economic Statistics</em></span></td><td><span class="t c3">GMM</span></td><td class="sm">Masalah instrumen lemah.</td></tr>
+  </tbody></table></div>
+  <p class="note">Filter topik di atas juga berlaku untuk tabel ini.</p>
+</section>
+
+<section>
+  <h2>Jembatan ke model struktural</h2>
+  <p class="prose">Ketiga metode ini adalah jalan dari teori ke data dalam model struktural. Contoh untuk Area 1: pengirim barang memilih kapal atau kereta (model logit diestimasi dengan MLE); harga angkut endogen terhadap permintaan (BLP diestimasi dengan GMM, memakai instrumen seperti biaya bahan bakar); keputusan investasi armada bersifat dinamis (Rust atau Hotz–Miller). Setelah parameter perilaku didapat, model bisa dipakai untuk simulasi kebijakan ex ante, misalnya subsidi tol laut atau tarif kereta. Empat paper ini adalah contoh klasiknya:</p>
+  <div class="tbl"><table><thead><tr><th>Penulis</th><th>Judul</th><th>Catatan</th></tr></thead><tbody>
+<tr><td>Rust (1987)</td><td>Optimal Replacement of GMC Bus Engines: An Empirical Model of Harold Zurcher<span class="sub"><em>Econometrica</em></span></td><td class="sm">MLE untuk model keputusan dinamis (nested fixed point). Contoh paling sering diajarkan.</td></tr>
+<tr><td>Hotz &amp; Miller (1993)</td><td>Conditional Choice Probabilities and the Estimation of Dynamic Models<span class="sub"><em>Review of Economic Studies</em></span></td><td class="sm">Cara lebih murah: estimasi dua tahap tanpa menyelesaikan model penuh.</td></tr>
+<tr><td>Berry, Levinsohn &amp; Pakes (1995)</td><td>Automobile Prices in Market Equilibrium<span class="sub"><em>Econometrica</em></span></td><td class="sm">GMM untuk permintaan dan penawaran dengan harga endogen (BLP). Dasar model pasar angkutan barang.</td></tr>
+<tr><td>Su &amp; Judd (2012)</td><td>Constrained Optimization Approaches to Estimation of Structural Models<span class="sub"><em>Econometrica</em></span></td><td class="sm">MPEC: mengestimasi model struktural sebagai satu masalah optimasi.</td></tr>
+  </tbody></table></div>
+</section>
+</div>
+<script>
+(function(){const st={t:"all",l:"all"};
+function apply(){document.querySelectorAll("#books tbody tr,#papers tbody tr").forEach(r=>{
+const okT=st.t==="all"||(r.dataset.t||"").split(" ").includes(st.t);
+const okL=st.l==="all"||!r.dataset.l||r.dataset.l.split(" ").includes(st.l);r.hidden=!(okT&&okL);});}
+document.querySelectorAll(".filters").forEach(g=>{const key=g.dataset.key;g.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));st[key]=b.dataset.f;apply();}));});})();
+</script>
+</body>
+</html>
