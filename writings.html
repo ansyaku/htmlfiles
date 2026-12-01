@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Writings — The Ansyaku's Atelier</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300..700;1,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --navy: #0f1f4b;
@@ -22,7 +22,7 @@
     * { margin: 0; padding: 0; box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Source Sans 3', sans-serif;
       background-color: var(--ice);
       color: var(--text-dark);
       overflow-x: hidden;
@@ -101,7 +101,7 @@
       margin-bottom: 14px;
     }
     .hero-name {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2.6em, 6vw, 4.4em);
       font-weight: 300;
       color: var(--gold);
@@ -189,7 +189,7 @@
       opacity: 0.4;
     }
     .sec-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2em, 4vw, 2.8em);
       font-weight: 300;
       color: var(--navy);
@@ -223,7 +223,7 @@
     .icon-thesis   { background: rgba(80,160,120,0.12); color: #2d7a5a; }
     .icon-yapping  { background: rgba(201,168,76,0.1); color: #b8860b; font-size: 1em; }
     .writings-section-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: 1.55em;
       font-weight: 600;
       color: var(--navy);
@@ -266,7 +266,7 @@
     .card-book::before     { background: linear-gradient(180deg, var(--royal), var(--sky)); }
     .card-thesis::before   { background: linear-gradient(180deg, #3aaa78, #6dd4a4); }
     .card-year {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: 1.45em;
       font-weight: 300;
       color: var(--text-muted);
@@ -276,7 +276,7 @@
     }
     .card-body { min-width: 0; }
     .card-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: 1.13em;
       font-weight: 600;
       color: var(--navy);
@@ -375,32 +375,21 @@
       .card-link-wrap { grid-column: 1 / -1; padding-top: 12px; }
     }
   </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-  <section class="hero">
-    <div class="glow-bl"></div>
-    <div class="hero-inner">
-      <div class="avatar-ring">
-        <img src="https://raw.githubusercontent.com/ansyaku/htmlfiles/refs/heads/main/Circle.png" alt="Andreas Syaloom Kurniawan">
-      </div>
-      <p class="eyebrow">The Ansyaku's Atelier</p>
-      <h1 class="hero-name">Andreas <em>Syaloom</em> Kurniawan</h1>
-      <p class="hero-tagline">Master of Science in Economics &nbsp;·&nbsp; Universitas Gadjah Mada</p>
-      <p class="hero-loc">Yogyakarta, Indonesia</p>
-      <p class="hero-contact"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d8aba1b9b4b7b7b5f6b9b6bcaabdb9ab98bfb5b9b1b4f6bbb7b5">[email&#160;protected]</a></p>
-    <nav class="nav-pills">
-        <a href="https://ansyaku.github.io/htmlfiles/" class="pill-ghost">⌂ Home</a>
-        <a href="about.html" class="pill-ghost">About Me</a>
-        <a href="research.html" class="pill-ghost">Research</a>
-        <a href="writings.html" class="pill-active">Writings</a>
-        <a href="sidenotes.html" class="pill-ghost">Side Notes</a>
-        <a href="kendali.html" class="pill-ghost">Kendali</a>
-      </nav>
-    </div>
-  </section>
-
-  <div class="wave-divider"></div>
+  <header class="site-header">
+    <a class="site-name" href="https://ansyaku.github.io/htmlfiles/">Andreas Syaloom Kurniawan</a>
+    <nav class="site-nav">
+      <a href="https://ansyaku.github.io/htmlfiles/">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="research.html">Research</a>
+      <a href="writings.html" class="active" aria-current="page">Writings</a>
+      <a href="sidenotes.html">Side Notes</a>
+      <a href="kendali.html">Kendali</a>
+    </nav>
+  </header>
 
   <main>
     <div class="content-wrap">
@@ -471,7 +460,7 @@
             <div class="card-year">2026</div>
             <div class="card-body">
               <p class="card-title">&ldquo;Non, Je Ne Regrette Rien&rdquo;</p>
-              <p class="card-sub-title" style="font-family:'Cormorant Garamond',serif;font-size:0.9em;color:var(--text-muted);font-style:italic;margin-bottom:6px;">in: <em>Asa dan Karya untuk Negeri</em></p>
+              <p class="card-sub-title" style="font-family:'Source Serif 4',serif;font-size:0.9em;color:var(--text-muted);font-style:italic;margin-bottom:6px;">in: <em>Asa dan Karya untuk Negeri</em></p>
               <p class="card-venue">
                 <strong>LPDP Chapter UGM</strong> &nbsp;/&nbsp;
                 Short story on my LPDP scholarship journey
@@ -486,7 +475,7 @@
             <div class="card-year">2022</div>
             <div class="card-body">
               <p class="card-title">Penguatan Keamanan Informasi: Mendorong Kepatuhan, Menjaga Keberlangsungan</p>
-              <p class="card-sub-title" style="font-family:'Cormorant Garamond',serif;font-size:0.9em;color:var(--text-muted);font-style:italic;margin-bottom:6px;">in: <em>Semesta Kisah Pengawasan Tata Kelola TIK Kementerian Keuangan 2017–2021</em></p>
+              <p class="card-sub-title" style="font-family:'Source Serif 4',serif;font-size:0.9em;color:var(--text-muted);font-style:italic;margin-bottom:6px;">in: <em>Semesta Kisah Pengawasan Tata Kelola TIK Kementerian Keuangan 2017–2021</em></p>
               <p class="card-venue">
                 <strong>Inspektorat Jenderal</strong>
               </p>
@@ -583,5 +572,12 @@
     </div>
   </main>
 
-  <footer>
-    <p>© 2026 Andreas Syaloom Kur
+  <footer class="site-footer">
+    <div class="sf-inner">
+      <span class="sf-name">Andreas Syaloom Kurniawan</span>
+      <span>© 2026 · <a href="mailto:syaloom.andreas@gmail.com">syaloom.andreas@gmail.com</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
