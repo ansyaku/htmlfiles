@@ -177,7 +177,12 @@ footer.site-footer {
 }
 .home-text a { text-decoration: none; }
 .home-text a:hover { text-decoration: underline; }
-.home-text .roles { line-height: 1.55; margin-bottom: 26px; }
+.home-text .roles { line-height: 1.55; margin-bottom: 22px; }
+.home-rule {
+  border: 0;
+  border-top: 1px solid #000;
+  margin: 0 0 26px;
+}
 .home-text .dotlinks a + a::before {
   content: '·';
   color: var(--ink);
