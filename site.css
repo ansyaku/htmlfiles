@@ -1,0 +1,197 @@
+/* ============================================================
+   site.css — tampilan bersama untuk halaman utama ansyaku
+   (index, about, research, writings, sidenotes, kendali).
+   Dimuat SETELAH <style> tiap halaman supaya bisa menimpa.
+   ============================================================ */
+
+:root {
+  /* palet baru: kertas hangat + tinta indigo */
+  --paper: #fcfbf8;
+  --ink: #2b2a28;
+  --ink-soft: #55524d;
+  --accent: #1f1c6b;
+  --accent-hover: #3b37a3;
+  --rule: #e6e0d6;
+  --track: #ebe5dc;
+  --foot: #f1ece4;
+  --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --sans: 'Source Sans 3', 'Helvetica Neue', Arial, sans-serif;
+  --page-w: 1320px;
+  --gutter: 48px;
+
+  /* petakan variabel lama tiap halaman ke palet baru */
+  --navy: #1f1c6b;
+  --royal: #1f1c6b;
+  --mid-blue: #2e2a8a;
+  --sky: #6b67b5;
+  --pale-blue: #ebe5dc;
+  --ice: #fcfbf8;
+  --warm-white: #fcfbf8;
+  --gold: #8a6d3b;
+  --gold-light: #b08d57;
+  --text-dark: #2b2a28;
+  --text-mid: #3f3d39;
+  --text-muted: #6b6760;
+  --border: #e6e0d6;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  background: var(--paper) !important;
+  color: var(--ink);
+}
+body {
+  font-family: var(--sans);
+  font-size: 17px;
+  -webkit-font-smoothing: antialiased;
+}
+main { background: transparent !important; }
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-hover); }
+
+/* lebar konten disamakan dengan header */
+main .content-wrap,
+.page {
+  max-width: var(--page-w) !important;
+  padding-left: var(--gutter) !important;
+  padding-right: var(--gutter) !important;
+}
+
+/* ── HEADER ─────────────────────────────────────────── */
+.site-header {
+  max-width: var(--page-w);
+  margin: 0 auto;
+  padding: 24px var(--gutter) 0;
+}
+.site-name {
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 400;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: -0.005em;
+}
+.site-name:hover { color: var(--ink); }
+.site-nav {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  margin-top: 22px;
+  border-bottom: 1px solid var(--rule);
+}
+.site-nav a {
+  display: block;
+  border-top: 10px solid var(--track);
+  padding: 14px 8px 18px;
+  text-align: center;
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color .2s ease, color .2s ease;
+}
+.site-nav a:hover { border-top-color: #c9c5e4; color: var(--accent); }
+.site-nav a.active { border-top-color: var(--accent); }
+
+/* ── JUDUL & LABEL SEKSI ────────────────────────────── */
+.sec-title {
+  font-family: var(--serif) !important;
+  font-weight: 400 !important;
+  color: var(--ink) !important;
+}
+.sec-title em { color: var(--ink) !important; font-style: italic; }
+.sec-label { color: var(--ink-soft) !important; }
+.sec-label::after { background: var(--ink-soft) !important; }
+
+/* ── FOOTER ─────────────────────────────────────────── */
+footer.site-footer {
+  background: none !important;
+  padding: 0 var(--gutter) !important;
+  text-align: left !important;
+  color: var(--ink-soft) !important;
+  font-size: 0.95rem !important;
+  letter-spacing: 0 !important;
+}
+.site-footer .sf-inner {
+  max-width: calc(var(--page-w) - 2 * var(--gutter));
+  margin: 90px auto 0;
+  background: var(--foot);
+  padding: 40px 56px 44px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 40px;
+}
+.site-footer .sf-name {
+  font-family: var(--serif);
+  font-size: 1.35rem;
+  color: var(--accent);
+}
+.site-footer a { color: var(--accent) !important; text-decoration: none; }
+.site-footer a:hover { text-decoration: underline; }
+
+/* ── HOMEPAGE ───────────────────────────────────────── */
+.home {
+  max-width: var(--page-w);
+  margin: 0 auto;
+  padding: 72px var(--gutter) 0;
+}
+.home-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 45%) minmax(0, 1fr);
+  gap: 52px;
+  align-items: start;
+}
+.home-photo img {
+  display: block;
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.home-text h1 {
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(2.2rem, 3.6vw, 3.1rem);
+  line-height: 1.1;
+  color: var(--ink);
+  margin: 0 0 24px;
+}
+.home-text h2 {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 1.6rem;
+  color: var(--ink);
+  margin: 44px 0 14px;
+}
+.home-text p {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0 0 18px;
+}
+.home-text a { text-decoration: none; }
+.home-text a:hover { text-decoration: underline; }
+.home-text .roles { line-height: 1.55; margin-bottom: 26px; }
+.home-text .dotlinks a + a::before {
+  content: '·';
+  color: var(--ink);
+  margin: 0 10px;
+  display: inline-block;
+}
+
+/* ── RESPONSIF ─────────────────────────────────────── */
+@media (max-width: 860px) {
+  :root { --gutter: 22px; }
+  .site-nav { grid-template-columns: repeat(3, 1fr); }
+  .site-nav a { font-size: 0.98rem; padding: 12px 4px 14px; }
+  .home { padding-top: 40px; }
+  .home-grid { grid-template-columns: 1fr; gap: 32px; }
+  .home-photo img { max-width: 260px; margin: 0 auto; }
+  .site-footer .sf-inner { padding: 30px 26px; }
+}

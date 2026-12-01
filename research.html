@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research — The Ansyaku's Atelier</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300..700;1,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --navy: #0f1f4b;
@@ -24,7 +24,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Source Sans 3', sans-serif;
       background-color: var(--ice);
       color: var(--text-dark);
       overflow-x: hidden;
@@ -114,7 +114,7 @@
     }
 
     .hero-name {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2.6em, 6vw, 4.4em);
       font-weight: 300;
       color: var(--gold);
@@ -231,7 +231,7 @@
     }
 
     .sec-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2em, 4vw, 2.8em);
       font-weight: 300;
       color: var(--navy);
@@ -337,7 +337,7 @@
     .badge-inactive  { background: #edf0f7; color: #6b7280; }
 
     .res-card-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: 1.2em;
       font-weight: 600;
       color: var(--navy);
@@ -387,40 +387,21 @@
       .research-grid { grid-template-columns: 1fr; }
     }
   </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-  <!-- HEADER — same as index -->
-  <section class="hero">
-    <div class="glow-bl"></div>
-    <div class="hero-inner">
-
-      <div class="avatar-ring">
-        <img src="https://raw.githubusercontent.com/ansyaku/htmlfiles/refs/heads/main/Circle.png" alt="Andreas Syaloom Kurniawan">
-      </div>
-
-      <p class="eyebrow">The Ansyaku's Atelier</p>
-
-      <h1 class="hero-name">
-        Andreas <em>Syaloom</em> Kurniawan
-      </h1>
-
-      <p class="hero-tagline">Master of Science in Economics &nbsp;·&nbsp; Universitas Gadjah Mada</p>
-      <p class="hero-loc">Yogyakarta, Indonesia</p>
-      <p class="hero-contact"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="daa9a3bbb6b5b5b7f4bbb4bea8bfbba99abdb7bbb3b6f4b9b5b7">[email&#160;protected]</a></p>
-    <nav class="nav-pills">
-        <a href="https://ansyaku.github.io/htmlfiles/" class="pill-ghost">⌂ Home</a>
-        <a href="about.html" class="pill-ghost">About Me</a>
-        <a href="research.html" class="pill-active">Research</a>
-        <a href="writings.html" class="pill-ghost">Writings</a>
-        <a href="sidenotes.html" class="pill-ghost">Side Notes</a>
-        <a href="kendali.html" class="pill-ghost">Kendali</a>
-      </nav>
-     
-    </div>
-  </section>
-
-  <div class="wave-divider"></div>
+  <header class="site-header">
+    <a class="site-name" href="https://ansyaku.github.io/htmlfiles/">Andreas Syaloom Kurniawan</a>
+    <nav class="site-nav">
+      <a href="https://ansyaku.github.io/htmlfiles/">Home</a>
+      <a href="about.html">About Me</a>
+      <a href="research.html" class="active" aria-current="page">Research</a>
+      <a href="writings.html">Writings</a>
+      <a href="sidenotes.html">Side Notes</a>
+      <a href="kendali.html">Kendali</a>
+    </nav>
+  </header>
 
   <!-- MAIN -->
   <main>
@@ -489,8 +470,11 @@
     </div>
   </main>
 
-  <footer>
-    <p>© 2026 Andreas Syaloom Kurniawan</p>
+  <footer class="site-footer">
+    <div class="sf-inner">
+      <span class="sf-name">Andreas Syaloom Kurniawan</span>
+      <span>© 2026 · <a href="mailto:syaloom.andreas@gmail.com">syaloom.andreas@gmail.com</a></span>
+    </div>
   </footer>
 
 </body>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>About Me — The Ansyaku's Atelier</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Mono:wght@300;400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,300..700;1,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
     :root {
       --navy: #0f1f4b;
@@ -27,7 +27,7 @@
     html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Source Sans 3', sans-serif;
       background: var(--ice);
       color: var(--text-dark);
       overflow-x: hidden;
@@ -117,7 +117,7 @@
     }
 
     .hero-name {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2.6em, 6vw, 4.4em);
       font-weight: 300;
       color: var(--gold);
@@ -228,7 +228,7 @@
     }
 
     .sec-title {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(2.2em, 4vw, 3.2em);
       font-weight: 300;
       color: var(--navy);
@@ -267,7 +267,7 @@
     .big-quote {
       position: absolute;
       top: 10px; left: 40px;
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: 13em;
       line-height: 1;
       color: rgba(74,128,212,0.1);
@@ -282,7 +282,7 @@
     }
 
     .quote-body {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-size: clamp(1.2em, 2vw, 1.45em);
       line-height: 1.85;
       color: rgba(255,255,255,0.88);
@@ -353,7 +353,7 @@
     .card-label::after { content: ''; flex: 1; height: 1px; background: currentColor; opacity: 0.2; }
 
     .card h2 {
-      font-family: 'Cormorant Garamond', serif;
+      font-family: 'Source Serif 4', serif;
       font-weight: 500;
       font-size: 1.8em;
       color: var(--text-dark);
@@ -512,7 +512,7 @@
       text-transform: uppercase;
       line-height: 1.2;
       margin: 0;
-      font-family: 'DM Sans', sans-serif;
+      font-family: 'Source Sans 3', sans-serif;
     }
     .f-rule { width: 32px; height: 2px; background: var(--card-blue); margin: 5px 0 4px; }
     .f-org {
@@ -654,40 +654,21 @@
       .back { flex-direction: column; align-items: flex-start; }
     }
   </style>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-  <!-- HEADER -->
-  <section class="hero">
-    <div class="glow-bl"></div>
-    <div class="hero-inner">
-
-      <div class="avatar-ring">
-        <img src="https://raw.githubusercontent.com/ansyaku/htmlfiles/refs/heads/main/Circle.png" alt="Andreas Syaloom Kurniawan">
-      </div>
-
-      <p class="eyebrow">The Ansyaku's Atelier</p>
-
-      <h1 class="hero-name">
-        Andreas <em>Syaloom</em> Kurniawan
-      </h1>
-
-      <p class="hero-tagline">Master of Science in Economics &nbsp;·&nbsp; Universitas Gadjah Mada</p>
-      <p class="hero-loc">Yogyakarta, Indonesia</p>
-      <p class="hero-contact"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="17646e767b78787a397679736572766457707a767e7b3974787a">[email&#160;protected]</a></p>
-
-      <nav class="nav-pills">
-        <a href="https://ansyaku.github.io/htmlfiles/" class="pill-ghost">⌂ Home</a>
-        <a href="about.html" class="pill-active">About Me</a>
-        <a href="research.html" class="pill-ghost">Research</a>
-        <a href="writings.html" class="pill-ghost">Writings</a>
-        <a href="sidenotes.html" class="pill-ghost">Side Notes</a>
-        <a href="kendali.html" class="pill-ghost">Kendali</a>
-      </nav>
-    </div>
-  </section>
-
-  <div class="wave-divider"></div>
+  <header class="site-header">
+    <a class="site-name" href="https://ansyaku.github.io/htmlfiles/">Andreas Syaloom Kurniawan</a>
+    <nav class="site-nav">
+      <a href="https://ansyaku.github.io/htmlfiles/">Home</a>
+      <a href="about.html" class="active" aria-current="page">About Me</a>
+      <a href="research.html">Research</a>
+      <a href="writings.html">Writings</a>
+      <a href="sidenotes.html">Side Notes</a>
+      <a href="kendali.html">Kendali</a>
+    </nav>
+  </header>
 
   <!-- PAGE CONTENT -->
   <div class="page">
@@ -946,10 +927,11 @@
 
   </div>
 
-  <footer>
-    <p>© 2026 Andreas Syaloom Kurniawan &nbsp;·&nbsp;
-      <a href="https://ansyaku.github.io/htmlfiles/" target="_blank">ansyaku.github.io</a>
-    </p>
+  <footer class="site-footer">
+    <div class="sf-inner">
+      <span class="sf-name">Andreas Syaloom Kurniawan</span>
+      <span>© 2026 · <a href="mailto:syaloom.andreas@gmail.com">syaloom.andreas@gmail.com</a></span>
+    </div>
   </footer>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
