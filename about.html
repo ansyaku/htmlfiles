@@ -437,7 +437,7 @@
       --card-blue: #1a5fc8;
     }
     .bizcard-section { margin-top: 90px; }
-    .bizcard-section .sec-title { margin-bottom: 40px; }
+    .bizcard-section .sec-label { margin-bottom: 10px; }
     /* ── CARD STAGE ── */
     .card-stage {
       display: flex;
@@ -445,6 +445,37 @@
       align-items: center;
       gap: 48px;
     }
+    .card-stage > div { width: 100%; max-width: 533px; }
+    @media (min-width: 1160px) {
+      .card-stage { flex-direction: row; justify-content: center; gap: 40px; }
+    }
+
+    /* ── ACCORDION (gaya daftar collapsible) ── */
+    .acc { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .acc summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 0;
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-size: 1.4rem;
+      color: var(--text-dark);
+    }
+    .acc summary::-webkit-details-marker { display: none; }
+    .acc summary::after {
+      content: '+';
+      font-family: 'Source Sans 3', sans-serif;
+      font-weight: 300;
+      font-size: 1.6rem;
+      color: var(--text-muted);
+      margin-left: 20px;
+    }
+    .acc[open] summary::after { content: '\2212'; }
+    .acc summary:hover, .acc[open] summary { color: var(--navy); }
+    .acc summary:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }
+    .acc-body { padding: 12px 0 44px; }
 
     .bc-label {
       font-size: 0.72em;
@@ -783,7 +814,9 @@
     <!-- BUSINESS CARD -->
     <section class="bizcard-section" id="business-card">
       <p class="sec-label">Contact</p>
-      <h2 class="sec-title">Business <em>Card</em></h2>
+      <details class="acc">
+        <summary>Business Card</summary>
+        <div class="acc-body">
 
         <div class="card-stage">
 
@@ -923,6 +956,8 @@
           </div>
 
         </div><!-- /card-stage -->
+        </div>
+      </details>
     </section>
 
   </div>
@@ -948,6 +983,12 @@
         correctLevel: QRCode.CorrectLevel.M
       });
     })();
+  </script>
+  <script>
+    // buka otomatis bila dibuka lewat about.html#business-card
+    if (location.hash === '#business-card') {
+      document.querySelector('#business-card details').open = true;
+    }
   </script>
 </body>
 </html>
