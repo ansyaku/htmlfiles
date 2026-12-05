@@ -15553,6 +15553,6 @@ function focusPin(id){const p=PINS.find(x=>x.id===id);if(!p)return;showSub('peta
  showMap(p.r,M=>{const m=M.mk[id];M.cl.zoomToShowLayer(m,()=>m.openPopup());});}
 pane.querySelectorAll('.subtab[data-group="peta"]').forEach(t=>t.addEventListener('click',()=>showMap(t.dataset.sub.slice(4))));
 function onShow(){if(pane.classList.contains('active')){const a=pane.querySelector('.subpane[data-group="peta"].active');if(a)showMap(a.id.slice(4));}}
-document.querySelectorAll('.tab[data-tab="kampus"]').forEach(t=>t.addEventListener('click',onShow));onShow();
+document.querySelectorAll('.tab[data-tab="kampus"]').forEach(t=>t.addEventListener('click',onShow));onShow();setTimeout(onShow,30);
 })();
 </script></body></html>
