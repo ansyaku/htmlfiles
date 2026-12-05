@@ -14257,7 +14257,7 @@ industri, dampak jaringan listrik terhadap produktivitas).</li>
 <hr />
 </section><section class="pane" id="ptn"><h2 id="daftar-ptn-lpdp">Daftar PTN Luar Negeri — Bisnis &amp; Ekonomi</h2>
 <p>Daftar perguruan tinggi luar negeri tujuan LPDP untuk <strong>Program Doktor</strong>, bidang Bisnis dan Ekonomi (LPDP Kemenkeu RI, Revisi ke-1, 22 Januari 2026). Klik kepala kolom untuk mengurutkan. Target kampus pilihan ada di tab <em>Target Kampus</em>.</p>
-<div class="ktog" id="ptn-reg" role="group" aria-label="Pilih kawasan"><span class="ktl">Kawasan</span><button type="button" data-r="" class="on">Semua</button><button type="button" data-r="us">US</button><button type="button" data-r="uk">UK</button><button type="button" data-r="eu">Eropa</button><button type="button" data-r="eu uk">Eropa+UK</button><button type="button" data-r="asia">Asia</button><button type="button" data-r="oc">Australia &amp; NZ</button><button type="button" data-r="am">Kanada &amp; Meksiko</button></div>
+<div class="ktog" id="ptn-reg" role="group" aria-label="Pilih kawasan"><span class="ktl">Kawasan</span><button type="button" data-r="" class="on">Semua</button><button type="button" data-r="us">US</button><button type="button" data-r="uk">UK</button><button type="button" data-r="eu">Eropa</button><button type="button" data-r="eu uk">Eropa+UK</button><button type="button" data-r="asia">Asia</button><button type="button" data-r="asnc">Asia non-Tiongkok</button><button type="button" data-r="oc">Australia &amp; NZ</button><button type="button" data-r="am">Kanada &amp; Meksiko</button></div>
 <div class="tbar"><input type="search" id="ptn-q" placeholder="Cari universitas, program studi, negara…"><select id="ptn-nf"><option value="">Semua negara</option></select><span class="tcount" id="ptn-cnt"></span></div>
 <table id="ptn-t"><thead><tr><th class="sortable" data-col="0">No</th><th class="sortable" data-col="1">Perguruan Tinggi</th><th class="sortable" data-col="2">Program Studi</th><th class="sortable" data-col="3">Negara</th></tr></thead><tbody id="ptn-tb"></tbody></table>
 <p id="ptn-nr">Tidak ada hasil yang cocok.</p>
@@ -16284,8 +16284,8 @@ const D=[
 ];
 (function(){const tb=document.getElementById('ptn-tb'),q=document.getElementById('ptn-q'),nf=document.getElementById('ptn-nf'),cnt=document.getElementById('ptn-cnt');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const RG={'Amerika Serikat':'us','Inggris':'uk','Australia':'oc','Selandia Baru':'oc','Kanada':'am','Meksiko':'am','Prancis / Singapura':'eu asia',
- 'Arab Saudi':'asia','Hong Kong':'asia','Jepang':'asia','Korea Selatan':'asia','Singapura':'asia','Taiwan':'asia','Thailand':'asia','Tiongkok':'asia'};
+const RG={'Amerika Serikat':'us','Inggris':'uk','Australia':'oc','Selandia Baru':'oc','Kanada':'am','Meksiko':'am','Prancis / Singapura':'eu',
+ 'Arab Saudi':'asia asnc','Hong Kong':'asia asnc','Jepang':'asia asnc','Korea Selatan':'asia asnc','Singapura':'asia asnc','Taiwan':'asia asnc','Thailand':'asia asnc','Tiongkok':'asia'};
 const reg=n=>RG[n]||'eu';let RF='';const inR=n=>!RF||RF.split(' ').some(x=>reg(n).split(' ').includes(x));
 function opts(){const cur=nf.value;nf.length=1;[...new Set(D.map(d=>d[3]))].filter(inR).sort().forEach(n=>{const o=document.createElement('option');o.value=n;o.textContent=n;nf.appendChild(o);});nf.value=[...nf.options].some(o=>o.value===cur)?cur:'';}
 opts();
