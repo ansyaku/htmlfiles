@@ -136,6 +136,7 @@ tr.flash td{background:#fff4d0!important;transition:background .4s}
 .pin.t1{background:#b8892a}.pin.t2{background:#1a3a8c}.pin.t3{background:#7a8bb0}
 .cpin{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font:700 12px/1 'DM Sans',sans-serif;border:3px solid rgba(255,255,255,.85);box-shadow:0 1px 5px rgba(0,0,0,.4)}
 .cpin.t1{background:#b8892a}.cpin.t2{background:#1a3a8c}.cpin.t3{background:#7a8bb0}
+.leaflet-tooltip.ktip{font:600 12.5px/1.45 'DM Sans',sans-serif;color:var(--navy);border-radius:8px;padding:5px 9px;box-shadow:0 2px 8px rgba(13,27,62,.2)}
 .jump{background:#fff;border-radius:8px;box-shadow:0 1px 5px rgba(0,0,0,.3);overflow:hidden}
 .jump button{font:inherit;font-size:12.5px;border:0;background:#fff;padding:6px 10px;cursor:pointer;color:var(--navy)}.jump button:hover{background:var(--ice)}
 .kreflist{font-size:13.5px}.kreflist li{scroll-margin-top:90px}.kreflist li:target,.kreflist li.flash{background:#fff4d0}
@@ -15554,11 +15555,11 @@ function init(r){const box=pane.querySelector('.kmap[data-region="'+r+'"]');box.
  const cl=L.markerClusterGroup({maxClusterRadius:24,showCoverageOnHover:false,spiderfyDistanceMultiplier:1.6,
   iconCreateFunction:c=>{const ms=c.getAllChildMarkers();const t=Math.min(...ms.map(m=>m.options.tier));return L.divIcon({className:'',html:'<div class="cpin t'+t+'">'+ms.length+'</div>',iconSize:[34,34],iconAnchor:[17,17]});}});
  const mk={};const items=PINS.filter(p=>p.r===r);
- items.forEach(p=>{const m=L.marker([p.la,p.lo],{tier:p.t,zIndexOffset:(4-p.t)*100,icon:L.divIcon({className:'',html:'<div class="pin t'+p.t+'">'+p.id+'</div>',iconSize:[26,26],iconAnchor:[13,13],popupAnchor:[0,-12]})})
-  .bindPopup('<b>#'+p.id+' '+p.n+'</b><br>'+p.c+', '+p.k+' · Tier '+p.t+'<br><a href="#" data-row="'+p.id+'">Lihat di tabel ↑</a>');
+ items.forEach(p=>{const m=L.marker([p.la,p.lo],{tier:p.t,pid:p.id,pname:p.n,zIndexOffset:(4-p.t)*100,icon:L.divIcon({className:'',html:'<div class="pin t'+p.t+'">'+p.id+'</div>',iconSize:[26,26],iconAnchor:[13,13],popupAnchor:[0,-12]})})
+  .bindTooltip('#'+p.id+' '+p.n,{direction:'top',offset:[0,-12],className:'ktip'}).bindPopup('<b>#'+p.id+' '+p.n+'</b><br>'+p.c+', '+p.k+' · Tier '+p.t+'<br><a href="#" data-row="'+p.id+'">Lihat di tabel ↑</a>');
   m.on('popupopen',e=>{const a=e.popup.getElement().querySelector('a[data-row]');if(a)a.onclick=ev=>{ev.preventDefault();ev.stopPropagation();toRow(p.id);};});
   cl.addLayer(m);mk[p.id]=m;});
- map.addLayer(cl);
+ cl.on('clustermouseover',e=>{const ms=e.layer.getAllChildMarkers().sort((a,b)=>a.options.pid-b.options.pid);e.layer.unbindTooltip();e.layer.bindTooltip(ms.map(m=>'#'+m.options.pid+' '+m.options.pname).join('<br>'),{direction:'top',offset:[0,-16],className:'ktip'}).openTooltip();});cl.on('clustermouseout',e=>e.layer.closeTooltip());map.addLayer(cl);
  const fit=items.filter(p=>p.la>0||r==='aus');const b=L.latLngBounds(fit.map(p=>[p.la,p.lo]));map.fitBounds(b,{padding:[30,30],maxZoom:9});
  if(r==='us'){const J=L.Control.extend({options:{position:'topright'},onAdd(){const d=L.DomUtil.create('div','jump');d.innerHTML='<button data-v="na">Amerika Utara</button><button data-v="sp">São Paulo</button>';L.DomEvent.disableClickPropagation(d);
   d.onclick=e=>{const v=e.target.dataset.v;if(v==='na')map.fitBounds(b,{padding:[30,30]});if(v==='sp')map.flyTo([-23.5614,-46.7308],11);};return d;}});map.addControl(new J());}
