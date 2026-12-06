@@ -15,15 +15,15 @@ body{margin:0;background:var(--ice);color:var(--fg);font:15.5px/1.7 'DM Sans',-a
 .sub{margin:6px auto 0;max-width:720px;color:#9fb3da;font-size:12.5px}
 /* tabs */
 header{position:sticky;top:0;z-index:20;background:rgba(15,31,75,.96);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(13,27,62,.18)}
-.tabs{max-width:1180px;margin:0 auto;padding:10px 24px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.tabs{max-width:1800px;margin:0 auto;padding:10px 24px;display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
 .tab{white-space:nowrap;flex:0 0 auto;border:1px solid transparent;background:transparent;color:#c9d6f2;font:inherit;font-size:14px;font-weight:500;padding:7px 16px;border-radius:999px;cursor:pointer;transition:.18s}
 .tab:hover{color:#fff;background:rgba(255,255,255,.08)}
 .tab.active{background:var(--gold);color:var(--navy);font-weight:600;box-shadow:0 2px 10px rgba(201,168,76,.35)}
 /* content */
-main{max-width:1180px;margin:0 auto;padding:28px 24px 90px}
+main{max-width:1800px;margin:0 auto;padding:28px 2.5vw 90px}
 .pane{display:none;animation:fade .25s ease}.pane.active{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.pane>*:not(table):not(.tbar):not(.subtabs):not(.subpane):not(h2){max-width:900px}
+.pane>*:not(table):not(.tbar):not(.subtabs):not(.subpane):not(h2){max-width:1200px}
 h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;line-height:1.15;color:var(--navy);margin:34px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
 .pane>h2:first-child{margin-top:8px}
 h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:25px;color:var(--royal);margin:34px 0 10px}
