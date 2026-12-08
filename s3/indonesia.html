@@ -25,7 +25,7 @@
   --accent:#5cc4ad; --accent-soft:#1d3530; --cn:#e2786d; --hk:#7fa8e6; --tw:#b29ae0; --warn:#e0b25c; color-scheme:dark}
 body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--f-body);
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
-.wrap{max-width:none;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
+.wrap{max-width:85%;margin:0 auto;display:flex;flex-direction:column;gap:2.75rem}
 .prose{max-width:120ch}
 h1,h2,h3{font-family:var(--f-head);text-wrap:balance;line-height:1.2;margin:0}
 h1{font-size:2.1rem;font-weight:600}
@@ -72,6 +72,8 @@ sup.u{color:var(--warn);font-weight:600}
 ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:flex;flex-direction:column;gap:.35rem}
 @media (prefers-reduced-motion:no-preference){.filters button{transition:background .15s}}
 .back{align-self:flex-start;font:500 .85rem var(--f-body);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem;background:var(--surface)}.back:hover{border-color:var(--accent)}
+
+@media (max-width:900px){.wrap{max-width:none}}
 .tag.id{color:var(--id)}:root{--id:#b0413e;}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--id:#e5847c;}}:root[data-theme="dark"]{--id:#e5847c;}</style>
 </head>
 <body>
@@ -137,16 +139,16 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 <tr><td>World Bank Economic Review</td><td class="num"><span class="bar" style="--w:4.0;--c:var(--id)"></span>1.6</td></tr>
 <tr><td>Health Economics</td><td class="num"><span class="bar" style="--w:2.8;--c:var(--id)"></span>1.1</td></tr>
 <tr><td>Journal of Environmental Economics and Management</td><td class="num"><span class="bar" style="--w:2.3;--c:var(--id)"></span>0.9</td></tr>
-<tr><td>American Journal of Agricultural Economics</td><td class="num"><span class="bar" style="--w:1.7;--c:var(--id)"></span>0.7</td></tr>
 <tr><td>Journal of Health Economics</td><td class="num"><span class="bar" style="--w:1.7;--c:var(--id)"></span>0.7</td></tr>
+<tr><td>American Journal of Agricultural Economics</td><td class="num"><span class="bar" style="--w:1.7;--c:var(--id)"></span>0.7</td></tr>
 <tr><td>Maritime Economics &amp; Logistics</td><td class="num"><span class="bar" style="--w:1.7;--c:var(--id)"></span>0.7</td></tr>
-<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
-<tr><td>Economic Development and Cultural Change</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
-<tr><td>Journal of Human Resources</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
 <tr><td>Economic Journal</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
+<tr><td>Journal of Human Resources</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
+<tr><td>Economic Development and Cultural Change</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
 <tr><td>American Economic Journal: Economic Policy</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
-<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:0.6;--c:var(--id)"></span>0.2</td></tr>
+<tr><td>Journal of Public Economics</td><td class="num"><span class="bar" style="--w:1.1;--c:var(--id)"></span>0.5</td></tr>
 <tr><td>American Economic Journal: Applied Economics</td><td class="num"><span class="bar" style="--w:0.6;--c:var(--id)"></span>0.2</td></tr>
+<tr><td>Review of Economics and Statistics</td><td class="num"><span class="bar" style="--w:0.6;--c:var(--id)"></span>0.2</td></tr>
   </tbody></table></div>
   <p class="note">* Top 5 = gabungan American Economic Review, Econometrica, Journal of Political Economy, Quarterly Journal of Economics, dan Review of Economic Studies.<br>Persentase = bagian dari seluruh artikel wilayah itu yang terbit di jurnal tersebut, jadi jumlah satu kolom 100%. Urutan baris: Top 5 lebih dulu, lalu jurnal lain dari porsi terbesar. Jurnal bidang (mis. Journal of Econometrics, Journal of Development Economics) bisa dibaca sebagai penanda bidang.</p>
   <div class="prose" style="display:flex;flex-direction:column;gap:.75rem"><p><strong>Pola yang terlihat:</strong> riset Indonesia yang terbit internasional didominasi ekonomi pembangunan, jurnal kawasan (terutama BIES), serta kehutanan dan lingkungan (CIFOR). Porsi 20 jurnal top sangat kecil.</p></div>
