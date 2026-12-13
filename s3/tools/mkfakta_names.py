@@ -1,0 +1,1 @@
+N=['Amerika Serikat', 'Prancis', 'Belgia', 'Swiss', 'Australia', 'Inggris (UK)', 'Hong Kong', 'Spanyol', 'Italia', 'Jerman', 'Belanda', 'Swedia', 'Denmark', 'Austria', 'Kanada', 'Selandia Baru', 'Jepang', 'Korea Selatan']

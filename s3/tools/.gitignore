@@ -1,0 +1,4 @@
+_build/
+__pycache__/
+*.codex.txt
+*.gemini.txt
