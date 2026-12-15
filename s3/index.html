@@ -16198,6 +16198,7 @@ function tierRows(){const tb=pane.querySelector('table.ktab');if(!tb)return;let 
   if(TF.includes(t)){tot++;if(r.style.display!=='none')n++;}});
  const c=tb.previousElementSibling&&tb.previousElementSibling.querySelector('.tcount');if(c)c.textContent=n+' dari '+tot+' universitas';}
 function tierPins(){Object.values(maps).forEach(M=>Object.entries(M.mk).forEach(([id,m])=>{const on=TF.includes(String(m.options.tier));if(on&&!M.cl.hasLayer(m))M.cl.addLayer(m);else if(!on&&M.cl.hasLayer(m))M.cl.removeLayer(m);}));}
+pane.querySelectorAll('.ktog button[data-tf]').forEach(b=>{b.textContent+=' ('+[...pane.querySelectorAll('table.ktab tr[data-tier]')].filter(r=>b.dataset.tf.includes(r.dataset.tier)).length+')';});
 pane.querySelectorAll('.ktog button').forEach(b=>b.addEventListener('click',()=>{TF=b.dataset.tf;pane.querySelectorAll('.ktog button').forEach(x=>x.classList.toggle('on',x===b));tierRows();tierPins();}));
 {const tb=pane.querySelector('table.ktab'),bar=tb&&tb.previousElementSibling;if(bar&&bar.classList.contains('tbar'))bar.querySelectorAll('input,select').forEach(x=>x.addEventListener('input',()=>setTimeout(tierRows,0)));}
 let LL=null;const maps={};
