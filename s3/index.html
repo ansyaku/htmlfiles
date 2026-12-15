@@ -1,15 +1,15 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Persiapan S3 — The Ansyaku's Atelier</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"><style>:root{--navy:#0f1f4b;--royal:#1a3a8c;--blue:#2451b3;--sky:#4a80d4;--ice:#eef3fc;--paper:#ffffff;--gold:#c9a84c;--gold-l:#e8d08a;--fg:#0d1b3e;--muted:#5a6f99;--line:#dfe6f3;--soft:#f4f7fd;--accent:#1a3a8c;--code:#eef2fa;--bg:#ffffff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--ice);color:var(--fg);font:15.5px/1.7 'DM Sans',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--ice);color:var(--fg);font:17px/1.7 'DM Sans',-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 /* hero */
 .hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#0a1535 0%,#0f2060 45%,#1a3a8c 100%);color:#fff;padding:46px 32px 40px;text-align:center}
 .hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(74,128,212,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(74,128,212,.08) 1px,transparent 1px);background-size:56px 56px}
 .hero .glow{position:absolute;top:-140px;right:-120px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(74,128,212,.28),transparent 70%)}
 .hero-in{position:relative;max-width:900px;margin:0 auto}
-.title{margin:0;font-weight:500;font-size:clamp(28px,3.6vw,42px);letter-spacing:-.015em;line-height:1.15;color:var(--gold-l)}
+.title{margin:0;font-weight:500;font-size:clamp(34px,4.4vw,52px);letter-spacing:-.015em;line-height:1.15;color:var(--gold-l)}
 /* top bar + menu */
-.topbar{background:#141414;color:#fff;display:flex;justify-content:space-between;align-items:center;min-height:38px;padding:0 2.5vw;font-size:13.5px}
+.topbar{background:#141414;color:#fff;display:flex;justify-content:space-between;align-items:center;min-height:38px;padding:0 2.5vw;font-size:15px}
 .topbar a{color:#fff;border:0}.topbar a:hover,.topbar .tab:hover{text-decoration:underline;text-underline-offset:4px}
 .topr{display:flex;gap:26px}
 .tab,.mtop,.burger{font:inherit;border:0;background:none;color:inherit;cursor:pointer;white-space:nowrap;text-align:left}
@@ -18,9 +18,9 @@ header{position:sticky;top:0;z-index:1100;background:#fff;color:#1c1c1c;border-b
 .bar1{display:flex;align-items:stretch;min-height:72px;padding-left:2.5vw}
 .brand{display:flex;align-items:center;gap:11px;border:0;color:#141414;margin-right:auto}.brand:hover{color:#141414}
 .brand span{display:flex;flex-direction:column;line-height:1}
-.brand small{font-size:11px;font-weight:600;letter-spacing:.14em}.brand b{font-size:24px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
+.brand small{font-size:12px;font-weight:600;letter-spacing:.14em}.brand b{font-size:27px;font-weight:600;letter-spacing:-.02em;line-height:1.1}
 .menu{display:flex;align-items:stretch}.mgrp{position:relative;display:flex}
-.mtop{font-size:15px;font-weight:500;padding:0 20px;display:flex;align-items:center;gap:8px}
+.mtop{font-size:16.5px;font-weight:500;padding:0 20px;display:flex;align-items:center;gap:8px}
 .mgrp:hover>.mtop,.mgrp.open>.mtop,.menu>.tab:hover{background:#f2f2f2}
 .mtop.active{box-shadow:inset 0 -3px #e64626}
 .car{border:4px solid transparent;border-top-color:currentColor;border-bottom:0}
@@ -28,7 +28,7 @@ header{position:sticky;top:0;z-index:1100;background:#fff;color:#1c1c1c;border-b
 .mgrp:last-child .mdrop{left:auto;right:0}
 .mgrp.open>.mdrop{display:block}
 @media (hover:hover) and (min-width:901px){.mgrp:hover>.mdrop{display:block}.menu.shut .mdrop{display:none!important}}
-.mdrop .tab{display:block;width:100%;padding:8px 20px;font-size:14.5px}
+.mdrop .tab{display:block;width:100%;padding:8px 20px;font-size:16px}
 .mdrop .tab:hover{background:#f2f2f2}.mdrop .tab.active{font-weight:700;color:#c23314}
 .mdrop .lv2{padding:5px 20px 9px 38px}
 .sbtn{border:0;background:#e64626;color:#fff;width:72px;cursor:pointer;display:grid;place-items:center}.sbtn:hover{background:#c23314}
@@ -47,11 +47,11 @@ main{max-width:1800px;margin:0 auto;padding:28px 2.5vw 90px}
 .pane{scroll-margin-top:3000px} /* #hash tidak melompati header */
 @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 .pane>*:not(table):not(.tbar):not(.subtabs):not(.subpane):not(h2){max-width:1200px}
-h2{font-weight:600;font-size:27px;letter-spacing:-.01em;line-height:1.25;color:var(--navy);margin:34px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
+h2{font-weight:600;font-size:33px;letter-spacing:-.01em;line-height:1.25;color:var(--navy);margin:34px 0 14px;padding-bottom:10px;border-bottom:2px solid var(--gold)}
 .pane>h2:first-child{margin-top:8px}
-h3{font-weight:600;font-size:20px;color:var(--royal);margin:34px 0 10px}
-h4{font-size:16.5px;font-weight:600;color:var(--navy);margin:30px 0 8px;padding:10px 14px;background:var(--paper);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;box-shadow:0 1px 3px rgba(13,27,62,.06)}
-h5{font-size:14.5px;color:var(--muted);margin:20px 0 6px}
+h3{font-weight:600;font-size:25px;color:var(--royal);margin:34px 0 10px}
+h4{font-size:18.5px;font-weight:600;color:var(--navy);margin:30px 0 8px;padding:10px 14px;background:var(--paper);border-left:4px solid var(--gold);border-radius:0 8px 8px 0;box-shadow:0 1px 3px rgba(13,27,62,.06)}
+h5{font-size:16px;color:var(--muted);margin:20px 0 6px}
 p,li{color:#1d2b4f}
 a{color:var(--blue);text-decoration:none;border-bottom:1px solid rgba(36,81,179,.25)}
 a:hover{color:var(--royal);border-bottom-color:var(--royal)}
@@ -64,9 +64,9 @@ code{background:var(--code);padding:1px 6px;border-radius:5px;font-size:.9em;col
 ul,ol{padding-left:22px}
 li{margin:4px 0}
 /* tables */
-table{border-collapse:separate;border-spacing:0;width:100%;margin:12px 0 26px;font-size:14px;display:block;overflow:auto;max-height:78vh;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px rgba(13,27,62,.06)}
+table{border-collapse:separate;border-spacing:0;width:100%;margin:12px 0 26px;font-size:15.5px;display:block;overflow:auto;max-height:78vh;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 2px 10px rgba(13,27,62,.06)}
 th,td{padding:10px 12px;vertical-align:top;text-align:left;border-bottom:1px solid var(--line)}
-th{position:sticky;top:0;z-index:2;background:var(--navy);color:#fff;font-weight:600;font-size:13px;letter-spacing:.01em;white-space:nowrap}
+th{position:sticky;top:0;z-index:2;background:var(--navy);color:#fff;font-weight:600;font-size:14.5px;letter-spacing:.01em;white-space:nowrap}
 th:first-child{border-top-left-radius:11px}th:last-child{border-top-right-radius:11px}
 tbody tr:nth-child(even):not(.ann) td{background:#fafbfe}
 tbody tr:hover td{background:#f1f5fd}
@@ -84,12 +84,12 @@ th[data-dir=desc]:after{content:" ↓";color:var(--gold-l)}
 td.ck{text-align:center;color:var(--gold);font-weight:700;font-size:17px}
 /* sub tabs */
 .subtabs{display:flex;gap:6px;flex-wrap:wrap;margin:16px 0 6px}
-.subtab{font:inherit;font-size:13.5px;font-weight:500;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);cursor:pointer;transition:.15s}
+.subtab{font:inherit;font-size:15px;font-weight:500;padding:7px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--muted);cursor:pointer;transition:.15s}
 .subtab:hover{border-color:var(--sky);color:var(--royal)}
 .subtab.active{background:var(--royal);border-color:var(--royal);color:#fff;font-weight:600}
 .subpane{display:none}.subpane.active{display:block}
 /* annotation rows */
-tr.ann td{background:#f7f9fe !important;color:#2a3a63;font-size:13.5px;line-height:1.6;padding:6px 14px 14px;border-bottom:1px solid var(--line)}
+tr.ann td{background:#f7f9fe !important;color:#2a3a63;font-size:15px;line-height:1.6;padding:6px 14px 14px;border-bottom:1px solid var(--line)}
 tr.main td{border-bottom:0}
 .annlab{display:inline-block;font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gold);margin-right:8px}
 .ref{display:inline-block;margin:1px 2px;padding:1px 7px;border-radius:999px;background:var(--ice);color:var(--royal);font-size:12px;font-weight:600;cursor:help;border:1px solid #cfdaf2}
@@ -118,20 +118,20 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:26px 16px 4
 }
 /* ---------- mobile ---------- */
 @media (max-width:700px){
- body{font-size:15px}
+ body{font-size:16px}
  .hero{padding:26px 16px 22px}
- .title{font-size:26px}
+ .title{font-size:30px}
  main{padding:16px 12px 70px}
  .pane>*{max-width:100%!important}
- h2{font-size:22px;margin:18px 0 10px}
- h3{font-size:18px;margin:24px 0 8px}
- h4{font-size:15px;padding:8px 12px}
+ h2{font-size:25px;margin:18px 0 10px}
+ h3{font-size:21px;margin:24px 0 8px}
+ h4{font-size:17px;padding:8px 12px}
  .tbar input{min-width:0;width:100%;flex:1 1 100%}
  .subtabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
  .subtabs::-webkit-scrollbar{display:none}
  .subtab{white-space:nowrap;flex:0 0 auto}
  /* tables stay tables: horizontal scroll, annotations hidden */
- table{font-size:13px;max-height:none;border-radius:10px}
+ table{font-size:14.5px;max-height:none;border-radius:10px}
  th,td{padding:8px 10px}
  td{min-width:72px}
  td[data-label="#"]{min-width:0;white-space:nowrap}
@@ -150,13 +150,13 @@ footer{text-align:center;color:var(--muted);font-size:12.5px;padding:26px 16px 4
 .ftag{display:inline-block;padding:0 7px;border-radius:999px;font-size:11px;font-weight:700;color:#fff;background:#5a6f99;vertical-align:1px}
 .ft-biaya{background:#b8661a}.ft-birokrasi{background:#6b4f9e}.ft-hunian{background:#a5352b}.ft-harian{background:#2f6f8f}.ft-sosial{background:#8a5a00}.ft-iklim{background:#2563b0}.ft-kesehatan{background:#1d7a4a}.ft-transport{background:#475569}.ft-visa{background:#0f1f4b}
 .fsrc{font-size:11.5px;color:var(--muted)}.fsrc a{color:var(--muted)}
-.fntab td{vertical-align:top;font-size:13px}.fntab td:first-child{min-width:170px}.fntab td:nth-child(3){min-width:420px}.hk{color:#0f1f4b}
+.fntab td{vertical-align:top;font-size:15px}.fntab td:first-child{min-width:170px}.fntab td:nth-child(3){min-width:420px}.hk{color:#0f1f4b}
 .hl{display:inline-block;padding:1px 7px;border-radius:4px;font-size:11.5px;font-weight:700;white-space:nowrap}.hl.h1{background:#e3f4e8;color:#1d6b3a}.hl.h2{background:#fdf3d8;color:#8a5a00}.hl.h3{background:#fde4d0;color:#a3480f}.hl.h4{background:#f9d6d6;color:#9b1c1c}
 .fee{display:inline-block;margin-top:2px;padding:0 6px;border-radius:3px;font-size:11.5px;font-weight:700;white-space:nowrap}.fee.fp{background:#fbeede;color:#8a4b12;border:1px solid #e7c39b}.fee.ff{background:#e3f4e8;color:#1d6b3a;border:1px solid #a9d8b8}.fee.ffq{background:#f1f9f3;color:#1d6b3a;border:1px dashed #6fbf8a}.fee.fu{background:#eef1f6;color:#5a6f99;border:1px dashed #a8b4cc}
 .ap{font-size:.78em;color:#5a6f99;white-space:nowrap;margin-left:.3em}
 .hs{display:inline-block;padding:1px 8px;border-radius:6px;font-size:12.5px;font-weight:600;white-space:nowrap}
 .hs.hy{background:#e3f4e8;color:#1d6b38}.hs.hp{background:#fff4d9;color:#8a6510}.hs.hn{background:#f6e6e6;color:#8f2a2a}
-.ktab td{font-size:13.5px}
+.ktab td{font-size:15px}
 .rk{display:inline-block;min-width:34px;text-align:center;padding:1px 7px;border-radius:6px;font-weight:700;font-size:13px;white-space:nowrap}
 .rk.r1{background:var(--gold);color:var(--navy)}.rk.r2{background:#dbe5f7;color:var(--royal)}.rk.r3{background:#eef1f6;color:#4a5a7a}.rk.r4{background:transparent;color:var(--muted);font-weight:500}.rk.rna{background:transparent;color:#a0a8b8;font-weight:500}
 .cs{font-size:11.5px;color:var(--muted);white-space:nowrap}
@@ -14307,14 +14307,7 @@ industri, dampak jaringan listrik terhadap produktivitas).</li>
 <p id="ptn-nr">Tidak ada hasil yang cocok.</p>
 </section><section class="pane" id="kampus"><h2 id="target-kampus-2-tier">Target Kampus: 2 Tier</h2>
 <p><strong>Tier 1 (32)</strong> adalah pilihan user (catatan tangan), ditambah 7 kampus yang dinaikkan dari Tier 2 (Tokyo, UCLA, Carnegie Mellon, Antwerp, Queensland, Stockholm, Groningen). <strong>Tier 2 (34)</strong> = universitas di <em>Summary → Daftar Universitas</em> yang belum ada di Tier 1 (University of Michigan yang tercatat dua kali digabung jadi satu). Universitas Indonesia tidak dimasukkan. Perubahan Tier 2 dicatat di <a href="#" data-goto="catatan-tier2">Catatan Tier 2</a> di bawah tabel.</p>
-<blockquote><p><strong>Cara baca.</strong> Akomodasi &amp; makan = kisaran per bulan dalam mata uang lokal (sewa kamar/studio atau asrama pascasarjana; belanja makan + sesekali makan di luar). Living cost LPDP = Dana Hidup Bulanan dari <em>PANDUAN</em> LPDP (Tabel G, berlaku 1 Januari 2025). Angka biaya hidup, tuition, dan stipend dikumpulkan dengan bantuan Codex (web search) per Desember 2026 — <strong>cek ulang ke halaman resmi</strong> sebelum mendaftar. Angka kecil di kolom <em>Ref</em> merujuk ke Daftar Referensi di bawah peta.</p>
-<p><strong>Rupiah.</strong> Angka dalam kurung (~… jt) = konversi kasar memakai <strong>Kurs Jual</strong> Transaksi BI per 4 Desember 2026 (<a href="https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx" target="_blank" rel="noopener">bi.go.id</a>): USD 18.523 · EUR 20.040 · GBP 24.037 · CHF 21.748 · CAD 12.983 · AUD 12.279 · NZD 10.006 · SGD 14.308 · HKD 2.364 · JPY 115,19 · KRW 14,01 · SEK 1.788 · DKK 2.682.</p>
-<p><strong>Rasio.</strong> (Makan + Akomodasi) ÷ living cost LPDP, dari batas bawah sampai batas atas kisaran. Jika mata uangnya beda (Kopenhagen: DKK vs EUR), dihitung lewat kurs BI di atas. <span class="rasio rg">&lt;80%</span> longgar · <span class="rasio ra">80–100%</span> pas-pasan · <span class="rasio rr">&gt;100%</span> tekor (belum termasuk transport, asuransi, dll.).</p>
-<p><strong>Asuransi.</strong> Kolom <em>Asuransi kesehatan</em> = skema wajib bagi mahasiswa PhD internasional dan siapa yang menanggung bila PhD-nya didanai. <em>Biaya asuransi/thn</em> = premi setahun untuk satu orang <em>sebelum</em> subsidi kampus, dengan tahun data dalam kurung. Angka dicek ulang ke halaman resmi (sumbernya ada di Daftar Referensi, berawalan "Asuransi:").</p>
-<p><strong>Jarak ke bandara.</strong> <span class="ap" style="margin-left:0">✈ LAX: 18 km</span> = jarak jalan dari kampus ke bandara internasional utama terdekat (rute OSRM/OpenStreetMap, tanpa macet; arahkan kursor untuk perkiraan waktu). Pilihan bandara: AS → yang terdekat dari LAX, SFO, JFK; Inggris → LHR; Jerman → BER/MUC/FRA; Prancis → CDG; Belgia → BRU; Swedia → ARN; Swiss → ZRH; Belanda → AMS; Australia → BNE/SYD/MEL/PER; Kanada → YVR/YYZ/YUL; Italia → MXP/FCO; Spanyol → BCN/MAD; Jepang → HND/KIX; lainnya bandara utama negara.</p>
-<p><strong>Biaya pendaftaran S3.</strong> Label di bawah nama program: <span class="fee fp">P (USD 90)</span> = biaya lamaran untuk pelamar internasional (siklus 2026/27 atau terbaru yang terbit); <span class="fee ff">F</span> = gratis (termasuk lowongan PhD bergaji di Belanda, Swedia, Denmark, Austria); <span class="fee ffq">F?</span> = kemungkinan gratis (prosedur resmi tidak memuat langkah bayar, tetapi tidak menulis "gratis" secara eksplisit); <span class="fee fu">?</span> = belum terkonfirmasi dari halaman resmi. Arahkan kursor ke label untuk catatan (mis. waiver); sumbernya di Daftar Referensi berawalan "Pendaftaran:".</p>
-<p><strong>Suhu &amp; pendaftaran.</strong> Lingkaran di kolom <em>Kota</em>: <span class="tc tlo">-5</span> = rata-rata suhu minimum harian bulan terdingin, <span class="tc thi">30</span> = rata-rata suhu maksimum harian bulan terpanas (°C, normal iklim 1991–2020 stasiun terdekat; bukan rekor ekstrem). Kolom <em>Pendaftaran</em> = bulan portal lamaran dibuka – bulan tenggat utama (untuk pertimbangan beasiswa/pendanaan) bagi masuk 2027; "data siklus lalu" = jadwal 2027 belum terbit. Arahkan kursor untuk tanggal persis dan catatan.</p>
-<p><strong>Transport, kalender, cuti.</strong> <em>Transport kota</em> = tarif khusus mahasiswa PhD (gratis / lewat biaya kampus / diskon / tidak ada) <strong>untuk usia 31–35</strong> — banyak diskon mahasiswa di Eropa hanya sampai usia 25–30, jadi yang tertulis adalah tarif yang benar-benar berlaku. <em>Tahun ajaran</em> = bulan mulai–selesai dan pembagian semester/term. <em>Libur/cuti PhD</em> = jatah cuti resmi mahasiswa S3 (pegawai atau penerima beasiswa); bila tidak ada aturan resmi, ditulis lama jeda antarsemester. <em>KH</em> = Kingdom Hall (Balai Kerajaan) Saksi-Saksi Yehuwa terdekat dari departemen ekonomi menurut pencarian perhimpunan di hub.jw.org (Des 2026): prioritas bahasa Inggris [EN], lalu Prancis [FR], lalu bahasa lokal bila tidak ada dalam radius 25 km; baris tambahan menunjukkan perhimpunan/grup bahasa Indonesia [IN] dan Prancis [FR] terdekat bila ada; waktu tempuh perkiraan transportasi umum (Google Maps via Gemini) pada hari kerja sore. Asuransi, tuition (tarif internasional), dan gaji S3 juga dicek ulang untuk mahasiswa internasional usia 31–35 (Des 2026).</p></blockquote>
+<blockquote><p><strong>Rupiah.</strong> Angka dalam kurung (~… jt) = konversi kasar memakai <strong>Kurs Jual</strong> Transaksi BI per 4 Desember 2026 (<a href="https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx" target="_blank" rel="noopener">bi.go.id</a>): USD 18.523 · EUR 20.040 · GBP 24.037 · CHF 21.748 · CAD 12.983 · AUD 12.279 · NZD 10.006 · SGD 14.308 · HKD 2.364 · JPY 115,19 · KRW 14,01 · SEK 1.788 · DKK 2.682.</p></blockquote>
 
 <h3 id="tubes-1-biaya-hunian-pendanaan">Tubes 1 — Lokasi, biaya hidup, hunian, tuition, gaji S3</h3>
 <p class="muted">Klik baris kepala kolom untuk mengurutkan; kotak cari juga bisa mengetik "Tier 1" atau "Tier 2". Ikon 📍 membuka lokasi kampus di peta. Kolom <em>Rank</em> dijelaskan di <a href="#" data-goto="catatan-ranking">Catatan ranking</a> di bawah tabel.</p>
