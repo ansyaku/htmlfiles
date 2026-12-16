@@ -100,5 +100,6 @@ ol.fn{margin:0;padding-left:1.2rem;font-size:.88rem;color:var(--muted);display:f
 (function(){const q=document.getElementById("q");q.addEventListener("input",()=>{const v=q.value.toLowerCase().trim();
 document.querySelectorAll(".grp").forEach(g=>{let any=false;g.querySelectorAll(".card").forEach(c=>{const m=!v||c.textContent.toLowerCase().includes(v);c.hidden=!m;any=any||m;});g.hidden=!any;});});})();
 </script>
+<script src="admin-edit.js" defer></script>
 </body>
 </html>

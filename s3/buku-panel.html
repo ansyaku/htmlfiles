@@ -172,5 +172,6 @@ const okL=st.l==="all"||!r.dataset.l||r.dataset.l.split(" ").includes(st.l);r.hi
 document.querySelectorAll(".filters").forEach(g=>{const key=g.dataset.key;g.querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
 g.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b?"true":"false"));st[key]=b.dataset.f;apply();}));});})();
 </script>
+<script src="admin-edit.js" defer></script>
 </body>
 </html>
