@@ -602,1142 +602,196 @@ antarwilayah.</li>
 </ul>
 <hr />
 <h2 id="daftar-universitas">Daftar Universitas</h2>
-<p>Total 54 universitas; 8 muncul di ketiga area, 16 di dua area. Pilih
-kawasan di bawah; tiap tabel bisa difilter dan diurutkan.</p>
-<nav class="subtabs" data-group="kw"><button class="subtab" data-group="kw" data-sub="kw0">All</button><button class="subtab" data-group="kw" data-sub="kw1">Amerika</button><button class="subtab" data-group="kw" data-sub="kw2">Eropa</button><button class="subtab" data-group="kw" data-sub="kw3">Asia</button><button class="subtab" data-group="kw" data-sub="kw4">Australia</button></nav><div class="subpane" data-group="kw" id="kw0"><p><em>Semua kawasan. Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT.
-Tanda ✓ = direkomendasikan untuk area tersebut.</em></p>
+<p>Total 51 universitas dari <a href="#kampus" onclick="show('kampus');return false">Target Kampus</a>: Tier 1 (24), Tier 2 (16), dan Tier 3 (11). Pilih kawasan di bawah; tiap tabel bisa difilter dan diurutkan, dan nama kampus membuka barisnya di Target Kampus.</p>
+<p><strong>Saran area.</strong> Tanda ✓ = direkomendasikan untuk area tersebut, dibawa dari daftar awal. Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT. 25 kampus punya saran: 4 di ketiga area dan 10 di dua area. 26 kampus lain kolom areanya kosong karena tidak ada di daftar awal, bukan karena dinilai tidak cocok. Universitas daftar awal yang tidak dipakai ada di <a href="#catatan-univ-tidak-dipakai" onclick="show('catatan-univ-tidak-dipakai');return false">catatan di bawah</a>.</p>
+<nav class="subtabs" data-group="kw"><button class="subtab" data-group="kw" data-sub="kw0">All</button><button class="subtab" data-group="kw" data-sub="kw1">Amerika</button><button class="subtab" data-group="kw" data-sub="kw2">Eropa</button><button class="subtab" data-group="kw" data-sub="kw3">Asia</button><button class="subtab" data-group="kw" data-sub="kw4">Australia</button></nav><div class="subpane" data-group="kw" id="kw0"><p><em>Semua kawasan, urut tier lalu jumlah area.</em></p>
 <table>
 <thead>
-<tr>
-<th>#</th>
-<th>Universitas</th>
-<th>Negara</th>
-<th>Kawasan</th>
-<th>Area (1) Transport</th>
-<th>Area (2) Health</th>
-<th>Area (3) Energy</th>
-<th>Jumlah area</th>
-</tr>
+<tr><th>#</th><th>Tier</th><th style="min-width:260px;width:34%">Universitas</th><th>Negara</th><th>Kawasan</th><th>Kota</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>1</td>
-<td><strong>London School of Economics and Political Science</strong>
-[Cl] [Ge] [Gp]</td>
-<td>Inggris</td>
-<td>Eropa</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>National University of Singapore</strong> [Cl] [Ge]
-[Gp]</td>
-<td>Singapura</td>
-<td>Asia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>The University of Hong Kong</strong> [Cl] [Ge] [Gp]</td>
-<td>Hong Kong</td>
-<td>Asia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>The University of Tokyo</strong> [Cl] [Ge] [Gp]</td>
-<td>Jepang</td>
-<td>Asia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>The University of Melbourne</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong>The University of Sydney</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong>Université libre de Bruxelles</strong> [Ge] [Gp]</td>
-<td>Belgia</td>
-<td>Eropa</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>8</td>
-<td><strong>The University of Auckland</strong> [Gp]</td>
-<td>Selandia Baru</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>9</td>
-<td><strong>University of California, Berkeley</strong> [Cl] [Ge]
-[Gp]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>10</td>
-<td><strong>University of Toronto</strong> [Cl] [Ge] [Gp]</td>
-<td>Kanada</td>
-<td>Amerika</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>11</td>
-<td><strong>Yale University</strong> [Cl] [Ge] [Gp]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>12</td>
-<td><strong>Erasmus University Rotterdam</strong> [Cl] [Ge] [Gp]</td>
-<td>Belanda</td>
-<td>Eropa</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>13</td>
-<td><strong>Australian National University</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>14</td>
-<td><strong>Monash University</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>15</td>
-<td><strong>University of British Columbia</strong> [Ge] [Gp]</td>
-<td>Kanada</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>16</td>
-<td><strong>University of California, Los Angeles</strong> [Cl]
-[Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>17</td>
-<td><strong>Paris-Saclay University</strong> [Ge] [Gp]</td>
-<td>Prancis</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>18</td>
-<td><strong>University of Antwerp</strong> [Cl] [Gp]</td>
-<td>Belgia</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>19</td>
-<td><strong>The University of Queensland</strong> [Cl] [Ge]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>20</td>
-<td><strong>PSL University</strong> [Ge]</td>
-<td>Prancis</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>21</td>
-<td><strong>Sciences Po</strong> [Ge]</td>
-<td>Prancis</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>22</td>
-<td><strong>Université Grenoble Alpes</strong> [Gp]</td>
-<td>Prancis</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>23</td>
-<td><strong>Kyoto University</strong> [Cl]</td>
-<td>Jepang</td>
-<td>Asia</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>24</td>
-<td><strong>The University of New South Wales</strong> [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>25</td>
-<td><strong>University of York</strong> [Cl] [Ge] [Gp]</td>
-<td>Inggris</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>26</td>
-<td><strong>Carnegie Mellon University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>27</td>
-<td><strong>Columbia University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>28</td>
-<td><strong>Johns Hopkins University</strong> [Cl] [Gp]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>29</td>
-<td><strong>New York University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>30</td>
-<td><strong>University of Pennsylvania</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>31</td>
-<td><strong>Universitat Pompeu Fabra</strong> [Cl] [Ge]</td>
-<td>Spanyol</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>32</td>
-<td><strong>University of Leeds</strong> [Ge] [Gp]</td>
-<td>Inggris</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>33</td>
-<td><strong>Tsinghua University</strong> [Ge] [Gp]</td>
-<td>Tiongkok</td>
-<td>Asia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>34</td>
-<td><strong>The University of Western Australia</strong> [Ge] [Gp]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>35</td>
-<td><strong>Princeton University</strong> [Cl]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>36</td>
-<td><strong>University of Michigan</strong> [Ge]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>37</td>
-<td><strong>University of Michigan-Ann Arbor</strong> [Gp]</td>
-<td>AS</td>
-<td>Amerika</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>38</td>
-<td><strong>University of São Paulo</strong> [Gp]</td>
-<td>Brasil</td>
-<td>Amerika</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>39</td>
-<td><strong>KU Leuven</strong> [Ge]</td>
-<td>Belgia</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>40</td>
-<td><strong>Toulouse School of Economics</strong> [Cl]</td>
-<td>Prancis</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>41</td>
-<td><strong>University of Bologna</strong> [Ge]</td>
-<td>Italia</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>42</td>
-<td><strong>University of Gothenburg</strong> [Gp]</td>
-<td>Swedia</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>43</td>
-<td><strong>University of Groningen</strong> [Gp]</td>
-<td>Belanda</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>44</td>
-<td><strong>University of Hamburg</strong> [Gp]</td>
-<td>Jerman</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>45</td>
-<td><strong>University of Liège</strong> [Gp]</td>
-<td>Belgia</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>46</td>
-<td><strong>University of Mannheim</strong> [Cl]</td>
-<td>Jerman</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>47</td>
-<td><strong>University of Sheffield</strong> [Gp]</td>
-<td>Inggris</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>48</td>
-<td><strong>University of Southampton</strong> [Gp]</td>
-<td>Inggris</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>49</td>
-<td><strong>Utrecht University</strong> [Ge]</td>
-<td>Belanda</td>
-<td>Eropa</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>50</td>
-<td><strong>Vienna University of Economics and Business</strong>
-[Ge]</td>
-<td>Austria</td>
-<td>Eropa</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>51</td>
-<td><strong>Vrije Universiteit Amsterdam</strong> [Ge]</td>
-<td>Belanda</td>
-<td>Eropa</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>52</td>
-<td><strong>Seoul National University</strong> [Cl]</td>
-<td>Korea Selatan</td>
-<td>Asia</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>53</td>
-<td><strong>The Hong Kong University of Science and Technology</strong>
-[Cl]</td>
-<td>Hong Kong</td>
-<td>Asia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>54</td>
-<td><strong>University of Technology Sydney</strong> [Cl]</td>
-<td>Australia</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
+<tr><td>1</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-16" onclick="show('krow-16');return false" title="Lihat di Target Kampus">University of Sydney</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Doctor of Philosophy (Arts and Social Sciences), School of Economics</span></td><td>Australia</td><td>Australia</td><td>Sydney</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>2</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-28" onclick="show('krow-28');return false" title="Lihat di Target Kampus">The University of Tokyo</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Doctoral Program, Graduate School of Economics (UTIPE English-language track available)</span></td><td>Jepang</td><td>Asia</td><td>Tokyo (Bunkyō)</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>3</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-11" onclick="show('krow-11');return false" title="Lihat di Target Kampus">University of California, Berkeley</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Economics PhD, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Berkeley</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>4</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-15" onclick="show('krow-15');return false" title="Lihat di Target Kampus">Australian National University</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">PhD in Economics, Research School of Economics</span></td><td>Australia</td><td>Australia</td><td>Canberra</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>5</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-35" onclick="show('krow-35');return false" title="Lihat di Target Kampus">University of California, Los Angeles</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Los Angeles</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>6</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-38" onclick="show('krow-38');return false" title="Lihat di Target Kampus">The University of Queensland</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Doctor of Philosophy (PhD) — Economics, School of Economics</span></td><td>Australia</td><td>Australia</td><td>Brisbane</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
+<tr><td>7</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-3" onclick="show('krow-3');return false" title="Lihat di Target Kampus">Universitat Pompeu Fabra</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">PhD in Economics, Finance and Management</span></td><td>Spanyol</td><td>Eropa</td><td>Barcelona</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>8</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-7" onclick="show('krow-7');return false" title="Lihat di Target Kampus">University of Pennsylvania</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Economics, PhD</span></td><td>AS</td><td>Amerika</td><td>Philadelphia</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>9</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-23" onclick="show('krow-23');return false" title="Lihat di Target Kampus">Johns Hopkins University</a></strong> <span style="white-space:nowrap">[Cl] [Gp]</span><br><span class="muted">PhD Program in Economics, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Baltimore</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>10</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-43" onclick="show('krow-43');return false" title="Lihat di Target Kampus">Carnegie Mellon University</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Ph.D. in Economics, Tepper School of Business</span></td><td>AS</td><td>Amerika</td><td>Pittsburgh</td><td></td><td></td><td>✓</td><td>1</td></tr>
+<tr><td>11</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-56" onclick="show('krow-56');return false" title="Lihat di Target Kampus">University of Groningen</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">PhD programme, Graduate School of Economics and Business (Economics, Econometrics &amp; Finance)</span></td><td>Belanda</td><td>Eropa</td><td>Groningen</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>12</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-1" onclick="show('krow-1');return false" title="Lihat di Target Kampus">University of Zurich</a></strong><br><span class="muted">Doctoral Program in Economics</span></td><td>Swiss</td><td>Eropa</td><td>Zurich</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>13</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-2" onclick="show('krow-2');return false" title="Lihat di Target Kampus">Bocconi University</a></strong><br><span class="muted">PhD in Economics and Finance (Economics curriculum)</span></td><td>Italia</td><td>Eropa</td><td>Milan</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>14</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-5" onclick="show('krow-5');return false" title="Lihat di Target Kampus">University of Warwick</a></strong><br><span class="muted">MRes/PhD in Economics</span></td><td>Inggris Raya</td><td>Eropa</td><td>Coventry</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>15</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-8" onclick="show('krow-8');return false" title="Lihat di Target Kampus">University of Texas at Austin</a></strong><br><span class="muted">Ph.D. Program in Economics</span></td><td>AS</td><td>Amerika</td><td>Austin</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>16</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-9" onclick="show('krow-9');return false" title="Lihat di Target Kampus">Northwestern University</a></strong><br><span class="muted">PhD Program in Economics</span></td><td>AS</td><td>Amerika</td><td>Evanston</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>17</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-10" onclick="show('krow-10');return false" title="Lihat di Target Kampus">ESSEC Business School</a></strong><br><span class="muted">PhD Program in Economics (jointly administered with CY Cergy Paris Université)</span></td><td>Prancis</td><td>Eropa</td><td>Cergy</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>18</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-12" onclick="show('krow-12');return false" title="Lihat di Target Kampus">HEC Paris</a></strong><br><span class="muted">Ph.D. in Economics, Department of Economics and Decision Sciences</span></td><td>Prancis</td><td>Eropa</td><td>Jouy-en-Josas</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>19</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-19" onclick="show('krow-19');return false" title="Lihat di Target Kampus">McGill University</a></strong><br><span class="muted">Economics (PhD), Department of Economics</span></td><td>Kanada</td><td>Amerika</td><td>Montreal</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>20</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-21" onclick="show('krow-21');return false" title="Lihat di Target Kampus">Brown University</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Providence</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>21</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-22" onclick="show('krow-22');return false" title="Lihat di Target Kampus">University of Illinois Urbana-Champaign</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Urbana</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>22</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-24" onclick="show('krow-24');return false" title="Lihat di Target Kampus">Universitat Autònoma de Barcelona</a></strong><br><span class="muted">PhD in Economic Analysis (IDEA)</span></td><td>Spanyol</td><td>Eropa</td><td>Cerdanyola del Vallès (Bellaterra)</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>23</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-25" onclick="show('krow-25');return false" title="Lihat di Target Kampus">Penn State University</a></strong><br><span class="muted">Ph.D. in Economics, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>State College (University Park)</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>24</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-51" onclick="show('krow-51');return false" title="Lihat di Target Kampus">Stockholm University</a></strong><br><span class="muted">PhD Programme in Economics, Department of Economics</span></td><td>Swedia</td><td>Eropa</td><td>Stockholm</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>25</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-26" onclick="show('krow-26');return false" title="Lihat di Target Kampus">London School of Economics and Political Science</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">MRes/PhD Economics</span></td><td>Inggris Raya</td><td>Eropa</td><td>London</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>26</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-30" onclick="show('krow-30');return false" title="Lihat di Target Kampus">Université libre de Bruxelles</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Doctorat en sciences économiques et de gestion — parcours Economics, Solvay Brussels School of Economics and Management</span></td><td>Belgia</td><td>Eropa</td><td>Brussels</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>27</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-34" onclick="show('krow-34');return false" title="Lihat di Target Kampus">Monash University</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">PhD in Business and Economics — Economics, Monash Business School</span></td><td>Australia</td><td>Australia</td><td>Melbourne</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>28</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-36" onclick="show('krow-36');return false" title="Lihat di Target Kampus">Université Paris-Saclay</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Doctorat en sciences économiques — École doctorale Économie et Management, jalur riset RITM</span></td><td>Prancis</td><td>Eropa</td><td>Sceaux</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>29</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-39" onclick="show('krow-39');return false" title="Lihat di Target Kampus">PSL University (Paris)</a></strong> <span style="white-space:nowrap">[Ge]</span><br><span class="muted">Programme doctoral en Économie, Université Paris Dauphine – PSL</span></td><td>Prancis</td><td>Eropa</td><td>Paris</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
+<tr><td>30</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-41" onclick="show('krow-41');return false" title="Lihat di Target Kampus">Kyoto University</a></strong> <span style="white-space:nowrap">[Cl]</span><br><span class="muted">Doctoral Program, Graduate School of Economics</span></td><td>Jepang</td><td>Asia</td><td>Kyoto</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>31</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-42" onclick="show('krow-42');return false" title="Lihat di Target Kampus">UNSW Sydney</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">Doctor of Philosophy (PhD) Economics, UNSW Business School</span></td><td>Australia</td><td>Australia</td><td>Sydney</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
+<tr><td>32</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-50" onclick="show('krow-50');return false" title="Lihat di Target Kampus">University of Michigan, Ann Arbor</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Economics PhD, Department of Economics</span></td><td>AS</td><td>Amerika</td><td>Ann Arbor</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>33</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-45" onclick="show('krow-45');return false" title="Lihat di Target Kampus">New York University</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Economics (PhD), Graduate School of Arts and Science</span></td><td>AS</td><td>Amerika</td><td>New York</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>34</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-46" onclick="show('krow-46');return false" title="Lihat di Target Kampus">University of Leeds</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">PhD, Economics research area, Leeds University Business School</span></td><td>Inggris Raya</td><td>Eropa</td><td>Leeds</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>35</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-54" onclick="show('krow-54');return false" title="Lihat di Target Kampus">University of Bologna</a></strong> <span style="white-space:nowrap">[Ge]</span><br><span class="muted">PhD in Economics</span></td><td>Italia</td><td>Eropa</td><td>Bologna</td><td></td><td></td><td>✓</td><td>1</td></tr>
+<tr><td>36</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-60" onclick="show('krow-60');return false" title="Lihat di Target Kampus">University of Sheffield</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">PhD in Economics, School of Economics</span></td><td>Inggris Raya</td><td>Eropa</td><td>Sheffield</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>37</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-61" onclick="show('krow-61');return false" title="Lihat di Target Kampus">University of Southampton</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">Economics PhD</span></td><td>Inggris Raya</td><td>Eropa</td><td>Southampton</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>38</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-64" onclick="show('krow-64');return false" title="Lihat di Target Kampus">Seoul National University</a></strong> <span style="white-space:nowrap">[Cl]</span><br><span class="muted">PhD Program in Economics, Department of Economics</span></td><td>Korea Selatan</td><td>Asia</td><td>Seoul</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>39</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-32" onclick="show('krow-32');return false" title="Lihat di Target Kampus">McMaster University</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>Kanada</td><td>Amerika</td><td>Hamilton</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>40</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-47" onclick="show('krow-47');return false" title="Lihat di Target Kampus">University of Basel</a></strong><br><span class="muted">PhD Program in Economics, Graduate School of Business and Economics (GSBE)</span></td><td>Swiss</td><td>Eropa</td><td>Basel</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>41</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-67" onclick="show('krow-67');return false" title="Lihat di Target Kampus">Imperial College London</a></strong><br><span class="muted">Doctoral Programme (MRes + PhD), Economics &amp; Public Policy, Imperial Business School</span></td><td>Inggris Raya</td><td>Eropa</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>42</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-68" onclick="show('krow-68');return false" title="Lihat di Target Kampus">University of Edinburgh</a></strong><br><span class="muted">PhD with Integrated Study in Economics, School of Economics</span></td><td>Inggris Raya</td><td>Eropa</td><td>Edinburgh</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>43</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-69" onclick="show('krow-69');return false" title="Lihat di Target Kampus">University of Glasgow</a></strong><br><span class="muted">PhD in Economics, Adam Smith Business School</span></td><td>Inggris Raya</td><td>Eropa</td><td>Glasgow</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>44</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-70" onclick="show('krow-70');return false" title="Lihat di Target Kampus">King's College London</a></strong><br><span class="muted">Economics Research MPhil/PhD, King's Business School</span></td><td>Inggris Raya</td><td>Eropa</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>45</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-71" onclick="show('krow-71');return false" title="Lihat di Target Kampus">London Business School</a></strong><br><span class="muted">PhD in Economics</span></td><td>Inggris Raya</td><td>Eropa</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>46</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-72" onclick="show('krow-72');return false" title="Lihat di Target Kampus">University of Bristol</a></strong><br><span class="muted">PhD in Economics (jalur baku lewat MRes Economics)</span></td><td>Inggris Raya</td><td>Eropa</td><td>Bristol</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>47</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-73" onclick="show('krow-73');return false" title="Lihat di Target Kampus">Université Paris 1 Panthéon-Sorbonne</a></strong><br><span class="muted">Doctorat en sciences économiques, École doctorale d'Économie (ED 465)</span></td><td>Prancis</td><td>Eropa</td><td>Paris</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>48</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-74" onclick="show('krow-74');return false" title="Lihat di Target Kampus">Hiroshima University</a></strong><br><span class="muted">Doctoral Program in Economics, Graduate School of Humanities and Social Sciences</span></td><td>Jepang</td><td>Asia</td><td>Higashi-Hiroshima</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>49</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-75" onclick="show('krow-75');return false" title="Lihat di Target Kampus">The University of Osaka</a></strong><br><span class="muted">Doctoral Program in Economics, Graduate School of Economics</span></td><td>Jepang</td><td>Asia</td><td>Toyonaka (Osaka)</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>50</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-77" onclick="show('krow-77');return false" title="Lihat di Target Kampus">Lund University</a></strong><br><span class="muted">Doctoral Programme in Economics, Lund University School of Economics and Management</span></td><td>Swedia</td><td>Eropa</td><td>Lund</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>51</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-78" onclick="show('krow-78');return false" title="Lihat di Target Kampus">University of Helsinki</a></strong><br><span class="muted">Doctoral Programme in Social Sciences (Economics), bersama Helsinki GSE</span></td><td>Finlandia</td><td>Eropa</td><td>Helsinki</td><td></td><td></td><td></td><td>–</td></tr>
 </tbody>
 </table>
 <!-- KAWASAN-START -->
-</div><div class="subpane" data-group="kw" id="kw1"><p><em>14 universitas. Tanda ✓ = direkomendasikan untuk area tersebut.
-Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT.</em></p>
+</div><div class="subpane" data-group="kw" id="kw1"><p><em>14 universitas.</em></p>
 <table>
 <thead>
-<tr>
-<th>#</th>
-<th>Universitas</th>
-<th>Negara</th>
-<th>Area (1) Transport</th>
-<th>Area (2) Health</th>
-<th>Area (3) Energy</th>
-<th>Jumlah area</th>
-</tr>
+<tr><th>#</th><th>Tier</th><th style="min-width:260px;width:34%">Universitas</th><th>Negara</th><th>Kota</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>1</td>
-<td><strong>University of California, Berkeley</strong> [Cl] [Ge]
-[Gp]</td>
-<td>AS</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>University of Toronto</strong> [Cl] [Ge] [Gp]</td>
-<td>Kanada</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>Yale University</strong> [Cl] [Ge] [Gp]</td>
-<td>AS</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>University of British Columbia</strong> [Ge] [Gp]</td>
-<td>Kanada</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>University of California, Los Angeles</strong> [Cl]
-[Ge]</td>
-<td>AS</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong>Carnegie Mellon University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong>Columbia University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>8</td>
-<td><strong>Johns Hopkins University</strong> [Cl] [Gp]</td>
-<td>AS</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>9</td>
-<td><strong>New York University</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>10</td>
-<td><strong>University of Pennsylvania</strong> [Cl] [Ge]</td>
-<td>AS</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>11</td>
-<td><strong>Princeton University</strong> [Cl]</td>
-<td>AS</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>12</td>
-<td><strong>University of Michigan</strong> [Ge]</td>
-<td>AS</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>13</td>
-<td><strong>University of Michigan-Ann Arbor</strong> [Gp]</td>
-<td>AS</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>14</td>
-<td><strong>University of São Paulo</strong> [Gp]</td>
-<td>Brasil</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
+<tr><td>1</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-11" onclick="show('krow-11');return false" title="Lihat di Target Kampus">University of California, Berkeley</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Economics PhD, Department of Economics</span></td><td>AS</td><td>Berkeley</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>2</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-35" onclick="show('krow-35');return false" title="Lihat di Target Kampus">University of California, Los Angeles</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Los Angeles</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>3</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-7" onclick="show('krow-7');return false" title="Lihat di Target Kampus">University of Pennsylvania</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Economics, PhD</span></td><td>AS</td><td>Philadelphia</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>4</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-23" onclick="show('krow-23');return false" title="Lihat di Target Kampus">Johns Hopkins University</a></strong> <span style="white-space:nowrap">[Cl] [Gp]</span><br><span class="muted">PhD Program in Economics, Department of Economics</span></td><td>AS</td><td>Baltimore</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>5</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-43" onclick="show('krow-43');return false" title="Lihat di Target Kampus">Carnegie Mellon University</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Ph.D. in Economics, Tepper School of Business</span></td><td>AS</td><td>Pittsburgh</td><td></td><td></td><td>✓</td><td>1</td></tr>
+<tr><td>6</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-8" onclick="show('krow-8');return false" title="Lihat di Target Kampus">University of Texas at Austin</a></strong><br><span class="muted">Ph.D. Program in Economics</span></td><td>AS</td><td>Austin</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>7</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-9" onclick="show('krow-9');return false" title="Lihat di Target Kampus">Northwestern University</a></strong><br><span class="muted">PhD Program in Economics</span></td><td>AS</td><td>Evanston</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>8</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-19" onclick="show('krow-19');return false" title="Lihat di Target Kampus">McGill University</a></strong><br><span class="muted">Economics (PhD), Department of Economics</span></td><td>Kanada</td><td>Montreal</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>9</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-21" onclick="show('krow-21');return false" title="Lihat di Target Kampus">Brown University</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Providence</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>10</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-22" onclick="show('krow-22');return false" title="Lihat di Target Kampus">University of Illinois Urbana-Champaign</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>AS</td><td>Urbana</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>11</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-25" onclick="show('krow-25');return false" title="Lihat di Target Kampus">Penn State University</a></strong><br><span class="muted">Ph.D. in Economics, Department of Economics</span></td><td>AS</td><td>State College (University Park)</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>12</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-50" onclick="show('krow-50');return false" title="Lihat di Target Kampus">University of Michigan, Ann Arbor</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Economics PhD, Department of Economics</span></td><td>AS</td><td>Ann Arbor</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>13</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-45" onclick="show('krow-45');return false" title="Lihat di Target Kampus">New York University</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Economics (PhD), Graduate School of Arts and Science</span></td><td>AS</td><td>New York</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>14</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-32" onclick="show('krow-32');return false" title="Lihat di Target Kampus">McMaster University</a></strong><br><span class="muted">PhD in Economics, Department of Economics</span></td><td>Kanada</td><td>Hamilton</td><td></td><td></td><td></td><td>–</td></tr>
 </tbody>
 </table>
-</div><div class="subpane" data-group="kw" id="kw2"><p><em>24 universitas. Tanda ✓ = direkomendasikan untuk area tersebut.
-Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT.</em></p>
+</div><div class="subpane" data-group="kw" id="kw2"><p><em>27 universitas (termasuk Inggris Raya).</em></p>
 <table>
 <thead>
-<tr>
-<th>#</th>
-<th>Universitas</th>
-<th>Negara</th>
-<th>Area (1) Transport</th>
-<th>Area (2) Health</th>
-<th>Area (3) Energy</th>
-<th>Jumlah area</th>
-</tr>
+<tr><th>#</th><th>Tier</th><th style="min-width:260px;width:34%">Universitas</th><th>Negara</th><th>Kota</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>1</td>
-<td><strong>London School of Economics and Political Science</strong>
-[Cl] [Ge] [Gp]</td>
-<td>Inggris</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>Université libre de Bruxelles</strong> [Ge] [Gp]</td>
-<td>Belgia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>Erasmus University Rotterdam</strong> [Cl] [Ge] [Gp]</td>
-<td>Belanda</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>Paris-Saclay University</strong> [Ge] [Gp]</td>
-<td>Prancis</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>University of Antwerp</strong> [Cl] [Gp]</td>
-<td>Belgia</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong>PSL University</strong> [Ge]</td>
-<td>Prancis</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong>Sciences Po</strong> [Ge]</td>
-<td>Prancis</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>8</td>
-<td><strong>Université Grenoble Alpes</strong> [Gp]</td>
-<td>Prancis</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>9</td>
-<td><strong>University of York</strong> [Cl] [Ge] [Gp]</td>
-<td>Inggris</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>10</td>
-<td><strong>Universitat Pompeu Fabra</strong> [Cl] [Ge]</td>
-<td>Spanyol</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>11</td>
-<td><strong>University of Leeds</strong> [Ge] [Gp]</td>
-<td>Inggris</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>12</td>
-<td><strong>KU Leuven</strong> [Ge]</td>
-<td>Belgia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>13</td>
-<td><strong>Toulouse School of Economics</strong> [Cl]</td>
-<td>Prancis</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>14</td>
-<td><strong>University of Bologna</strong> [Ge]</td>
-<td>Italia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>15</td>
-<td><strong>University of Gothenburg</strong> [Gp]</td>
-<td>Swedia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>16</td>
-<td><strong>University of Groningen</strong> [Gp]</td>
-<td>Belanda</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>17</td>
-<td><strong>University of Hamburg</strong> [Gp]</td>
-<td>Jerman</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>18</td>
-<td><strong>University of Liège</strong> [Gp]</td>
-<td>Belgia</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>19</td>
-<td><strong>University of Mannheim</strong> [Cl]</td>
-<td>Jerman</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>20</td>
-<td><strong>University of Sheffield</strong> [Gp]</td>
-<td>Inggris</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>21</td>
-<td><strong>University of Southampton</strong> [Gp]</td>
-<td>Inggris</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>22</td>
-<td><strong>Utrecht University</strong> [Ge]</td>
-<td>Belanda</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>23</td>
-<td><strong>Vienna University of Economics and Business</strong>
-[Ge]</td>
-<td>Austria</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>24</td>
-<td><strong>Vrije Universiteit Amsterdam</strong> [Ge]</td>
-<td>Belanda</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
+<tr><td>1</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-3" onclick="show('krow-3');return false" title="Lihat di Target Kampus">Universitat Pompeu Fabra</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">PhD in Economics, Finance and Management</span></td><td>Spanyol</td><td>Barcelona</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>2</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-56" onclick="show('krow-56');return false" title="Lihat di Target Kampus">University of Groningen</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">PhD programme, Graduate School of Economics and Business (Economics, Econometrics &amp; Finance)</span></td><td>Belanda</td><td>Groningen</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>3</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-1" onclick="show('krow-1');return false" title="Lihat di Target Kampus">University of Zurich</a></strong><br><span class="muted">Doctoral Program in Economics</span></td><td>Swiss</td><td>Zurich</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>4</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-2" onclick="show('krow-2');return false" title="Lihat di Target Kampus">Bocconi University</a></strong><br><span class="muted">PhD in Economics and Finance (Economics curriculum)</span></td><td>Italia</td><td>Milan</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>5</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-5" onclick="show('krow-5');return false" title="Lihat di Target Kampus">University of Warwick</a></strong><br><span class="muted">MRes/PhD in Economics</span></td><td>Inggris Raya</td><td>Coventry</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>6</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-10" onclick="show('krow-10');return false" title="Lihat di Target Kampus">ESSEC Business School</a></strong><br><span class="muted">PhD Program in Economics (jointly administered with CY Cergy Paris Université)</span></td><td>Prancis</td><td>Cergy</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>7</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-12" onclick="show('krow-12');return false" title="Lihat di Target Kampus">HEC Paris</a></strong><br><span class="muted">Ph.D. in Economics, Department of Economics and Decision Sciences</span></td><td>Prancis</td><td>Jouy-en-Josas</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>8</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-24" onclick="show('krow-24');return false" title="Lihat di Target Kampus">Universitat Autònoma de Barcelona</a></strong><br><span class="muted">PhD in Economic Analysis (IDEA)</span></td><td>Spanyol</td><td>Cerdanyola del Vallès (Bellaterra)</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>9</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-51" onclick="show('krow-51');return false" title="Lihat di Target Kampus">Stockholm University</a></strong><br><span class="muted">PhD Programme in Economics, Department of Economics</span></td><td>Swedia</td><td>Stockholm</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>10</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-26" onclick="show('krow-26');return false" title="Lihat di Target Kampus">London School of Economics and Political Science</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">MRes/PhD Economics</span></td><td>Inggris Raya</td><td>London</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>11</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-30" onclick="show('krow-30');return false" title="Lihat di Target Kampus">Université libre de Bruxelles</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Doctorat en sciences économiques et de gestion — parcours Economics, Solvay Brussels School of Economics and Management</span></td><td>Belgia</td><td>Brussels</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>12</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-36" onclick="show('krow-36');return false" title="Lihat di Target Kampus">Université Paris-Saclay</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">Doctorat en sciences économiques — École doctorale Économie et Management, jalur riset RITM</span></td><td>Prancis</td><td>Sceaux</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>13</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-39" onclick="show('krow-39');return false" title="Lihat di Target Kampus">PSL University (Paris)</a></strong> <span style="white-space:nowrap">[Ge]</span><br><span class="muted">Programme doctoral en Économie, Université Paris Dauphine – PSL</span></td><td>Prancis</td><td>Paris</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
+<tr><td>14</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-46" onclick="show('krow-46');return false" title="Lihat di Target Kampus">University of Leeds</a></strong> <span style="white-space:nowrap">[Ge] [Gp]</span><br><span class="muted">PhD, Economics research area, Leeds University Business School</span></td><td>Inggris Raya</td><td>Leeds</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>15</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-54" onclick="show('krow-54');return false" title="Lihat di Target Kampus">University of Bologna</a></strong> <span style="white-space:nowrap">[Ge]</span><br><span class="muted">PhD in Economics</span></td><td>Italia</td><td>Bologna</td><td></td><td></td><td>✓</td><td>1</td></tr>
+<tr><td>16</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-60" onclick="show('krow-60');return false" title="Lihat di Target Kampus">University of Sheffield</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">PhD in Economics, School of Economics</span></td><td>Inggris Raya</td><td>Sheffield</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>17</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-61" onclick="show('krow-61');return false" title="Lihat di Target Kampus">University of Southampton</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">Economics PhD</span></td><td>Inggris Raya</td><td>Southampton</td><td>✓</td><td></td><td></td><td>1</td></tr>
+<tr><td>18</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-47" onclick="show('krow-47');return false" title="Lihat di Target Kampus">University of Basel</a></strong><br><span class="muted">PhD Program in Economics, Graduate School of Business and Economics (GSBE)</span></td><td>Swiss</td><td>Basel</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>19</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-67" onclick="show('krow-67');return false" title="Lihat di Target Kampus">Imperial College London</a></strong><br><span class="muted">Doctoral Programme (MRes + PhD), Economics &amp; Public Policy, Imperial Business School</span></td><td>Inggris Raya</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>20</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-68" onclick="show('krow-68');return false" title="Lihat di Target Kampus">University of Edinburgh</a></strong><br><span class="muted">PhD with Integrated Study in Economics, School of Economics</span></td><td>Inggris Raya</td><td>Edinburgh</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>21</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-69" onclick="show('krow-69');return false" title="Lihat di Target Kampus">University of Glasgow</a></strong><br><span class="muted">PhD in Economics, Adam Smith Business School</span></td><td>Inggris Raya</td><td>Glasgow</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>22</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-70" onclick="show('krow-70');return false" title="Lihat di Target Kampus">King's College London</a></strong><br><span class="muted">Economics Research MPhil/PhD, King's Business School</span></td><td>Inggris Raya</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>23</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-71" onclick="show('krow-71');return false" title="Lihat di Target Kampus">London Business School</a></strong><br><span class="muted">PhD in Economics</span></td><td>Inggris Raya</td><td>London</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>24</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-72" onclick="show('krow-72');return false" title="Lihat di Target Kampus">University of Bristol</a></strong><br><span class="muted">PhD in Economics (jalur baku lewat MRes Economics)</span></td><td>Inggris Raya</td><td>Bristol</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>25</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-73" onclick="show('krow-73');return false" title="Lihat di Target Kampus">Université Paris 1 Panthéon-Sorbonne</a></strong><br><span class="muted">Doctorat en sciences économiques, École doctorale d'Économie (ED 465)</span></td><td>Prancis</td><td>Paris</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>26</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-77" onclick="show('krow-77');return false" title="Lihat di Target Kampus">Lund University</a></strong><br><span class="muted">Doctoral Programme in Economics, Lund University School of Economics and Management</span></td><td>Swedia</td><td>Lund</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>27</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-78" onclick="show('krow-78');return false" title="Lihat di Target Kampus">University of Helsinki</a></strong><br><span class="muted">Doctoral Programme in Social Sciences (Economics), bersama Helsinki GSE</span></td><td>Finlandia</td><td>Helsinki</td><td></td><td></td><td></td><td>–</td></tr>
 </tbody>
 </table>
-</div><div class="subpane" data-group="kw" id="kw3"><p><em>7 universitas. Tanda ✓ = direkomendasikan untuk area tersebut.
-Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT.</em></p>
+</div><div class="subpane" data-group="kw" id="kw3"><p><em>5 universitas.</em></p>
 <table>
 <thead>
-<tr>
-<th>#</th>
-<th>Universitas</th>
-<th>Negara</th>
-<th>Area (1) Transport</th>
-<th>Area (2) Health</th>
-<th>Area (3) Energy</th>
-<th>Jumlah area</th>
-</tr>
+<tr><th>#</th><th>Tier</th><th style="min-width:260px;width:34%">Universitas</th><th>Negara</th><th>Kota</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>1</td>
-<td><strong>National University of Singapore</strong> [Cl] [Ge]
-[Gp]</td>
-<td>Singapura</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>The University of Hong Kong</strong> [Cl] [Ge] [Gp]</td>
-<td>Hong Kong</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>The University of Tokyo</strong> [Cl] [Ge] [Gp]</td>
-<td>Jepang</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>Kyoto University</strong> [Cl]</td>
-<td>Jepang</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>Tsinghua University</strong> [Ge] [Gp]</td>
-<td>Tiongkok</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong>Seoul National University</strong> [Cl]</td>
-<td>Korea Selatan</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong>The Hong Kong University of Science and Technology</strong>
-[Cl]</td>
-<td>Hong Kong</td>
-<td></td>
-<td></td>
-<td>✓</td>
-<td>1</td>
-</tr>
+<tr><td>1</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-28" onclick="show('krow-28');return false" title="Lihat di Target Kampus">The University of Tokyo</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Doctoral Program, Graduate School of Economics (UTIPE English-language track available)</span></td><td>Jepang</td><td>Tokyo (Bunkyō)</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>2</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-41" onclick="show('krow-41');return false" title="Lihat di Target Kampus">Kyoto University</a></strong> <span style="white-space:nowrap">[Cl]</span><br><span class="muted">Doctoral Program, Graduate School of Economics</span></td><td>Jepang</td><td>Kyoto</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>3</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-64" onclick="show('krow-64');return false" title="Lihat di Target Kampus">Seoul National University</a></strong> <span style="white-space:nowrap">[Cl]</span><br><span class="muted">PhD Program in Economics, Department of Economics</span></td><td>Korea Selatan</td><td>Seoul</td><td></td><td>✓</td><td></td><td>1</td></tr>
+<tr><td>4</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-74" onclick="show('krow-74');return false" title="Lihat di Target Kampus">Hiroshima University</a></strong><br><span class="muted">Doctoral Program in Economics, Graduate School of Humanities and Social Sciences</span></td><td>Jepang</td><td>Higashi-Hiroshima</td><td></td><td></td><td></td><td>–</td></tr>
+<tr><td>5</td><td><span class="tier t3">Tier 3</span></td><td><strong><a href="#krow-75" onclick="show('krow-75');return false" title="Lihat di Target Kampus">The University of Osaka</a></strong><br><span class="muted">Doctoral Program in Economics, Graduate School of Economics</span></td><td>Jepang</td><td>Toyonaka (Osaka)</td><td></td><td></td><td></td><td>–</td></tr>
 </tbody>
 </table>
-</div><div class="subpane" data-group="kw" id="kw4"><p><em>9 universitas. Tanda ✓ = direkomendasikan untuk area tersebut.
-Kode: [Cl] Claude, [Ge] Gemini, [Gp] ChatGPT.</em></p>
+</div><div class="subpane" data-group="kw" id="kw4"><p><em>5 universitas.</em></p>
 <table>
 <thead>
-<tr>
-<th>#</th>
-<th>Universitas</th>
-<th>Negara</th>
-<th>Area (1) Transport</th>
-<th>Area (2) Health</th>
-<th>Area (3) Energy</th>
-<th>Jumlah area</th>
-</tr>
+<tr><th>#</th><th>Tier</th><th style="min-width:260px;width:34%">Universitas</th><th>Negara</th><th>Kota</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th></tr>
 </thead>
 <tbody>
-<tr>
-<td>1</td>
-<td><strong>The University of Melbourne</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>The University of Sydney</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>The University of Auckland</strong> [Gp]</td>
-<td>Selandia Baru</td>
-<td>✓</td>
-<td>✓</td>
-<td>✓</td>
-<td>3</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>Australian National University</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>✓</td>
-<td></td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>Monash University</strong> [Cl] [Ge] [Gp]</td>
-<td>Australia</td>
-<td>✓</td>
-<td>✓</td>
-<td></td>
-<td>2</td>
-</tr>
-<tr>
-<td>6</td>
-<td><strong>The University of Queensland</strong> [Cl] [Ge]</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>7</td>
-<td><strong>The University of New South Wales</strong> [Gp]</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td>✓</td>
-<td>2</td>
-</tr>
-<tr>
-<td>8</td>
-<td><strong>The University of Western Australia</strong> [Ge] [Gp]</td>
-<td>Australia</td>
-<td>✓</td>
-<td></td>
-<td></td>
-<td>1</td>
-</tr>
-<tr>
-<td>9</td>
-<td><strong>University of Technology Sydney</strong> [Cl]</td>
-<td>Australia</td>
-<td></td>
-<td>✓</td>
-<td></td>
-<td>1</td>
-</tr>
+<tr><td>1</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-16" onclick="show('krow-16');return false" title="Lihat di Target Kampus">University of Sydney</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">Doctor of Philosophy (Arts and Social Sciences), School of Economics</span></td><td>Australia</td><td>Sydney</td><td>✓</td><td>✓</td><td>✓</td><td>3</td></tr>
+<tr><td>2</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-15" onclick="show('krow-15');return false" title="Lihat di Target Kampus">Australian National University</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">PhD in Economics, Research School of Economics</span></td><td>Australia</td><td>Canberra</td><td>✓</td><td></td><td>✓</td><td>2</td></tr>
+<tr><td>3</td><td><span class="tier t1">Tier 1</span></td><td><strong><a href="#krow-38" onclick="show('krow-38');return false" title="Lihat di Target Kampus">The University of Queensland</a></strong> <span style="white-space:nowrap">[Cl] [Ge]</span><br><span class="muted">Doctor of Philosophy (PhD) — Economics, School of Economics</span></td><td>Australia</td><td>Brisbane</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
+<tr><td>4</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-34" onclick="show('krow-34');return false" title="Lihat di Target Kampus">Monash University</a></strong> <span style="white-space:nowrap">[Cl] [Ge] [Gp]</span><br><span class="muted">PhD in Business and Economics — Economics, Monash Business School</span></td><td>Australia</td><td>Melbourne</td><td>✓</td><td>✓</td><td></td><td>2</td></tr>
+<tr><td>5</td><td><span class="tier t2">Tier 2</span></td><td><strong><a href="#krow-42" onclick="show('krow-42');return false" title="Lihat di Target Kampus">UNSW Sydney</a></strong> <span style="white-space:nowrap">[Gp]</span><br><span class="muted">Doctor of Philosophy (PhD) Economics, UNSW Business School</span></td><td>Australia</td><td>Sydney</td><td></td><td>✓</td><td>✓</td><td>2</td></tr>
 </tbody>
 </table>
-<!-- KAWASAN-END -->
-
+</div><!-- KAWASAN-END -->
 <hr />
-</div><div class="univfoot"><!-- UNIVFOOT-START -->
+<div class="univfoot"><h3 id="catatan-univ-tidak-dipakai">Catatan: universitas daftar awal yang tidak dipakai</h3>
+<p><em>28 universitas dari daftar awal yang tidak masuk Tier 1, 2, atau 3. Saran areanya tetap dicatat. Alasan diambil dari catatan di Target Kampus.</em></p>
+<table>
+<thead>
+<tr><th>#</th><th>Universitas</th><th>Negara</th><th>Kawasan</th><th>Area (1) Transport</th><th>Area (2) Health</th><th>Area (3) Energy</th><th>Jumlah area</th><th>Alasan tidak dipakai</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td><strong>National University of Singapore</strong> [Cl] [Ge] [Gp]</td><td>Singapura</td><td>Asia</td><td>✓</td><td>✓</td><td>✓</td><td>3</td><td>Tidak berminat studi di Singapura.</td></tr>
+<tr><td>2</td><td><strong>The University of Hong Kong</strong> [Cl] [Ge] [Gp]</td><td>Hong Kong</td><td>Asia</td><td>✓</td><td>✓</td><td>✓</td><td>3</td><td>Terlalu mahal dan terlalu tinggi.</td></tr>
+<tr><td>3</td><td><strong>The University of Melbourne</strong> [Cl] [Ge] [Gp]</td><td>Australia</td><td>Australia</td><td>✓</td><td>✓</td><td>✓</td><td>3</td><td>Terlalu tinggi.</td></tr>
+<tr><td>4</td><td><strong>The University of Auckland</strong> [Gp]</td><td>Selandia Baru</td><td>Australia</td><td>✓</td><td>✓</td><td>✓</td><td>3</td><td>Pengajarnya kurang cocok.</td></tr>
+<tr><td>5</td><td><strong>University of Toronto</strong> [Cl] [Ge] [Gp]</td><td>Kanada</td><td>Amerika</td><td></td><td>✓</td><td>✓</td><td>2</td><td>Terlalu kompetitif; posisinya diganti McMaster University.</td></tr>
+<tr><td>6</td><td><strong>Yale University</strong> [Cl] [Ge] [Gp]</td><td>AS</td><td>Amerika</td><td>✓</td><td></td><td>✓</td><td>2</td><td>Terlalu tinggi.</td></tr>
+<tr><td>7</td><td><strong>Erasmus University Rotterdam</strong> [Cl] [Ge] [Gp]</td><td>Belanda</td><td>Eropa</td><td>✓</td><td>✓</td><td></td><td>2</td><td>PhD ekonominya tergabung dalam Tinbergen Institute, yang tidak akan diambil.</td></tr>
+<tr><td>8</td><td><strong>University of British Columbia</strong> [Ge] [Gp]</td><td>Kanada</td><td>Amerika</td><td>✓</td><td></td><td>✓</td><td>2</td><td>Di daftar LPDP hanya ada program bisnis; PhD Economics tidak ada.</td></tr>
+<tr><td>9</td><td><strong>University of Antwerp</strong> [Cl] [Gp]</td><td>Belgia</td><td>Eropa</td><td>✓</td><td></td><td>✓</td><td>2</td><td>Pengajarnya sedikit sekali, dan tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>10</td><td><strong>Sciences Po</strong> [Ge]</td><td>Prancis</td><td>Eropa</td><td>✓</td><td></td><td>✓</td><td>2</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>11</td><td><strong>Université Grenoble Alpes</strong> [Gp]</td><td>Prancis</td><td>Eropa</td><td></td><td>✓</td><td>✓</td><td>2</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>12</td><td><strong>University of York</strong> [Cl] [Ge] [Gp]</td><td>Inggris</td><td>Eropa</td><td></td><td>✓</td><td></td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>13</td><td><strong>Columbia University</strong> [Cl] [Ge]</td><td>AS</td><td>Amerika</td><td></td><td></td><td>✓</td><td>1</td><td>Terlalu tinggi.</td></tr>
+<tr><td>14</td><td><strong>Tsinghua University</strong> [Ge] [Gp]</td><td>Tiongkok</td><td>Asia</td><td></td><td></td><td>✓</td><td>1</td><td>Tidak berminat studi di Tiongkok daratan; posisinya diganti University of Basel.</td></tr>
+<tr><td>15</td><td><strong>The University of Western Australia</strong> [Ge] [Gp]</td><td>Australia</td><td>Australia</td><td>✓</td><td></td><td></td><td>1</td><td>Lokasinya terlalu terpencil (Perth).</td></tr>
+<tr><td>16</td><td><strong>Princeton University</strong> [Cl]</td><td>AS</td><td>Amerika</td><td>✓</td><td></td><td></td><td>1</td><td>Terlalu tinggi.</td></tr>
+<tr><td>17</td><td><strong>University of São Paulo</strong> [Gp]</td><td>Brasil</td><td>Amerika</td><td>✓</td><td></td><td></td><td>1</td><td>Dikeluarkan; posisinya diganti Stockholm University dan Uppsala University (Uppsala kemudian juga keluar).</td></tr>
+<tr><td>18</td><td><strong>KU Leuven</strong> [Ge]</td><td>Belgia</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Dikeluarkan; posisinya diganti Stockholm University dan Uppsala University (Uppsala kemudian juga keluar).</td></tr>
+<tr><td>19</td><td><strong>Toulouse School of Economics</strong> [Cl]</td><td>Prancis</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Terlalu tinggi.</td></tr>
+<tr><td>20</td><td><strong>University of Gothenburg</strong> [Gp]</td><td>Swedia</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>21</td><td><strong>University of Hamburg</strong> [Gp]</td><td>Jerman</td><td>Eropa</td><td></td><td>✓</td><td></td><td>1</td><td>Tidak ingin ke Jerman lagi.</td></tr>
+<tr><td>22</td><td><strong>University of Liège</strong> [Gp]</td><td>Belgia</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>23</td><td><strong>University of Mannheim</strong> [Cl]</td><td>Jerman</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Tidak ingin ke Jerman lagi.</td></tr>
+<tr><td>24</td><td><strong>Utrecht University</strong> [Ge]</td><td>Belanda</td><td>Eropa</td><td></td><td></td><td>✓</td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>25</td><td><strong>Vienna University of Economics and Business</strong> [Ge]</td><td>Austria</td><td>Eropa</td><td></td><td>✓</td><td></td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+<tr><td>26</td><td><strong>Vrije Universiteit Amsterdam</strong> [Ge]</td><td>Belanda</td><td>Eropa</td><td>✓</td><td></td><td></td><td>1</td><td>PhD ekonominya tergabung dalam Tinbergen Institute, yang tidak akan diambil.</td></tr>
+<tr><td>27</td><td><strong>The Hong Kong University of Science and Technology</strong> [Cl]</td><td>Hong Kong</td><td>Asia</td><td></td><td></td><td>✓</td><td>1</td><td>Terlalu mahal dan terlalu tinggi.</td></tr>
+<tr><td>28</td><td><strong>University of Technology Sydney</strong> [Cl]</td><td>Australia</td><td>Australia</td><td></td><td>✓</td><td></td><td>1</td><td>Tidak ada di daftar kampus LPDP.</td></tr>
+</tbody>
+</table>
+<!-- UNIVFOOT-START -->
 
 <h3 id="catatan-kaki-universitas-lain-dari-afiliasi-peneliti">Catatan
 kaki: universitas lain dari afiliasi peneliti</h3>
 <p><em>Universitas yang muncul di afiliasi lebih dari 2 peneliti di
-daftar L1–L3 tetapi belum ada di daftar universitas. Angka = jumlah
+daftar L1–L3 tetapi tidak ada di daftar awal. Yang sekarang sudah masuk daftar ditandai tier-nya. Angka = jumlah
 peneliti di tab literatur area tersebut; arahkan kursor ke angka untuk
 melihat nama-namanya.</em></p>
 <table>
@@ -1766,7 +820,7 @@ melihat nama-namanya.</em></p>
 </tr>
 <tr>
 <td>2</td>
-<td><strong>University of Zurich</strong></td>
+<td><strong>University of Zurich</strong> <span class="tier t1">Tier 1</span></td>
 <td>Swiss</td>
 <td>Eropa</td>
 <td><span class="ref" title="Peter S. Zweifel">1</span></td>
@@ -1796,7 +850,7 @@ melihat nama-namanya.</em></p>
 </tr>
 <tr>
 <td>5</td>
-<td><strong>McMaster University</strong></td>
+<td><strong>McMaster University</strong> <span class="tier t2">Tier 2</span></td>
 <td>Kanada</td>
 <td>Amerika</td>
 <td></td>
@@ -1816,7 +870,7 @@ melihat nama-namanya.</em></p>
 </tr>
 <tr>
 <td>7</td>
-<td><strong>Northwestern University</strong></td>
+<td><strong>Northwestern University</strong> <span class="tier t1">Tier 1</span></td>
 <td>AS</td>
 <td>Amerika</td>
 <td></td>
@@ -13480,7 +12534,7 @@ penulis paper paling disitasi</h2>
 di tab ini, hanya institusi pendidikan. Untuk paper dengan lebih dari 8
 penulis, hanya 5 penulis pertama dan penulis terakhir yang dihitung.
 Ditampilkan universitas dengan lebih dari 2 penulis. Kolom Status:
-Rekomendasi = sudah ada di Daftar Universitas; Disisihkan = ada di
+Rekomendasi = ada di daftar rekomendasi awal; Disisihkan = ada di
 Footnotes; Baru = belum ada di daftar. Arahkan kursor ke angka untuk
 melihat nama penulisnya.</em></p>
 <table>
@@ -14306,7 +13360,7 @@ industri, dampak jaringan listrik terhadap produktivitas).</li>
 <table id="ptn-t"><thead><tr><th class="sortable" data-col="0">No</th><th class="sortable" data-col="1">Perguruan Tinggi</th><th class="sortable" data-col="2">Program Studi</th><th class="sortable" data-col="3">Negara</th></tr></thead><tbody id="ptn-tb"></tbody></table>
 <p id="ptn-nr">Tidak ada hasil yang cocok.</p>
 </section><section class="pane" id="kampus"><h2 id="target-kampus-2-tier">Target Kampus: 3 Tier</h2>
-<p><strong>Tier 1 (24)</strong> adalah pilihan user (catatan tangan), ditambah 6 kampus yang dinaikkan dari Tier 2 (Tokyo, UCLA, Carnegie Mellon, Queensland, Stockholm, Groningen). <strong>Tier 2 (16)</strong> = universitas di <em>Summary → Daftar Universitas</em> yang belum ada di Tier 1 (University of Michigan yang tercatat dua kali digabung jadi satu). <strong>Tier 3 (11)</strong> = tambahan 16 Desember 2026, semuanya ada di daftar LPDP; lihat <a href="#" data-goto="catatan-tier3">Catatan Tier 3</a>. Universitas Indonesia tidak dimasukkan. Delapan kampus Tier 1 yang tidak jadi ada di <a href="#" data-goto="catatan-tier1">Catatan Tier 1</a>; perubahan Tier 2 dicatat di <a href="#" data-goto="catatan-tier2">Catatan Tier 2</a> di bawah tabel.</p>
+<p><strong>Tier 1 (24)</strong> adalah pilihan user (catatan tangan), ditambah 6 kampus yang dinaikkan dari Tier 2 (Tokyo, UCLA, Carnegie Mellon, Queensland, Stockholm, Groningen). <strong>Tier 2 (16)</strong> = universitas dari daftar rekomendasi awal yang belum ada di Tier 1 (University of Michigan yang tercatat dua kali digabung jadi satu). <strong>Tier 3 (11)</strong> = tambahan 16 Desember 2026, semuanya ada di daftar LPDP; lihat <a href="#" data-goto="catatan-tier3">Catatan Tier 3</a>. Universitas Indonesia tidak dimasukkan. Delapan kampus Tier 1 yang tidak jadi ada di <a href="#" data-goto="catatan-tier1">Catatan Tier 1</a>; perubahan Tier 2 dicatat di <a href="#" data-goto="catatan-tier2">Catatan Tier 2</a> di bawah tabel.</p>
 <blockquote><p><strong>Rupiah.</strong> Angka dalam kurung (~… jt) = konversi kasar memakai <strong>Kurs Jual</strong> Transaksi BI per 4 Desember 2026 (<a href="https://www.bi.go.id/id/statistik/informasi-kurs/transaksi-bi/Default.aspx" target="_blank" rel="noopener">bi.go.id</a>): USD 18.523 · EUR 20.040 · GBP 24.037 · CHF 21.748 · CAD 12.983 · AUD 12.279 · NZD 10.006 · SGD 14.308 · HKD 2.364 · JPY 115,19 · KRW 14,01 · SEK 1.788 · DKK 2.682.</p></blockquote>
 
 <h3 id="tubes-1-biaya-hunian-pendanaan">Tubes 1 — Lokasi, biaya hidup, hunian, tuition, gaji S3</h3>
